@@ -18,13 +18,23 @@ Be wise and choose/create working directory for this walkthrough.
 - switch to directory with `cd App` then `dotnet run`. This will outputs in the terminal `Hello World!`
 - `code .` for **VS Code** or optionally use **Notepad++**
 - replace within `Program.cs` file the following code that counts numbers every second:
+
 ```csharp
 var counter = 0;
 var max = args.Length is not 0 ? Convert.ToInt32(args[0]) : -1;
 while (max is -1 || counter < max)
 {
-    Console.WriteLine($"Counter: {++counter}");
+    TextColorizer($"Counter: {++counter}");
     await Task.Delay(TimeSpan.FromMilliseconds(1_000));
+}
+
+static void TextColorizer(string text)
+{
+	var colors = Enum.GetValues(typeof(ConsoleColor));
+	var color = (ConsoleColor)colors.GetValue(Random.Shared.Next(colors.Length));	
+	Console.ForegroundColor = color;
+	Console.WriteLine($"{text} -> {color}");
+	Console.ResetColor();
 }
 ```
 
@@ -71,28 +81,5 @@ Now that you have an image that contains your app, you can create a container. F
   - `docker start core-counter`
   - Then with `docker ps` to see the containers that are running
   - `docker stop core-counter`
-
----
-
-### Extend further
-
-```csharp
-var counter = 0;
-var max = args.Length is not 0 ? Convert.ToInt32(args[0]) : -1;
-while (max is -1 || counter < max)
-{
-    TextColorizer($"Counter: {++counter}");
-    await Task.Delay(TimeSpan.FromMilliseconds(1_000));
-}
-
-static void TextColorizer(string text)
-{
-	var colors = Enum.GetValues(typeof(ConsoleColor));
-	var color = (ConsoleColor)colors.GetValue(Random.Shared.Next(colors.Length));	
-	Console.ForegroundColor = color;
-	Console.WriteLine($"{text} -> {color}");
-	Console.ResetColor();
-}
-```
 
 ---
