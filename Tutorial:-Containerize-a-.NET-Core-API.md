@@ -1,3 +1,9 @@
+### Introduction
+This demo aims to show you how quickly you can create and containerize .NET 8 Core API with **built in** Docker support.  
+- original article: 
+
+---
+
 ### Create **Core Api** project
 
 - Be wise and choose/create working directory for this walkthrough
