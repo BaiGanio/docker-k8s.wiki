@@ -1,18 +1,10 @@
 ### Introduction
-This demo aims to show you how quickly you can create and containerized .NET console application.  
-- suitable for rapid development
+This demo aims to show you how quickly you can create and containerize .NET 8 console application with built in Docker support.  
 - original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
-- demo SDK and Runtime: `8.0-preview`
-
----
-
-### Check the System
-- run `dotnet --info` command to determine which SDK you're using
 
 ---
 
 ### Create the App
-Be wise and choose/create working directory for this walkthrough.
 
 - in your favorite shell execute `dotnet new console -n DotNet.Docker -o App`
 - switch to directory with `cd App` then `dotnet run`. This will outputs in the terminal `Hello World!`
