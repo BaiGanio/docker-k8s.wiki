@@ -1,5 +1,5 @@
 ### Introduction
-This demo aims to show you how quickly you can create and containerize .NET 8 console application with built in Docker support.  
+This demo aims to show you how quickly you can create and containerize .NET 8 console application.  
 - original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
 
 ---
