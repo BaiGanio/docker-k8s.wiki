@@ -3,9 +3,9 @@ This demo aims to show you how quickly you can create and containerized .NET con
 - suitable for rapid development
 - original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
 - demo SDK and Runtime: `8.0-preview`
-- time for completion: **3** mins
+- time for completion: `3 mins`
 
-NOTE: **Console** applications doesn't benefit from the **built-in docker support**. Thus why, standart old-school **Dockerfile** is used.
+NOTE: For now, `console` applications doesn't benefit from the `built-in docker support`. Thus why, standart old-school `Dockerfile` is used.
 
 
 ---
