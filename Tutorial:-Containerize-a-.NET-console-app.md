@@ -1,10 +1,22 @@
 ### Introduction
-This demo aims to show you how quickly you can create and containerize .NET 8 console application `the old way`.  
+This demo aims to show you how quickly you can create and containerized .NET console application.  
+- suitable for rapid development
 - original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
+- demo SDK and Runtime: `8.0-preview`
+- time for completion: **3** mins
+
+NOTE: **Console** applications doesn't benefit from the **built-in docker support**. Thus why, standart old-school **Dockerfile** is used.
+
 
 ---
 
-### Create **console** project
+### Check the System
+- run `dotnet --info` command to determine which SDK you're using
+
+---
+
+### Create the App
+Be wise and choose/create working directory for this walkthrough.
 
 - in your favorite shell execute `dotnet new console -n DotNet.Docker -o App`
 - switch to directory with `cd App` then `dotnet run`. This will outputs in the terminal `Hello World!`
@@ -30,8 +42,7 @@ static void TextColorizer(string text)
 }
 ```
 
-- execute `dotnet run`
-- try it with `dotnet run -- 5` to count to five
+- execute `dotnet run -- 7` to count to seven
 
 ---
 
@@ -55,23 +66,23 @@ COPY --from=build-env /App/out .
 ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
 ```
 - Execute `docker build -t counter-image -f Dockerfile .`
-- Execute `docker images`
-- Single run: `docker run -it --rm counter-image`
-  - with parameters: `docker run -it --rm counter-image 7`
+- Single run with parameters: `docker run -it --rm counter-image 7`
 
-Note: With `docker run -it`, the `Ctrl+C` command will stop process that is running in the container, which in turn, stops the container. Since the `--rm` parameter was provided, the container is automatically deleted when the process is stopped.
+NOTE: With `docker run -it`, the `Ctrl+C` command will stop the **process** that is running in the container, which in turn, stops the container. Since the `--rm` parameter was provided, the container is automatically deleted when the process is stopped.
 
 ---
 
 ### The Container
-Now that you have an image that contains your app, you can create a container. First, create a new container that is stopped.
+Now that we have an image that contains the console app, we can create a newly container. To create a container called `core-counter` based on the `counter-image` image execute:
+- `docker create --name core-counter counter-image` 
+- `docker start core-counter`
+- `docker ps` to see the containers that are running
 
-- To create a container called `core-counter` based on the `counter-image` image execute:
-  - `docker create --name core-counter counter-image` 
-  - To see a list of all containers, use the `docker ps -a` command
-- Connect
-  - `docker start core-counter`
-  - Then with `docker ps` to see the containers that are running
-  - `docker stop core-counter`
+---
+
+### Clean resources
+
+- stop and remove the container - `docker stop core-counter` then `docker rm core-counter`
+- remove the image - `docker rmi counter-image`
 
 ---
