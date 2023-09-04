@@ -25,7 +25,7 @@ Be wise and choose/create working directory for this walkthrough.
 ```powershell 
 dotnet new console -n DotNet.Docker -o App
 ```
-- To outputs in the terminal `Hello World!` switch to directory with and run the application
+- To outputs in the terminal `Hello World!` switch to directory and run the application:
 ```
 cd App
 dotnet run
