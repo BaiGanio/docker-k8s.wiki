@@ -1,30 +1,22 @@
-o[[_TOC_]]
-
----
-
 ### Introduction
-This demo aims to show you how quickly you can create and containerized .NET Core API. Example of building Docker image:
-- The 'old way' using **dotnet publish** command
-- The 'new way' with **built into** the framework Docker support
+This demo aims to show you how quickly you can create and containerized .NET Core API and benefit from **GraphQl** implementation
 - suitable for rapid development
 - demo SDK and Runtime: `8.0-preview`
-- time for completion: **5** mins
+- time for completion: `5` mins
 - code: [coreapi](https://dev.azure.com/teamkepler/docker-k8s/_git/docker-k8s?path=/tutorials/coreapi&version=GBmaster)
 
 ---
 
 ### Create **Core API** project
-- In your favorite shell execute `dotnet new webapiaot -n graphql -o Api`
-- Switch to directory with `cd Api` then `dotnet run`. This will outputs in the terminal: 
-
-```powershell
-Building...
-info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://localhost:5294
-info: Microsoft.Hosting.Lifetime[0]
-      Application started. Press Ctrl+C to shut down.
+- In your favorite shell execute:
 ```
-
+dotnet new webapiaot -n graphql -o Api
+```
+- Switch to directory with and open in **VS Code**
+```
+cd Api
+code .
+``` 
 ---
 
 ### Include packages
@@ -92,8 +84,24 @@ app.Run();
 internal partial class AppJsonSerializerContext : JsonSerializerContext { }
 ```
 
-NOTE: In `Properties -> launchSettings.json`. Under `http` profile update `launchUrl` to have value `graphql`
-
+NOTE: In `Properties -> launchSettings.json`. Under `http` profile update `launchUrl` to have value `graphql`. Your `applicationUrl` **port**value might vary:
+```json
+{
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "graphql",
+      "applicationUrl": "http://localhost:5076",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
+```
 ---
 
 ### Create **Geography.cs** and copy the code nelow: 
