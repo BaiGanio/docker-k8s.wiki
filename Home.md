@@ -4,6 +4,14 @@ Main goal is to be shown how quickly to create and **containerize .NET 8** appli
 
 ---
 
+```
+docker pull mcr.microsoft.com/azure-sql-edge
+```
+```
+docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge
+```
+---
+
 ### Check the System
 - Run `dotnet --info` command to determine which SDK you're using.
 ### Create working space
