@@ -55,9 +55,8 @@ builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
-    app.UseSwagger();
-    app.UseSwaggerUI();
+app.UseSwagger();
+app.UseSwaggerUI();   
 
 # This extension method allow us to extract core logic. Keeping the workspace clean.
 app.UseMinimalApi();
