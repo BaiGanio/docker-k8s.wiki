@@ -11,15 +11,25 @@ NOTE: **Console** applications doesn't benefit from the **built-in docker suppor
 ---
 
 ### Check the System
-- run `dotnet --info` command to determine which SDK you're using
+- To determine which SDK you're using, simply run: 
+```powershell
+dotnet --info
+``` 
 
 ---
 
 ### Create the App
 Be wise and choose/create working directory for this walkthrough.
 
-- in your favorite shell execute `dotnet new console -n DotNet.Docker -o App`
-- switch to directory with `cd App` then `dotnet run`. This will outputs in the terminal `Hello World!`
+- In your favorite shell execute: 
+```powershell 
+dotnet new console -n DotNet.Docker -o App
+```
+- To outputs in the terminal `Hello World!` switch to directory with and run the application
+```
+cd App
+dotnet run
+```
 - `code .` for **VS Code** or optionally use **Notepad++**
 - replace within `Program.cs` file the following code that counts numbers every second:
 
@@ -42,7 +52,10 @@ static void TextColorizer(string text)
 }
 ```
 
-- execute `dotnet run -- 7` to count to seven
+- To count to seven:
+```
+dotnet run -- 7
+```
 
 ---
 
@@ -65,8 +78,14 @@ WORKDIR /App
 COPY --from=build-env /App/out .
 ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
 ```
-- Execute `docker build -t counter-image -f Dockerfile .`
-- Single run with parameters: `docker run -it --rm counter-image 7`
+- Build the image by executing:
+```
+docker build -t colorized-counter-image -f Dockerfile .
+```
+- Single run with parameters: 
+```
+docker run -it --rm colorized-counter-image 7
+```
 
 NOTE: With `docker run -it`, the `Ctrl+C` command will stop the **process** that is running in the container, which in turn, stops the container. Since the `--rm` parameter was provided, the container is automatically deleted when the process is stopped.
 
@@ -74,15 +93,30 @@ NOTE: With `docker run -it`, the `Ctrl+C` command will stop the **process** that
 
 ### The Container
 Now that we have an image that contains the console app, we can create a newly container. To create a container called `core-counter` based on the `counter-image` image execute:
-- `docker create --name core-counter counter-image` 
-- `docker start core-counter`
-- `docker ps` to see the containers that are running
+
+```
+docker create --name core-counter colorized-counter-image
+``` 
+```
+docker start core-counter
+```
+- To see the containers that are running:
+```
+docker ps
+```
 
 ---
 
 ### Clean resources
 
-- stop and remove the container - `docker stop core-counter` then `docker rm core-counter`
-- remove the image - `docker rmi counter-image`
+- Stop and remove the container:
+```
+docker stop core-counter
+docker rm core-counter
+```
+- Remove the image:
+```
+docker rmi colorized-counter-image
+```
 
 ---
