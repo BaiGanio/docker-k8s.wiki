@@ -2,7 +2,7 @@
 This demo aims to show you how quickly you can create and containerized .NET Core API and benefit from **GraphQl** implementation
 - suitable for rapid development
 - demo SDK and Runtime: `8.0-preview`
-- time for completion: `5` mins
+- time for completion: `15` mins
 - code: [coreapi](https://dev.azure.com/teamkepler/docker-k8s/_git/docker-k8s?path=/tutorials/coreapi&version=GBmaster)
 
 ---
@@ -10,21 +10,20 @@ This demo aims to show you how quickly you can create and containerized .NET Cor
 ### Create **Core API** project
 - In your favorite shell execute:
 ```
-dotnet new webapiaot -n graphql -o Api
+dotnet new webapiaot -n GraphQL.Docker -o Api
 ```
-- Switch to directory with and open in **VS Code**
-```
-cd Api
-code .
-``` 
+- Switch to directory with `cd Api` and open in **VS Code** with `code .`
+
 ---
 
 ### Include packages
-- In `.csproj` file include Swagger and in memory database support
+- In `.csproj` add the following packages:
 
 ```
 <Project>
   <PropertyGroup>
+    ...
+    // code ommited for bravery
     ...
   </PropertyGroup>
   <ItemGroup>
@@ -38,13 +37,15 @@ code .
 </Project>
 ```
 
+NOTE: Versions may varay!
+
 ---
 
 ### Configure services
 - In `Program.cs` replace all with
 
 ```csharp
-using graphql;
+using GraphQL.Docker;
 using Microsoft.EntityFrameworkCore;
 using System.Text.Json.Serialization;
 
@@ -106,7 +107,7 @@ NOTE: In `Properties -> launchSettings.json`. Under `http` profile update `launc
 
 ### Create **Geography.cs** and copy the code nelow: 
 ```csharp
-namespace graphql;
+namespace GraphQL.Docker;
 
 public class Continent
 {
@@ -178,7 +179,7 @@ public class CountriesRiver
 using Microsoft.EntityFrameworkCore;
 using Newtonsoft.Json;
 
-namespace graphql;
+namespace GraphQL.Docker;
 
 public class DbCtx : DbContext
 {
@@ -324,9 +325,9 @@ NOTE: Thus how can be verified that the application is working before containeri
 
 ---
 
-### The 'old way' of building an Docker image
-Previously, we had to execute something like the command below:
-- `dotnet publish --os linux --arch x64 -p:PublishProfile=DefaultContainer -p:ContainerImageName=coreapi8image`
+### The 'old way' of building a Docker image
+Previously, withouth Dockerfile, we had to execute something like the command below:
+- `dotnet publish --os linux --arch x64 -p:PublishProfile=DefaultContainer -p:ContainerImageName=coreapi-graphql-image`
 
 ---
 
@@ -336,16 +337,22 @@ Previously, we had to execute something like the command below:
 <Project>
   <PropertyGroup>
     ...
+    // code immited for bravery
+    ...
     <ContainerBaseImage>mcr.microsoft.com/dotnet/aspnet:8.0-preview</ContainerBaseImage>
     <RuntimeIdentifier>linux-x64</RuntimeIdentifier>
     <ContainerImageName>coreapi-graphql-image</ContainerImageName>
     <PublishProfile>DefaultContainer</PublishProfile>
+    ...
+    // code immited for bravery
     ...
   </PropertyGroup>
   <ItemGroup>
     <ContainerEnvironmentVariable Include="ASPNETCORE_URLS" Value="http://*57238" />
     <ContainerPort Include="80" Type="tcp" />
   </ItemGroup>
+  ...
+  // code immited for bravery
   ...
 </Project>
 ```
