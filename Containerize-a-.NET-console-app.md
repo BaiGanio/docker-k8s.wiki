@@ -92,7 +92,7 @@ NOTE: With `docker run -it`, the `Ctrl+C` command will stop the **process** that
 ---
 
 ### The Container
-Now that we have an image that contains the console app, we can create a newly container. To create a container called `core-counter` based on the `counter-image` image execute:
+Now that we have an image that contains the console app, we can create a newly container. To create a container called `core-counter` based on the `colorized-counter-image` execute:
 
 ```
 docker create --name core-counter colorized-counter-image
