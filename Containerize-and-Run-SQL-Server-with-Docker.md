@@ -5,7 +5,7 @@ This demo aims to show you how quickly you can create, containerize and run SQL 
 
 ---
 
-### Quick container setup (inline via terminal)
+## Quick setup
 
 1. Pull the SQL Server image: 
 ```powershell 
@@ -27,7 +27,7 @@ docker ps
 
 ---
 
-### Container setup with standalone Dockerfile
+## Standalone Dockerfile
 1. Create a file called `sql.Dockerfile` and paste the below code.
 ```
 # Use official SQL Server image
@@ -54,7 +54,7 @@ docker run -p 1433:1433 --name test-sql -d test-sql
 
 ---
 
-### Optional: Docker Compose Setup
+## Docker Compose
 
 - Orchestration with `Yaml` file
 
@@ -78,7 +78,7 @@ docker compose up -d
 
 ---
 
-### Clean SQL Server Docker setup
+## Clean SQL Server Docker setup
 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
