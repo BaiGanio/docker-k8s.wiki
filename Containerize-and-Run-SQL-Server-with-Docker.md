@@ -78,7 +78,7 @@ docker compose up -d
 
 ---
 
-## Clean SQL Server Docker setup
+## Clean resources
 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
