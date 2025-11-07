@@ -15,9 +15,7 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 2. Run the container:
 ```
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=YourStrong!Passw0rd" \
-  -p 1433:1433 --name sqlserver \
-  -d mcr.microsoft.com/mssql/server:2022-latest
+docker run -e "ACCEPT_EULA=Y" -e 'SA_PASSWORD=YourStrong!Passw0rd' -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
@@ -90,7 +88,7 @@ docker rm test-sql
 ```
 2. Remove the Image (if custom-built)
 ```
-Remove the Image (if custom-built)
+docker rmi test-sql
 ```
 3. Remove Volumes (if used)
 ```
