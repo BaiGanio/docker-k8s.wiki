@@ -1,11 +1,4 @@
-#### Table of Contents
-- [Introduction](#Introduction)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Troubleshooting](#troubleshooting)
-
-
-### Introduction
+## Introduction
 This demo aims to show you how quickly you can create, containerize and run SQL Server.  
 - Suitable for rapid development
 - Time for completion: `6 mins`
