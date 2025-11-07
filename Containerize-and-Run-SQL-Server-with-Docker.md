@@ -83,12 +83,12 @@ docker compose up -d
 ### Clean SQL Server Docker setup
 1. Stop and Remove the Container
 ```
-docker stop test-sql
-docker rm test-sql
+docker stop test-sqlserver
+docker rm test-sqlserver
 ```
 2. Remove the Image (if custom-built)
 ```
-docker rmi test-sql
+docker rmi test-sqlserver
 ```
 3. Remove Volumes (if used)
 ```
