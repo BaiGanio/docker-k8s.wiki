@@ -14,15 +14,4 @@ The main goal is to be shown how quickly to create and **containerize .NET 8** a
 - Run `docker ps` to check if Docker is running
   - If this errors out, Docker daemon might not be running.
 
-
-
-### Create working space
-- Be wise and choose/create **working directory** for each of the topics. Newer rely on `all-in-one` approach.
-
-```
-docker pull mcr.microsoft.com/azure-sql-edge
-```
-```
-docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge
-```
 ---
