@@ -31,6 +31,33 @@ docker ps
 
 ---
 
+### Standalone Dockerfile
+1. Create a file called `sql.Dockerfile`
+```
+# Use official SQL Server image
+FROM mcr.microsoft.com/mssql/server:2022-latest
+
+# Set required environment variables
+ENV ACCEPT_EULA=Y
+ENV SA_PASSWORD=YourStrong!Passw0rd
+
+# Expose SQL Server port
+EXPOSE 1433
+
+# Default command to run SQL Server
+CMD ["/opt/mssql/bin/sqlservr"]
+```
+2. Build the image
+```
+docker build -f sql.Dockerfile -t test-sql .
+```
+3. Run the container
+```
+docker run -p 1433:1433 --name test-sql -d test-sql
+```
+
+---
+
 ### Optional: Docker Compose Setup
 
 - Orchestration with `Yaml` file
@@ -52,6 +79,26 @@ services:
 ```
 docker compose up -d
 ```
+
+---
+
+### Clean SQL Server Docker setup
+1. Stop and Remove the Container
+```
+docker stop test-sql
+docker rm test-sql
+```
+2. Remove the Image (if custom-built)
+```
+Remove the Image (if custom-built)
+```
+3. Remove Volumes (if used)
+```
+docker volume ls        # list volumes
+docker volume rm sqlvolume
+```
+
+
 
 
 
