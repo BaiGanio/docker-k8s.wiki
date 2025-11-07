@@ -35,7 +35,7 @@ FROM mcr.microsoft.com/mssql/server:2022-latest
 
 # Set required environment variables
 ENV ACCEPT_EULA=Y
-ENV SA_PASSWORD=YourStrong!Passw0rd
+ENV SA_PASSWORD=P@ssw0rd
 
 # Expose SQL Server port
 EXPOSE 1433
@@ -45,12 +45,19 @@ CMD ["/opt/mssql/bin/sqlservr"]
 ```
 2. Build the image
 ```
-docker build -f sql.Dockerfile -t test-sql .
+docker build -f sql.Dockerfile -t test-sqlserver .
 ```
 3. Run the container
 ```
-docker run -p 1433:1433 --name test-sql -d test-sql
+docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 ```
+4. Verify it's running
+```
+docker ps
+```
+5. Connect to SQL Server
+  - Use Azure Data Studio, DBeaver, or sqlcmd
+  - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 ---
 
@@ -63,12 +70,12 @@ version: '3.8'
 services:
   sqlserver:
     image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: sqlserver
+    container_name: test-sqlserver
     ports:
       - "1433:1433"
     environment:
       - ACCEPT_EULA=Y
-      - SA_PASSWORD=YourStrong!Passw0rd
+      - SA_PASSWORD=P@ssw0rd
 ```
 
 - Run:
