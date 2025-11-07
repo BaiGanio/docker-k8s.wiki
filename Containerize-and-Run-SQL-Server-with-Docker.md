@@ -1,11 +1,16 @@
-## Introduction
+### Introduction
 This demo aims to show you how quickly you can create, containerize and run SQL Server.  
 - Suitable for rapid development
 - Time for completion: `6 mins`
 
 ---
-
-## Quick setup
+### Check the System
+- To determine which SDK you're using, simply run: 
+```powershell
+dotnet --info
+``` 
+---
+### Quick setup
 
 1. Pull the SQL Server image: 
 ```powershell 
@@ -27,7 +32,7 @@ docker ps
 
 ---
 
-## Standalone Dockerfile
+### Standalone Dockerfile
 1. Create a file called `sql.Dockerfile` and paste the below code.
 ```
 # Use official SQL Server image
@@ -61,7 +66,7 @@ docker ps
 
 ---
 
-## Docker Compose
+### Docker Compose
 
 - Orchestration with `Yaml` file
 
@@ -85,7 +90,7 @@ docker compose up -d
 
 ---
 
-## Clean resources
+### Clean resources
 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
