@@ -1,13 +1,11 @@
 ### Introduction
 This demo aims to show you how quickly you can create, containerize and run SQL Server.  
-- suitable for rapid development
-- demo SDK and Runtime: `8.0-preview`
-- time for completion: `3 mins`
+- Suitable for rapid development
+- Time for completion: `6 mins`
 
 ---
 
-### Step-by-step setup
-Be wise and choose/create working directory for this walkthrough.
+### Quick container setup (inline via terminal)
 
 1. Pull the SQL Server image: 
 ```powershell 
@@ -15,7 +13,7 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 2. Run the container:
 ```
-docker run -e "ACCEPT_EULA=Y" -e 'SA_PASSWORD=YourStrong!Passw0rd' -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
@@ -25,12 +23,12 @@ docker ps
 ```
 4. Connect to SQL Server
   - Use Azure Data Studio, DBeaver, or sqlcmd
-  - Host: `localhost`, Port: `1433`, User: `sa`, Password: `YourStrong!Passw0rd`
+  - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 ---
 
-### Standalone Dockerfile
-1. Create a file called `sql.Dockerfile`
+### Container setup with standalone Dockerfile
+1. Create a file called `sql.Dockerfile` and paste the below code.
 ```
 # Use official SQL Server image
 FROM mcr.microsoft.com/mssql/server:2022-latest
