@@ -1,6 +1,5 @@
-Welcome to the docker-k8s wiki!
+Welcome to the `docker-k8s` wiki!
 
-The main goal is to be shown how quickly to create and **containerize .NET 8** applications. Examples shown are suitable for **rapid** development and the inspiration came from the article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
 
 ---
 
