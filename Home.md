@@ -11,4 +11,6 @@ Welcome to the `Home` of our `docker-k8s` wiki!
 - [Containerize and Run SQL Server](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server)
 ### Medium
 - [Containerize a .NET Core API (GraphQL support)](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support))
+### Hard
+- // TBA...
 ---
