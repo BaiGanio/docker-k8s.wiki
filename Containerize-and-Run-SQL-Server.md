@@ -1,10 +1,12 @@
+[[TOC]]
+
 ### Introduction
-This demo aims to show you how quickly you can create, containerize and run SQL Server.  
+This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker.  
 - Suitable for rapid development
 - Time for completion: `6 mins`
 
 ---
-### Check the System
+### Check the System 
 - To determine which SDK you're using, simply run: 
 ```powershell
 dotnet --info
@@ -21,6 +23,49 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
+<table>
+  <thead>
+    <tr>
+      <th>Requirement</th>
+      <th>Specification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Minimum Length</strong></td>
+      <td>8 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Maximum Length</strong></td>
+      <td>128 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Character Variety</strong></td>
+      <td>
+        Must contain characters from 3 of these 4 groups:
+        <ul>
+          <li>Uppercase letters (A-Z)</li>
+          <li>Lowercase letters (a-z)</li>
+          <li>Base 10 digits (0-9)</li>
+          <li>Non-alphanumeric symbols (e.g., !, $, #, %)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Account Name Check</strong></td>
+      <td>Password cannot contain the login name</td>
+    </tr>
+    <tr>
+      <td><strong>Enforcement Mechanism</strong></td>
+      <td>Windows <a href="https://learn.microsoft.com">NetValidatePasswordPolicy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Activation Command</strong></td>
+      <td>Set <code>CHECK_POLICY = ON</code> via <a href="https://learn.microsoft.com">CREATE LOGIN</a> or <a href="https://learn.microsoft.com">ALTER LOGIN</a></td>
+    </tr>
+  </tbody>
+</table>
+
   - Port `1433` maps SQL Server to your host
 3. Verify it's running
 ```
