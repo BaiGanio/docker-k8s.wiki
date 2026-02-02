@@ -1,6 +1,7 @@
-Welcome to the `Home` of our `docker-k8s` wiki! 
+Welcome `docker-k8s` wiki! 
 
 #### Check the articles based on the level and curiosity ;/
+- or just play it from start to end
 ---
 
 #### Warm Up
