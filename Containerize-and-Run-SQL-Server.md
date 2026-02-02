@@ -1,5 +1,3 @@
-[[TOC]]
-
 ### Introduction
 This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker.  
 - Suitable for rapid development
@@ -23,49 +21,6 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
-<table>
-  <thead>
-    <tr>
-      <th>Requirement</th>
-      <th>Specification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Minimum Length</strong></td>
-      <td>8 characters</td>
-    </tr>
-    <tr>
-      <td><strong>Maximum Length</strong></td>
-      <td>128 characters</td>
-    </tr>
-    <tr>
-      <td><strong>Character Variety</strong></td>
-      <td>
-        Must contain characters from 3 of these 4 groups:
-        <ul>
-          <li>Uppercase letters (A-Z)</li>
-          <li>Lowercase letters (a-z)</li>
-          <li>Base 10 digits (0-9)</li>
-          <li>Non-alphanumeric symbols (e.g., !, $, #, %)</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Account Name Check</strong></td>
-      <td>Password cannot contain the login name</td>
-    </tr>
-    <tr>
-      <td><strong>Enforcement Mechanism</strong></td>
-      <td>Windows <a href="https://learn.microsoft.com">NetValidatePasswordPolicy</a></td>
-    </tr>
-    <tr>
-      <td><strong>Activation Command</strong></td>
-      <td>Set <code>CHECK_POLICY = ON</code> via <a href="https://learn.microsoft.com">CREATE LOGIN</a> or <a href="https://learn.microsoft.com">ALTER LOGIN</a></td>
-    </tr>
-  </tbody>
-</table>
-
   - Port `1433` maps SQL Server to your host
 3. Verify it's running
 ```
@@ -113,7 +68,8 @@ docker ps
 
 ### Docker Compose
 
-- Orchestration with `Yaml` file
+- Create `docker-compose.yaml`
+- Orchestration with `Yaml` file (SQl Server Only)
 
 ```yaml
 version: '3.8'
@@ -133,6 +89,23 @@ services:
 docker compose up -d
 ```
 
+- Orchestration with `Yaml` file *(SQl Server + DB)*
+  - Note the next section and clean resources before this example
+  - You can check and download our ready to use [geography.sql](https://github.com/BaiGanio/docker-k8s/blob/master/src/files/geography.sql) file.
+```yaml
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: test-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=P@ssw0rd
+    ports:
+      - "1433:1433"
+    volumes:
+      - ./geography.sql:/usr/config/init.sql # Mount script for reference
+
+```
 ---
 
 ### Clean resources
@@ -154,6 +127,7 @@ docker volume rm sqlvolume
 ---
 
 ### Optional
+There is a cases when we want to have ready to use database when the container spin
 ```
 docker pull mcr.microsoft.com/azure-sql-edge
 ```
@@ -164,5 +138,48 @@ docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP
 
 
 
+-
 
+<table>
+  <thead>
+    <tr>
+      <th>Requirement</th>
+      <th>Specification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Minimum Length</strong></td>
+      <td>8 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Maximum Length</strong></td>
+      <td>128 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Character Variety</strong></td>
+      <td>
+        Must contain characters from 3 of these 4 groups:
+        <ul>
+          <li>Uppercase letters (A-Z)</li>
+          <li>Lowercase letters (a-z)</li>
+          <li>Base 10 digits (0-9)</li>
+          <li>Non-alphanumeric symbols (e.g., !, $, #, %)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Account Name Check</strong></td>
+      <td>Password cannot contain the login name</td>
+    </tr>
+    <tr>
+      <td><strong>Enforcement Mechanism</strong></td>
+      <td>Windows <a href="https://learn.microsoft.com">NetValidatePasswordPolicy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Activation Command</strong></td>
+      <td>Set <code>CHECK_POLICY = ON</code> via <a href="https://learn.microsoft.com">CREATE LOGIN</a> or <a href="https://learn.microsoft.com">ALTER LOGIN</a></td>
+    </tr>
+  </tbody>
+</table>
 
