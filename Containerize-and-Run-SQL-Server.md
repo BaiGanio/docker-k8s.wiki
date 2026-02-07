@@ -17,11 +17,9 @@
 ## 📘 Highlights
 ### ⚡ You will create:
 - 📦 SQL Server
-- Seed data
 - 📄 Dockerfile
-- 📄 Docker Compose with SQL Server
-- 🧪 Auto-migrations on startup
-- ⏱️ Estimated time for completion: **7 minutes**
+- 📄 Docker Compose with SQL Server service
+- ⏱️ Estimated time for completion: **4 minutes**
 
 ---
 
@@ -51,7 +49,7 @@ docker ps
 ---
 
 ## Dockerfile
-1. Create a file called `sql.Dockerfile` and paste the below code.
+### 1. Create a file called `sql.Dockerfile` and paste the below code.
 ```
 # Use official SQL Server image
 FROM mcr.microsoft.com/mssql/server:2022-latest
@@ -66,19 +64,19 @@ EXPOSE 1433
 # Default command to run SQL Server
 CMD ["/opt/mssql/bin/sqlservr"]
 ```
-2. Build the image
+### 2. Build the image
 ```
 docker build -f sql.Dockerfile -t test-sqlserver .
 ```
-3. Run the container
+### 3. Run the container
 ```
 docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 ```
-4. Verify it's running
+### 4. Verify it's running
 ```
 docker ps
 ```
-5. Connect to SQL Server
+### 5. Connect to SQL Server
   - Use Azure Data Studio, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
@@ -152,16 +150,16 @@ Why this works:
 ---
 
 ### Clean resources
-1. Stop and Remove the Container
+### 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
 docker rm test-sqlserver
 ```
-2. Remove the Image (if custom-built)
+### 2. Remove the Image (if custom-built)
 ```
 docker rmi test-sqlserver
 ```
-3. Remove Volumes (if used)
+### 3. Remove Volumes (if used)
 ```
 docker volume ls        # list volumes
 docker volume rm sqlvolume
