@@ -21,9 +21,25 @@
 
 ---
 
+## The working directory
+```text
+SqlinitDb/
+├── geography.sql
+└── docker-compose.yaml 
+```
+Create clean directory for this example
+```bash
+mkdir SqlinitDb
+cd SqlinitDb
+```
+
+## The SQL File
+To speed things up - check and download this ready-to-use [geography.sql]() script which will create a database called **Geography** ;/ he-he
+
+
 ## Docker Compose
 Orchestration with Yaml file
-#### SqlStandalone/docker-compose.yaml
+#### SqlInitDb/docker-compose.yaml
 ```bash
 services:
   db:
