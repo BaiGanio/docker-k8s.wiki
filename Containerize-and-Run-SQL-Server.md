@@ -1,7 +1,5 @@
 [[Home|Home]]
 
-
-
 <h1 align="center"> 🚀 Containerize and Run SQL Server</h1>
 <p align="center">This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker. </p>
 <a id="top"></a>
@@ -16,7 +14,7 @@
   [ <a href="#-clean-up">Clean Up</a> ] 
 </p>
 
-## 📘 :memo: Highlights
+## 📘 Highlights
 ### ⚡ You will create:
 - 📦 SQL Server
 - 📄 Dockerfile
@@ -26,6 +24,7 @@
 ---
 
 ## Quick setup
+Terminal only
 #### Step 1. Pull the SQL Server image: 
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
