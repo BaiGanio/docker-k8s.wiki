@@ -10,5 +10,5 @@
 
 <h2 align="center">ℭ𝔥𝔢𝔠𝔨 𝔱𝔥𝔢 𝔰𝔶𝔰𝔱𝔢𝔪</h2>
 
-- `dotnet --info`
-- `docker info`
+- `dotnet --info` - checks the .NET SDK
+- `docker info` - basic Docker info
