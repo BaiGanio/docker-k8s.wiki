@@ -1,6 +1,7 @@
 <h1 align="center">Relics Of The Ancients</h2>
 <h2 align="center">Make Sure You Have</h2>
-- Docker Desktop
+
+- [x] Docker Desktop
 - .NET SDK 8.0-preview
 - A terminal (PowerShell, Bash, etc.)
 - Optional: VS Code
