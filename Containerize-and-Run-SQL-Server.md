@@ -34,7 +34,7 @@ docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
-#### Step 3. 🎉 Verify & connect
+#### Step 3. 🎉 Verify & Connect to SQL Server
 ```
 docker ps
 ```
@@ -48,7 +48,8 @@ docker ps
 ---
 
 ## Dockerfile
-### 1. Create a file called `sql.Dockerfile` and paste the below code.
+Create working directory and from in it name your own Dockerfile
+#### SqlStandalone/sql.Dockerfile
 ```
 # Use official SQL Server image
 FROM mcr.microsoft.com/mssql/server:2022-latest
@@ -63,19 +64,18 @@ EXPOSE 1433
 # Default command to run SQL Server
 CMD ["/opt/mssql/bin/sqlservr"]
 ```
-### 2. Build the image
+#### Step 1. Build the image
 ```
 docker build -f sql.Dockerfile -t test-sqlserver .
 ```
-### 3. Run the container
+#### Step 2. Run the container
 ```
 docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 ```
-### 4. Verify it's running
+#### Step 3. Verify & Connect to SQL Server
 ```
 docker ps
 ```
-### 5. Connect to SQL Server
   - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
