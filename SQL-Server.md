@@ -38,10 +38,6 @@ docker ps
   - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
-<h4 align="left" style="font-size: 90%; opacity: 0.7;" id>
-  Step 4. <a href="#-clean-up">🧹 Clean Up</a>
-</h4>
-
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
@@ -76,10 +72,6 @@ docker ps
 ```
   - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
-
-<h4 align="left" style="font-size: 90%; opacity: 0.7;" id>
-  Step 4. <a href="#-clean-up">🧹 Clean Up</a>
-</h4>
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
