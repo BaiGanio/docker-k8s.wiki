@@ -5,6 +5,7 @@
 - .NET SDK 8.0-preview
 - A terminal (PowerShell, Bash, etc.)
 - Optional: VS Code
+- a computer ;/
 
 ***
 
