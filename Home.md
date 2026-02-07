@@ -75,7 +75,6 @@
       <p align="center">***</p>
     </td>
   </tr>
-  <tr><td align="center" colspan="2"></td></tr>
   <tr>
     <th align="center" colspan="2">
       <h1>𝔓𝔯𝔬𝔣𝔦𝔠𝔦𝔢𝔫𝔱 🟣</h1>
@@ -86,6 +85,7 @@
 <p align="center">
   // 𝗧𝗕𝗔… (𝗔 𝗰𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲 𝘀𝗼 𝗴𝗿𝗲𝗮𝘁𝗲 𝗶𝘁 𝗵𝗮𝘀 𝗻𝗼𝘁 𝘆𝗲𝘁 𝗯𝗲𝗲𝗻 𝗳𝗼𝗿𝗴𝗲𝗱)
 </p>
+<p align="center">***</p>
 </td></tr>
 </table>
 
