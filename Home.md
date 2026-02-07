@@ -18,15 +18,15 @@
   <tr>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] .NET console app
+        [0] Containerize .NET console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
-        [1] SQL Server (only)
+        [1] Containerize SQL Server (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
-        [2] SQL Server with init DB (Geography)
+        [2] Containerize SQL Server with init DB (Geography)
       </a>
 <br>
       <p align="center">***</p>   
