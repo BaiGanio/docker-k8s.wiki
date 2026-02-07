@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-<h1 align="center"> 🚀 Containerize and Run SQL Server with initial Database</h1>
+<h1 align="center"> 🚀 Challenge I [2] - Containerize and Run SQL Server with initial Database</h1>
 <p align="center">Quickly create, containerize and run SQL Server with Docker & benefit from ready to use DB.</p>
 <a id="top"></a>
 <!-- HEADER --> 
@@ -16,7 +16,7 @@
 ### ⚡ You will:
 - 📦 Create SQL Server
 - 📄 Configure Docker Compose
-- ❗Require **sql.Dockerfile** to be available in the working directory
+- ❗Require **sql.Dockerfile** to be available in the working directory from [[Challenge I][1]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
