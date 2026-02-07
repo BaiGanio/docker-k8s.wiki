@@ -20,6 +20,7 @@
 - Have project structure like this
 ```text
 📂 WarmUp/
+├── 📂 Console/
 └── 📂 SqlStandalone/
     └── 🐳 sql.Dockerfile
 ```
