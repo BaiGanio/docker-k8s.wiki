@@ -5,16 +5,15 @@
 <p align="center">A quick walkthrough showing how to build and containerize a .NET console application using a classic <b>Dockerfile</b>.</p>
 <a id="top"></a>
 <!-- HEADER --> 
-<p align="center">
+<p align="">
   [ <a href="#introduction">INTRODUCTION</a> ]
   · · ·
-  [ <a href="#%EF%B8%8F-check-the-system">CHECK THE SYSTEM</a> ]  
+  [ <a href="#%EF%B8%8F-check-the-system">Check The System</a> ]  
   · · ·
-  [ <a href="#%EF%B8%8F-create-the-app">CREATE THE APP</a> ]
-  <!--
+  [ <a href="#%EF%B8%8F-create-the-app">Create The App</a> ]
    · · ·
-  [ <a href="#about-me">ABOUT ME</a> ]
-  -->
+  [ <a href="#-dockerfile-explained">Dockerfile Explained</a> ]
+
    · · ·
   [ <a href="#articles">ARTICLES</a> ] 
    · · ·
