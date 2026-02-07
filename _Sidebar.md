@@ -16,6 +16,14 @@
 
 ***
 
+<h2 align="center">SQL Server</h2>
+- Image
+  - `docker pull mcr.microsoft.com/azure-sql-edge`
+- Container
+  - `docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge`
+
+***
+
 <h2 align="center">🖥️ Check The System</h2>
 
 - `dotnet --info` - checks the .NET SDK
