@@ -11,7 +11,7 @@
    · · ·
   [ <a href="#docker-compose">Docker Compose</a> ] 
    · · ·
-  [ <a href="#-clean-up-resources">Clean Up</a> ] 
+  [ <a href="#-clean-up">Clean Up</a> ] 
 </p>
 
 ## 📘 Highlights
@@ -149,7 +149,7 @@ Why this works:
 
 ---
 
-### Clean resources
+## 🧹 Clean resources
 ### 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
