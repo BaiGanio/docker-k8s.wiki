@@ -16,7 +16,7 @@
 ### ⚡ You will:
 - 📦 Create SQL Server
 - 📄 Configure Docker Compose
-- ❗Require ***** to be completed first
+- ❗Require **sql.Dockerfile** to be available in the working directory
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
