@@ -34,11 +34,10 @@ docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
-#### Step 3. Verify it's running
+#### Step 3. 🎉 Verify & connect
 ```
 docker ps
 ```
-### 4. Connect to SQL Server
   - Use Azure Data Studio, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
@@ -77,7 +76,7 @@ docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 docker ps
 ```
 ### 5. Connect to SQL Server
-  - Use Azure Data Studio, DBeaver, or sqlcmd
+  - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
