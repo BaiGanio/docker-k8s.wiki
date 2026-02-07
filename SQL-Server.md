@@ -9,7 +9,7 @@
    · · ·
   [ <a href="#-dockerfile">Dockerfile</a> ]
    · · ·
-  [ <a href="#-clean-up">Clean the Mess</a> ] 
+  [ <a href="#-clean">Clean the Mess</a> ] 
 </p>
 
 ## 📘 Highlights
@@ -89,7 +89,7 @@ docker ps
 
 ---
 
-## 🧹 Clean Up
+## 🧹 Clean
 #### Step 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
