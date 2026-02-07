@@ -15,10 +15,6 @@
 ## 📘 Highlights
 ```text
 📂 WarmUp/
-├── 📂 Console/
-|   ├── 🐳 Dockerfile
-|   ├── 📄 Console.Docker.csproj
-|   └── 📄 Program.cs 
 └── 📂 SqlStandalone/
     └── 🐳 sql.Dockerfile
 ```
