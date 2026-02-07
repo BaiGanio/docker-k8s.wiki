@@ -16,7 +16,7 @@
  </tr>
 </table>
 
-<h2 align="center">Make Sure You Have</h2>
+<h2 align="center">❗Make Sure You Have</h2>
 
 -  Docker Desktop
 - .NET SDK 8.0-preview
