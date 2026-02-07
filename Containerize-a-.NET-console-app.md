@@ -11,9 +11,8 @@
   [ <a href="#%EF%B8%8F-create-the-app">Create The App</a> ]
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile Explained</a> ]
-
    · · ·
-  [ <a href="#articles">ARTICLES</a> ] 
+  [ <a href="#-working-with-the-container">Working With The Container</a> ] 
    · · ·
   [ <a href="#why-bai-ganio">WHY BAI GANIO?</a> ] 
    · · ·
