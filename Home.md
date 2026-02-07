@@ -4,7 +4,8 @@ May your containers build, your clusters reconcile, and your YAML never betray y
 
 #### Choose your path, Tarnished: 
 - Or wander aimlessly through every article like a hollowed dev seeking meaning 
-- Relic of the ancients: [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql) 
+- Relic of the ancients: 
+  - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql) 
 
 ---
 
