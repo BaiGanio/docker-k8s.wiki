@@ -13,18 +13,18 @@
 </p>
 
 ## 📘 Highlights
-### ⚡ You will:
-- 📦 Create SQL Server
-- 📄 Configure Docker Compose
-- Have the following project structure
 ```text
 📂 WarmUp/
 ├── 📂 Console/
 ├── 📂 SqlStandalone/
+|    └── 🐳 sql.Dockerfile
 └── 📂 SqlInitDb/
     ├── 📄 geography.sql
     └── 📄 docker-compose.yaml 
 ```
+### ⚡ You will:
+- 📦 Create SQL Server
+- 📄 Configure Docker Compose
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
