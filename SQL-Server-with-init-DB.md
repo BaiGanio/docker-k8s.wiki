@@ -13,6 +13,7 @@
 </p>
 
 ## 📘 Highlights
+### Project structure
 ```text
 📂 WarmUp/
 └── 📂 SqlInitDb/
