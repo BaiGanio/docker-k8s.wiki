@@ -149,7 +149,7 @@ Why this works:
 
 ---
 
-## 🧹 Clean resources
+## 🧹 Clean Up
 ### 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
