@@ -12,7 +12,7 @@ The flame flickers, but it does not fade - not yet!<br>
 </h3>
 
 <!-- SECTION TITLE -->
-<h2 align="center">Choose Your Path, Tarnished</h1>
+<h2 align="center">Choose Your Path, Tarnished!</h1>
 <p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> * Skills: Pawn</p>
 <table align="center">
   <tr>
