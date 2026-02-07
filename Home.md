@@ -71,7 +71,7 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <td align="center">
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗚𝗿𝗮𝗽𝗵𝗤𝗟) + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕
+        Containerize a .NET Core API (GraphQl) + Company DB
       </a>
       <p align="center">***</p>
     </td>
