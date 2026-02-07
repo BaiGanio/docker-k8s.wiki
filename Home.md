@@ -28,8 +28,9 @@
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
         𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗰𝗼𝗻𝘀𝗼𝗹𝗲 𝗮𝗽𝗽
       </a>
+      <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿
+        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 (SOLO)
       </a>
     </td>
     <td>
