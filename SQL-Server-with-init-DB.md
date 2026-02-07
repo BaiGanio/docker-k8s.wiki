@@ -29,8 +29,8 @@
 ```
 Create clean directory for this example
 ```bash
-mkdir SqlinitDb
-cd SqlinitDb
+mkdir SqlInitDb
+cd SqlInitDb
 ```
 
 ## The SQL File
