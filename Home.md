@@ -17,7 +17,7 @@ The flame flickers, but it does not fade - not yet!<br>
 <table align="center">
   <tr>
     <th align="center">
-      <h1>Warm Up 🔥</h1>
+      <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area
     </th>
     <th align="center">
