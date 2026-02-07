@@ -4,7 +4,7 @@
  <tr>
   <td>
     <h3 align="center">
-    <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql">𝔤𝔢𝔬𝔤𝔯𝔞𝔭𝔥𝔶.𝔰𝔮𝔩</a>
+    <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql">geography.sql</a>
   </h3>
  </td>
 <td>
