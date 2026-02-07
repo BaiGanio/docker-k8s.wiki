@@ -1,5 +1,5 @@
 <h1 align="center">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h2>
-<h2 align="center">𝔖𝔔𝔏 𝔖𝔠𝔯𝔦𝔭𝔱𝔰</h2>
+<h2 align="center">SQL Scripts</h2>
 
 - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
 - [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
