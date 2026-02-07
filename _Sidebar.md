@@ -10,6 +10,7 @@
 
 ***
 
-<h1 align="center">Check the system</h2>
-<p>ala</p>
-<p>ala</p>
+<h2 align="center">ℭ𝔥𝔢𝔠𝔨 𝔱𝔥𝔢 𝔰𝔶𝔰𝔱𝔢𝔪</h2>
+
+<h3>dotnet --info</h3>
+<h3>docker info</h3>
