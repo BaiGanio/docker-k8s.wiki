@@ -1,38 +1,56 @@
-### Introduction
-This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker.  
-- Suitable for rapid development
-- Time for completion: `6 mins`
+[[Home|Home]]
+
+<h1 align="center"> 🚀 Containerize and Run SQL Server</h1>
+<p align="center">This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker. </p>
+<a id="top"></a>
+<!-- HEADER --> 
+<p align="center">
+  [ <a href="#quick-setup">Quick Setup</a> ]
+   · · ·
+  [ <a href="#-dockerfile">Dockerfile</a> ]
+   · · ·
+  [ <a href="#docker-compose">Docker Compose</a> ] 
+   · · ·
+  [ <a href="#-clean-up-resources">Clean Up</a> ] 
+</p>
+
+## 📘 Highlights
+### ⚡ You will create:
+- 📦 SQL Server
+- Seed data
+- 📄 Dockerfile
+- 📄 Docker Compose with SQL Server
+- 🧪 Auto-migrations on startup
+- ⏱️ Estimated time for completion: **7 minutes**
 
 ---
-### Check the System 
-- To determine which SDK you're using, simply run: 
-```powershell
-dotnet --info
-``` 
----
-### Quick setup
 
-1. Pull the SQL Server image: 
+## Quick setup
+### 1. Pull the SQL Server image: 
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
-2. Run the container:
+### 2. Run the container:
 ```
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
-3. Verify it's running
+### 3. Verify it's running
 ```
 docker ps
 ```
-4. Connect to SQL Server
+### 4. Connect to SQL Server
   - Use Azure Data Studio, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
-### Standalone Dockerfile
+## Dockerfile
 1. Create a file called `sql.Dockerfile` and paste the below code.
 ```
 # Use official SQL Server image
@@ -64,9 +82,13 @@ docker ps
   - Use Azure Data Studio, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
-### Docker Compose (SQL Server Only)
+## Docker Compose
 
 - Create `docker-compose.yaml`
 - Orchestration with `Yaml` file (SQl Server Only)
@@ -122,6 +144,11 @@ Why this works:
   -S db: Points to your database service.
   -i /geography.sql: Tells it to execute your file.
   -C: Trusts the server certificate (required for SQL 2022).
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ### Clean resources
