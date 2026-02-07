@@ -13,18 +13,18 @@ The flame flickers, but it does not fade - not yet!<br>
 
 <!-- SECTION TITLE -->
 <h2 align="center">Choose Your Path, Tarnished</h1>
-<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a></p>
+<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> * Skills: Pawn</p>
 <table align="center">
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area<br>
-      Skills: Pawn
+      Skills: Bishop
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Skills: N/A
+      Skills: Knight
     </th>
   </tr>
 
@@ -63,11 +63,13 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <th align="center">
       <h1>Medium 🟡</h1>
-      Challenge III: You will now start loosing souls
+      Challenge III: You will now start loosing souls<b>
+      Skills: Rook
     </th>
     <th align="center">
       <h1>Hard 🔴</h1>
-      Challenge IV: Boss music intensifies
+      Challenge IV: Boss music intensifies<b>
+      Skills: Queen
     </th>
   </tr>
   <tr>
@@ -87,7 +89,8 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
-      Challenge V: The DLC you fear is coming
+      Challenge V: The DLC you fear is coming<b>
+      Skills: King
     </th>
   </tr>
 <tr><td align="center" colspan="2">
