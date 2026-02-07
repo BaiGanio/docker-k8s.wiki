@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-<h1 align="center"> 🚀 Containerize and Run SQL Server</h1>
+<h1 align="center"> 🚀 Challenge I [1] - Containerize and Run SQL Server</h1>
 <p align="center">This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker. </p>
 <a id="top"></a>
 <!-- HEADER --> 
