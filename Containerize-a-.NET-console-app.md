@@ -3,6 +3,25 @@
 <h1 align="center"> 🚀 Containerizing a .NET Console App</h1>
 
 <p align="center">A quick walkthrough showing how to build and containerize a .NET console application using a classic <b>Dockerfile</b>.</p>
+<a id="top"></a>
+<!-- HEADER --> 
+<p align="center">
+  [ <a href="#introduction">INTRODUCTION</a> ]
+  · · ·
+  [ <a href="#projects">PROJECTS</a> ]  
+  · · ·
+  [ <a href="#books">BOOKS</a> ]
+  <!--
+   · · ·
+  [ <a href="#about-me">ABOUT ME</a> ]
+  -->
+   · · ·
+  [ <a href="#articles">ARTICLES</a> ] 
+   · · ·
+  [ <a href="#why-bai-ganio">WHY BAI GANIO?</a> ] 
+   · · ·
+  [ <a href="#me">ME</a> ]
+</p>
 
 ---
 
