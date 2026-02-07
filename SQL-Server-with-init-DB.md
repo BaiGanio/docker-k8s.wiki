@@ -23,9 +23,9 @@
 
 ## The working directory
 ```text
-SqlinitDb/
-├── geography.sql
-└── docker-compose.yaml 
+📂 SqlInitDb/
+├── 📄 file geography.sql
+└── 📄 docker-compose.yaml 
 ```
 Create clean directory for this example
 ```bash
