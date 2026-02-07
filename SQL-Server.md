@@ -67,15 +67,12 @@ EXPOSE 1433
 # Default command to run SQL Server
 CMD ["/opt/mssql/bin/sqlservr"]
 ```
-#### Step 1. Build the image
+#### Step 1. Build the image & run the container
 ```
 docker build -f sql.Dockerfile -t test-sqlserver .
-```
-#### Step 2. Run the container
-```
 docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 ```
-#### Step 3. Verify & Connect to SQL Server
+#### Step 2. Verify & Connect to SQL Server
 ```
 docker ps
 ```
