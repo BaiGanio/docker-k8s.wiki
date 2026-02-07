@@ -24,7 +24,7 @@
     
 ***
 
-<h2 align="center">Build & Run</h2>
+<h2 align="center">🛠️ Build & Run</h2>
 
 - (Windows/Linux)
   - `docker-compose up` 
