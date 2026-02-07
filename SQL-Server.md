@@ -5,7 +5,7 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#quick-setup">Quick Setup</a> ]
+  [ <a href="#-quick-setup">Quick Setup</a> ]
    · · ·
   [ <a href="#-dockerfile">Dockerfile</a> ]
    · · ·
@@ -21,7 +21,7 @@
 
 ---
 
-## Quick setup
+## 🛠️ Quick setup
 You can use your favorite terminal ;/
 #### Step 1. Pull the SQL Server image 
 ```powershell 
