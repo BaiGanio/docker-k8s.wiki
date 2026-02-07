@@ -63,12 +63,12 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <th align="center">
       <h1>Medium 🟡</h1>
-      Challenge III: You will now start loosing souls<b>
+      Challenge III: You will now start loosing souls<br>
       Skills: Rook
     </th>
     <th align="center">
       <h1>Hard 🔴</h1>
-      Challenge IV: Boss music intensifies<b>
+      Challenge IV: Boss music intensifies<br>
       Skills: Queen
     </th>
   </tr>
@@ -89,7 +89,7 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
-      Challenge V: The DLC you fear is coming<b>
+      Challenge V: The DLC you fear is coming<br>
       Skills: King
     </th>
   </tr>
