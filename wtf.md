@@ -1,3 +1,36 @@
+<table align="center">
+  <tr>
+    <th align="center">
+      <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
+      The Tutorial Area
+    </th>
+    <th align="center">
+      <h1>𝔈𝔞𝔰𝔶 🟢</h1>
+      Enemies still politely wait their turn
+    </th>
+  </tr>
+
+  <tr>
+    <!-- WARM UP LINKS -->
+    <td align="">
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
+        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗰𝗼𝗻𝘀𝗼𝗹𝗲 𝗮𝗽𝗽
+      </a>
+    </td>
+    <td align="">
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
+        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 (𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕)
+      </a>
+      <br>
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
+        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜) + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
 # 🚀 Containerizing a .NET Console App
 
 A quick walkthrough showing how to build and containerize a .NET console application using a classic `Dockerfile`.
