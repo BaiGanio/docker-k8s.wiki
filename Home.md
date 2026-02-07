@@ -1,6 +1,6 @@
 <!-- MAIN TITLE -->
 <h1 align="center">Welcome, Unkindled one!</h1>
-
+<p align="center">(Dark Souls version)</p>
 <!-- INTRO PARAGRAPH -->
 <h3 align="center">
 ***<br>
