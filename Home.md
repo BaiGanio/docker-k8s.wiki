@@ -29,29 +29,29 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗰𝗼𝗻𝘀𝗼𝗹𝗲 𝗮𝗽𝗽
+        [0] .NET console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [1] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 (Server Only)
+        [1] SQL Server (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [2] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 + (Geography DB)
+        [2] SQL Server with DB (Geography)
       </a>
       <p align="center">***</p>
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [0] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜)
+        [0] .NET Minimal API (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [1] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜 + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕)
+        [1] .NET Minimal API + DB (Geography)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [2] Containerize a .NET Core API (Minimal API + DB Seed)
+        [2] .NET Minimal API + DB Seed
       </a>
       <br>
       <p align="center">***</p>
@@ -71,13 +71,13 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <td align="center">
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
-        Containerize a .NET Core API (GraphQl) + Company DB
+        [0] .NET Core API (GraphQL) + Company DB
       </a>
       <p align="center">***</p>
     </td>
     <td align="center">
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS">
-        𝗛𝗼𝘀𝘁𝗶𝗻𝗴 𝗼𝘃𝗲𝗿 𝗛𝗧𝗧𝗣𝗦
+        [0] Hosting over HTTPS
       </a>
       <p align="center">***</p>
     </td>
