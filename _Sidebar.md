@@ -1,18 +1,12 @@
-### _Craftsman menu_<br/>
+<h1>ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h2>
+
 ***
 
-<table >
- <tr><th>
-  <h2 align="left">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h2>
- </th></tr>
- <tr><td>
-  <p align="center">
+ <h3 align="center">
   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql">𝔤𝔢𝔬𝔤𝔯𝔞𝔭𝔥𝔶.𝔰𝔮𝔩</a>
   <br>
   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql">𝔠𝔬𝔪𝔭𝔞𝔫𝔶.𝔰𝔮𝔩</a>
-</p>
- </td></tr>
-</table>
+</h3>
 
 ***
 #### `Articles`
