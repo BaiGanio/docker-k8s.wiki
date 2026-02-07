@@ -18,11 +18,13 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
-      Challenge I: The Tutorial Area
+      Challenge I: The Tutorial Area<br>
+      Skills: Pawn
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
-      Challenge II: Enemies still politely wait their turn
+      Challenge II: Enemies still politely wait their turn<br>
+      Skills: N/A
     </th>
   </tr>
 
