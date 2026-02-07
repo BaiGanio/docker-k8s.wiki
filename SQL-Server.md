@@ -31,8 +31,6 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
-  - `SA_PASSWORD` must meet SQL Server’s complexity requirements
-  - Port `1433` maps SQL Server to your host
 #### Step 3. 🎉 Verify & Connect to SQL Server
 ```
 docker ps
