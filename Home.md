@@ -29,7 +29,7 @@
         [2] Containerize SQL Server with init DB (Geography)
       </a>
 <br>
-      <p align="center">***</p>   
+      <p align="center">***</p>
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
