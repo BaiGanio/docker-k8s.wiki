@@ -29,15 +29,18 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] .NET console app
+        [0] System Setup
+      </a>
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
+        [1] .NET console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [1] SQL Server (only)
+        [2] SQL Server (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [2] SQL Server with init DB (Geography)
+        [3] SQL Server with init DB (Geography)
       </a>
       <p align="center">***</p>
     </td>
