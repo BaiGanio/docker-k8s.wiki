@@ -14,7 +14,7 @@
    · · ·
   [ <a href="#-working-with-the-container">Working With The Container</a> ] 
    · · ·
-  [ <a href="#why-bai-ganio">WHY BAI GANIO?</a> ] 
+  [ <a href="#-clean-up-resources">Clean Up</a> ] 
    · · ·
   [ <a href="#me">ME</a> ]
 </p>
