@@ -41,9 +41,13 @@ docker ps
   - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
-<p align="right" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
+<p align="left" style="font-size: 90%; opacity: 0.7;" id>
+  [<a href="#clean-up">Clean Up</a>]
 </p>
+
+<h2 align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</h2>
 
 ---
 
