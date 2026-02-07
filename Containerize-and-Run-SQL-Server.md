@@ -38,7 +38,7 @@ docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test
 ```
 docker ps
 ```
-  - Use Azure Data Studio, DBeaver, or sqlcmd
+  - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
