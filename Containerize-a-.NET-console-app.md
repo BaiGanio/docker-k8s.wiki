@@ -43,11 +43,16 @@
 ## 🛠️ Create the App
 
 Choose or create a working directory for this walkthrough.
-
+```text
+📂 Console/
+├── 🐳 Dockerfile
+├── 📄 Console.Docker.csproj
+└── 📄 Program.cs 
+```
 ### 1. Create a new console project
 
 ```powershell
-dotnet new console -n DotNet.Docker -o App
+dotnet new console -n Console.Docker -o Console
 ```
 ### 2. Run the app
 
