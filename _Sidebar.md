@@ -10,6 +10,11 @@
 
 
 </td>
+<td>
+<a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
+
+
+</td>
  </tr>
 </table>
 
