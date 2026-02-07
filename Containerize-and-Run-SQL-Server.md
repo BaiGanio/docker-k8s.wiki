@@ -23,8 +23,7 @@
 
 ---
 
-## Quick setup
-Terminal only
+## Quick setup (terminal only)
 #### Step 1. Pull the SQL Server image: 
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
@@ -49,7 +48,7 @@ docker ps
 ---
 
 ## Dockerfile
-Create working directory and from in it name your own Dockerfile
+Create a working directory and from in it name your own Dockerfile
 #### SqlStandalone/sql.Dockerfile
 ```
 # Use official SQL Server image
