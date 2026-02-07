@@ -29,14 +29,6 @@
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
 > That’s why we use a traditional **Dockerfile**.
 
-### Before You Begin
-
-#### Make Sure You Have:
-- Docker Desktop
-- .NET SDK 8.0-preview
-- A terminal (PowerShell, Bash, etc.)
-- Optional: VS Code
-
 ### What You Will Build
 
 #### You will create:
@@ -45,16 +37,6 @@
 - A multi-stage Docker image
 - A runnable container that prints a colorful counter
 - A clean workflow for building, running, and cleaning up
----
-
-## 🖥️ Check the System
-
-To verify your installed .NET SDK:
-
-```powershell
-dotnet --info
-```
-
 ---
 
 ## 🛠️ Create the App
