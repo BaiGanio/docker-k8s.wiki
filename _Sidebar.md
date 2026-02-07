@@ -1,9 +1,8 @@
 <h1 align="center">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h1>
 
 - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql)
-- <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
-
-- <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
+- [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json)
+- [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json)
 
 
 ---
