@@ -24,27 +24,27 @@ The flame flickers, but it does not fade - not yet!
   </tr>
 
   <tr>
-    <td align="center">
+    <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗰𝗼𝗻𝘀𝗼𝗹𝗲 𝗮𝗽𝗽
+        [0] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗰𝗼𝗻𝘀𝗼𝗹𝗲 𝗮𝗽𝗽
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 (Server Only)
+        [1] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 (Server Only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 + (Geography DB)
+        [2] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮𝗻𝗱 𝗥𝘂𝗻 𝗦𝗤𝗟 𝗦𝗲𝗿𝘃𝗲𝗿 + (Geography DB)
       </a>
       <p align="center">***</p>
     </td>
-    <td align="center">
+    <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜)
+        [0] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜 + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕)
+        [1] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜 + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕)
       </a>
       <br>
       <p align="center">***</p>
