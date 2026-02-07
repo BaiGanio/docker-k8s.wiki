@@ -6,8 +6,6 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="">
-  [ <a href="#%EF%B8%8F-check-the-system">Check The System</a> ]  
-  · · ·
   [ <a href="#%EF%B8%8F-create-the-app">Create The App</a> ]
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile Explained</a> ]
@@ -15,8 +13,6 @@
   [ <a href="#-working-with-the-container">Working With The Container</a> ] 
    · · ·
   [ <a href="#-clean-up-resources">Clean Up</a> ] 
-   · · ·
-  [ <a href="#me">ME</a> ]
 </p>
 
 ---
