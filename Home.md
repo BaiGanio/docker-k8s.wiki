@@ -50,7 +50,7 @@ The flame flickers, but it does not fade - not yet!<br>
         [1] .NET Minimal API + DB (Geography)
       </a>
       <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/.NET-Minimal-API-&-DB-Seed">
         [2] .NET Minimal API + DB Seed
       </a>
       <br>
