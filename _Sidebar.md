@@ -9,6 +9,12 @@
  </td>
 <td>
   <h3 align="center">
+   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">company.sql</a>
+  </h3>
+
+</td>
+<td>
+  <h3 align="center">
    <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
   </h3>
 
