@@ -1,39 +1,58 @@
 [[Home|Home]]
 
-### Introduction
-This demo aims to show you how quickly you can create and containerized .NET console application.  
-- suitable for rapid development
-- original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
-- demo SDK and Runtime: `8.0-preview`
-- time for completion: `3 mins`
+# 🚀 Containerizing a .NET Console App
 
-NOTE: For now, `console` applications doesn't benefit from the `built-in docker support`. Thus why, standart old-school `Dockerfile` is used.
+A quick walkthrough showing how to build and containerize a .NET console application using a classic `Dockerfile`.
+
+---
+
+## 📘 Introduction
+This demo highlights:
+
+- ⚡ Rapid development workflow  
+- 📄 Original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows  
+- 🧪 SDK & Runtime: `8.0-preview`  
+- ⏱️ Estimated time: **3 minutes**
+
+> **ℹ️ Note**  
+> Console apps currently **do not** benefit from built‑in Docker support in .NET.  
+> That’s why we use a traditional `Dockerfile`.
 
 
 ---
 
-### Check the System
-- To determine which SDK you're using, simply run: 
+## 🖥️ Check the System
+
+To verify your installed .NET SDK:
+
 ```powershell
 dotnet --info
-``` 
+```
 
 ---
 
-### Create the App
-Be wise and choose/create working directory for this walkthrough.
+## 🛠️ Create the App
 
-- In your favorite shell execute: 
-```powershell 
+Choose or create a working directory for this walkthrough.
+
+### 1. Create a new console project
+
+```powershell
 dotnet new console -n DotNet.Docker -o App
 ```
-- To outputs in the terminal `Hello World!` switch to directory and run the application:
-```
+### 2. Run the app
+
+```powershell
 cd App
 dotnet run
 ```
-- `code .` for **VS Code** or optionally use **Notepad++**
-- replace within `Program.cs` file the following code that counts numbers every second:
+
+### 3. Open the project
+
+- `code .` for **VS Code**
+- or use **Notepad++**
+
+### 4. Replace `Program.cs` with:
 
 ```csharp
 var counter = 0;
@@ -54,15 +73,15 @@ static void TextColorizer(string text)
 }
 ```
 
-- To count to seven:
-```
+### 5. Run with a parameter
+
+```powershell
 dotnet run -- 7
 ```
-
 ---
 
-### Dockerfile debunked
-Create `Dockerfile` within the `App` directory and copy/paste the example from below:
+## 🐳 Dockerfile Explained
+Create a file named `Dockerfile` inside the `App` directory:
 ```docker
 FROM mcr.microsoft.com/dotnet/sdk:8.0-preview AS build-env
 WORKDIR /App
@@ -80,36 +99,37 @@ WORKDIR /App
 COPY --from=build-env /App/out .
 ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
 ```
-- Build the image by executing:
+### Build the image
 ```
 docker build -t colorized-counter-image -f Dockerfile .
 ```
-- Single run with parameters: 
+### Run it once with parameters
 ```
 docker run -it --rm colorized-counter-image 7
 ```
 
-NOTE: With `docker run -it`, the `Ctrl+C` command will stop the **process** that is running in the container, which in turn, stops the container. Since the `--rm` parameter was provided, the container is automatically deleted when the process is stopped.
-
+> **💡 Tip**  
+> `-it` allows stopping the running process with **Ctrl+C**.  
+> `--rm` removes the container automatically afterward.
 ---
 
-### The Container
-Now that we have an image that contains the console app, we can create a newly container. To create a container called `core-counter` based on the `colorized-counter-image` execute:
+## 📦 Working With the Container
+Create a container named `core-counter`:
 
 ```
 docker create --name core-counter colorized-counter-image
-``` 
-```
 docker start core-counter
 ```
-- To see the containers that are running:
+
+List running containers:
+
 ```
 docker ps
 ```
 
 ---
 
-### Clean resources
+## 🧹 Clean Up Resources
 
 - Stop and remove the container:
 ```
