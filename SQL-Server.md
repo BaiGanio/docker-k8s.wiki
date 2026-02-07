@@ -9,16 +9,14 @@
    · · ·
   [ <a href="#-dockerfile">Dockerfile</a> ]
    · · ·
-  [ <a href="#docker-compose">Docker Compose</a> ] 
-   · · ·
-  [ <a href="#-clean-up">Clean Up</a> ] 
+  [ <a href="#-clean-up">Clean the Mess</a> ] 
 </p>
 
 ## 📘 Highlights
-You'll acknowledge the two quick ways to spin SQL Server container
-### ⚡ You will create:
-- 📦 SQL Server
-- 📄 Dockerfile
+### ⚡ You will:
+- 📦 Create SQL Server
+- 📄 Configure Dockerfile
+- :scroll: Acknowledge the two quick ways to spin SQL Server container
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
