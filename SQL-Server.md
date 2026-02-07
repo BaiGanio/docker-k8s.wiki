@@ -50,7 +50,7 @@ docker ps
 
 ---
 
-## Dockerfile
+## 🐳 Dockerfile
 Create a working directory and from in it name your own Dockerfile
 #### SqlStandalone/sql.Dockerfile
 ```
