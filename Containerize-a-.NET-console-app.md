@@ -22,8 +22,8 @@
 
 - Create .NET console app
 - 📄 Configure multi-stage Docker image
-- A runnable container that prints a colorful counter
-- 🧪 A clean workflow for building, running, and cleaning up 
+- Have a runnable container that prints a colorful counter
+- 🧪 Have a clean workflow for building, running, and cleaning up 
 - Have the following project structure
 ```text
 📂 Console/
@@ -39,14 +39,6 @@
 ---
 
 ## 🛠️ Create the App
-
-Choose or create a working directory for this walkthrough.
-```text
-📂 Console/
-├── 🐳 Dockerfile
-├── 📄 Console.Docker.csproj
-└── 📄 Program.cs 
-```
 ### 1. Create a new console project
 
 ```powershell
@@ -55,7 +47,7 @@ dotnet new console -n Console.Docker -o Console
 ### 2. Run the app
 
 ```powershell
-cd App
+cd Console
 dotnet run
 ```
 
@@ -109,7 +101,7 @@ Counter: 3 -> Cyan
 Create a file named `Dockerfile` inside the `App` directory:
 ```docker
 FROM mcr.microsoft.com/dotnet/sdk:8.0-preview AS build-env
-WORKDIR /App
+WORKDIR /Console
 
 # Copy everything
 COPY . ./
@@ -121,8 +113,8 @@ RUN dotnet publish -c Release -o out
 # Build runtime image
 FROM mcr.microsoft.com/dotnet/aspnet:8.0-preview
 WORKDIR /App
-COPY --from=build-env /App/out .
-ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
+COPY --from=build-env /Console/out .
+ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
 #### Why multi-stage builds?
 
