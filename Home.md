@@ -1,19 +1,26 @@
-Welcome `docker-k8s` wiki! 
+Welcome, **Unkindled One**, to the `docker-k8s` wiki.  
+May your containers build, your clusters reconcile, and your YAML never betray you.
 
-#### Check the articles based on the level and curiosity ;/
-- or just play it from start to end
-- [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
+#### Choose your path, Tarnished:
+- Or wander aimlessly through every article like a hollowed dev seeking meaning  
+- Relic of the ancients: [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
+
 ---
 
-#### Warm Up
+#### 🔥 Warm Up (The Tutorial Area)
 - [Containerize a .NET console app](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app)
-#### Easy
+
+#### 🟢 Easy (Enemies still politely wait their turn)
 - [Containerize and Run SQL Server (Bonus: Geography DB)](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server)
 - [Containerize a .NET Core API (Minimal API support) + Geography DB](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support))
-#### Medium
+
+#### 🟡 Medium (You will now start losing souls)
 - [Containerize a .NET Core API (GraphQL support) + Geography DB](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support))
-#### Hard
+
+#### 🔴 Hard (Boss music intensifies)
 - [Hosting over HTTPS](https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS)
-#### Proficient
-- // TBA...
+
+#### 🟣 Proficient (The DLC you fear is coming)
+- // TBA… (A challenge so great it has not yet been forged)
+
 ---
