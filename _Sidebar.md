@@ -46,7 +46,7 @@
 
 ***
 
-<h2 align="center">SQL Server</h2>
+<h2 align="center">Quick SQL Server</h2>
 
 - Image
   - `docker pull mcr.microsoft.com/azure-sql-edge`
