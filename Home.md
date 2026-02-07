@@ -1,18 +1,5 @@
-<!-- MAIN TITLE -->
-<h1 align="center">Welcome, Unkindled one!</h1>
-<p align="center">(Dark Souls version)</p>
-<!-- INTRO PARAGRAPH -->
-<h3 align="center">
-***<br>
-Here, among clusters and containers, you shall trace the paths of those who came before You.<br>
-***<br>
-May your containers build, your clusters reconcile, and your YAML remain untainted by traitorous indentation.<br>
-The flame flickers, but it does not fade - not yet!<br>
-***
-</h3>
-
 <!-- SECTION TITLE -->
-<h2 align="center">Choose Your Path, Tarnished!</h1>
+<h1 align="center">Choose Your Path, Tarnished!</h1>
 <p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Skills: 1</p>
 <table align="center">
   <tr>
