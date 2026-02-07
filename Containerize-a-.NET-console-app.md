@@ -26,10 +26,11 @@
 - 🧪 Have a clean workflow for building, running, and cleaning up 
 - Have the following project structure
 ```text
-📂 Console/
-├── 🐳 Dockerfile
-├── 📄 Console.Docker.csproj
-└── 📄 Program.cs 
+📂 WarmUp/
+└── 📂 Console/
+    ├── 🐳 Dockerfile
+    ├── 📄 Console.Docker.csproj
+    └── 📄 Program.cs 
 ```
 - ⏱️ Estimated time for completion: **3 minutes**
 > **❗NOTE**  
