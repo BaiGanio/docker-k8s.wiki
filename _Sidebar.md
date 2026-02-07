@@ -9,7 +9,7 @@
  </td>
 <td>
   <h3 align="center">
-   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql">𝔠𝔬𝔪𝔭𝔞𝔫𝔶.𝔰𝔮𝔩</a>
+   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
   </h3>
 
 </td>
