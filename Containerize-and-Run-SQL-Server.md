@@ -1,5 +1,7 @@
 [[Home|Home]]
 
+
+
 <h1 align="center"> 🚀 Containerize and Run SQL Server</h1>
 <p align="center">This demo aims to show you how quickly you can create, containerize and run SQL Server with Docker. </p>
 <a id="top"></a>
@@ -14,7 +16,7 @@
   [ <a href="#-clean-up">Clean Up</a> ] 
 </p>
 
-## 📘 Highlights
+## 📘 :memo: Highlights
 ### ⚡ You will create:
 - 📦 SQL Server
 - 📄 Dockerfile
@@ -85,80 +87,17 @@ docker ps
 
 ---
 
-## Docker Compose
-
-- Create `docker-compose.yaml`
-- Orchestration with `Yaml` file (SQl Server Only)
-
-```yaml
-version: '3.8'
-services:
-  sqlserver:
-    image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: test-sqlserver
-    ports:
-      - "1433:1433"
-    environment:
-      - ACCEPT_EULA=Y
-      - SA_PASSWORD=P@ssw0rd
-```
-
-- Run:
-```
-docker compose up -d
-```
-
-- Orchestration with `Yaml` file *(SQl Server + DB)*
-  - Note the next section and clean resources before this example
-  - You can check and download our ready to use [geography.sql](https://github.com/BaiGanio/docker-k8s/blob/master/src/files/geography.sql) file.
-```yaml
-services:
-  db:
-    image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: test-sqlserver
-    environment:
-      - ACCEPT_EULA=Y
-      - MSSQL_SA_PASSWORD=P@ssw0rd
-    ports:
-      - "1433:1433"
-
-  db-init:
-    image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: db-init
-    depends_on:
-      - db
-    volumes:
-      - ./geography.sql:/geography.sql
-    # This command waits 15s for the DB to wake up, then runs the script
-    command: >
-      bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /geography.sql -C"
-```
-
-Why this works:
-- db service: Starts the actual engine.
-- db-init service: A helper that stays alive just long enough to run the command.
-- sqlcmd: This is the official tool to "feed" the SQL file into the engine.
-  -S db: Points to your database service.
-  -i /geography.sql: Tells it to execute your file.
-  -C: Trusts the server certificate (required for SQL 2022).
-
-<p align="right" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
-</p>
-
----
-
 ## 🧹 Clean Up
-### 1. Stop and Remove the Container
+#### Step 1. Stop and Remove the Container
 ```
 docker stop test-sqlserver
 docker rm test-sqlserver
 ```
-### 2. Remove the Image (if custom-built)
+#### Step 2. Remove the Image (if custom-built)
 ```
 docker rmi test-sqlserver
 ```
-### 3. Remove Volumes (if used)
+#### Step 3. Remove Volumes (if used)
 ```
 docker volume ls        # list volumes
 docker volume rm sqlvolume
