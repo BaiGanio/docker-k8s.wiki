@@ -24,7 +24,7 @@ The flame flickers, but it does not fade - not yet!<br>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Rank: Pawn · · · Skills: 3
+      Rank: Bishop · · · Skills: 3
     </th>
   </tr>
 
@@ -65,12 +65,12 @@ The flame flickers, but it does not fade - not yet!<br>
     <th align="center">
       <h1>Medium 🟡</h1>
       Challenge III: You will now start loosing souls<br>
-      Skills: Rook
+      Rank: Rook · · · Skills: 5
     </th>
     <th align="center">
       <h1>Hard 🔴</h1>
       Challenge IV: Boss music intensifies<br>
-      Skills: Queen
+      Rank: Queen · · · Skills: 9
     </th>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ The flame flickers, but it does not fade - not yet!<br>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
       Challenge V: The DLC you fear is coming<br>
-      Skills: King
+      Rank: King · · · Skills: 4
     </th>
   </tr>
 <tr><td align="center" colspan="2">
