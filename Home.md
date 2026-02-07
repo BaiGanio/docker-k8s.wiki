@@ -47,6 +47,7 @@
       </a>
     </td>
   </tr>
+  <tr><td align="center" colspan="2"></td></tr>
   <tr>
     <th align="center">
       <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
@@ -75,6 +76,7 @@
       𝗧𝗵𝗲 𝗗𝗟𝗖 𝘆𝗼𝘂 𝗳𝗲𝗮𝗿 𝗶𝘀 𝗰𝗼𝗺𝗶𝗻𝗴
     </th>
   </tr>
+  <tr><td align="center" colspan="2"></td></tr>
 <tr><td align="center" colspan="2">
 <p align="center">
   // 𝗧𝗕𝗔… (𝗔 𝗰𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲 𝘀𝗼 𝗴𝗿𝗲𝗮𝘁𝗲 𝗶𝘁 𝗵𝗮𝘀 𝗻𝗼𝘁 𝘆𝗲𝘁 𝗯𝗲𝗲𝗻 𝗳𝗼𝗿𝗴𝗲𝗱)
