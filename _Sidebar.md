@@ -15,7 +15,7 @@
 
 ***
 
-<h2 align="center">Check The System</h2>
+<h2 align="center">🖥️ Check The System</h2>
 
 - `dotnet --info` - checks the .NET SDK
 - `docker info` - basic Docker info
