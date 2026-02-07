@@ -6,12 +6,12 @@
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area<br>
-      Rank: Knight · · · Skills: 3
+      Rank: Knight · · · Power: 3
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Rank: Bishop · · · Skills: 3
+      Rank: Bishop · · · Power: 3
     </th>
   </tr>
 
