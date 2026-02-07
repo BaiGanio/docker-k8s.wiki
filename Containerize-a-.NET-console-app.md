@@ -22,7 +22,7 @@
 
 - ⚡ Rapid development workflow  
 - 📄 Original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows  
-- 🧪 SDK & Runtime: `8.0-preview`  
+- 🧪 SDK & Runtime: `.NET 10.0-preview`  
 - ⏱️ Estimated time: **3 minutes**
 
 ### What You Will Build
