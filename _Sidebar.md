@@ -3,14 +3,11 @@
  <tr>
  <tr>
   <td>
-    <h3 align="center">
-    <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql">geography.sql</a>
-  </h3>
+  <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql">geography.sql</a>
  </td>
 <td>
-  <h3 align="center">
-   <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
-  </h3>
+<a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json">planets.json</a>
+
 
 </td>
  </tr>
