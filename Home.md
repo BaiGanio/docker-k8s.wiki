@@ -13,18 +13,18 @@ The flame flickers, but it does not fade - not yet!<br>
 
 <!-- SECTION TITLE -->
 <h2 align="center">Choose Your Path, Tarnished!</h1>
-<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> * Skills: Pawn</p>
+<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Skills: 1</p>
 <table align="center">
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area<br>
-      Skills: Bishop
+      Rank: Knight · · · Skills: 3
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Skills: Knight
+      Rank: Pawn · · · Skills: 3
     </th>
   </tr>
 
@@ -41,7 +41,8 @@ The flame flickers, but it does not fade - not yet!<br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
         [2] SQL Server with init DB (Geography)
       </a>
-      <p align="center">***</p>
+<br>
+      <p align="center">***</p>   
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
