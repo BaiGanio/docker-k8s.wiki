@@ -32,7 +32,7 @@ The flame flickers, but it does not fade - not yet!<br>
         [0] .NET console app
       </a>
       <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
         [1] SQL Server (only)
       </a>
       <br>
