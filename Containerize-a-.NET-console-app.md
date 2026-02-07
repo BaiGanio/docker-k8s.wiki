@@ -17,23 +17,21 @@
 
 ---
 
-## 📘 Introduction
-### Highlights
+## 📘 Highlights
+### ⚡ You will:
 
-- ⚡ Rapid development workflow  
-- 📄 Original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows  
-- 🧪 SDK & Runtime: `.NET 10.0-preview`  
-- ⏱️ Estimated time: **3 minutes**
-
-### What You Will Build
-
-#### You will create:
-
-- A .NET console app
-- A multi-stage Docker image
+- Create .NET console app
+- 📄 Configure multi-stage Docker image
 - A runnable container that prints a colorful counter
-- A clean workflow for building, running, and cleaning up
-
+- 🧪 A clean workflow for building, running, and cleaning up 
+- Have the following project structure
+```text
+📂 Console/
+├── 🐳 Dockerfile
+├── 📄 Console.Docker.csproj
+└── 📄 Program.cs 
+```
+- ⏱️ Estimated time for completion: **3 minutes**
 > **❗NOTE**  
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
 > That’s why we use a traditional **Dockerfile**.
