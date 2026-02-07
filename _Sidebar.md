@@ -10,10 +10,17 @@
 
 - `dotnet --info` - checks the .NET SDK
 - `docker info` - basic Docker info
-- `docker-compose up` (Windows/Linux)
-  - MacBook Pro with M1 Pro chip:
-    - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
 - `az -- version` - Azure CLI
   - macOS: 
-    - `brew update && brew install azure-cli`
+    
+***
+
+<h2 align="center">𝔅𝔲𝔦𝔩𝔡 & ℜ𝔲𝔫</h2>
+
+- (Windows/Linux)
+  - `docker-compose up` 
+- MacBook Pro with M1 Pro chip:
+  - `brew update && brew install azure-cli`
+  - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
+
 ***
