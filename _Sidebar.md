@@ -6,7 +6,7 @@
 
 ***
 
-<h2 align="center">ℭ𝔥𝔢𝔠𝔨 𝔱𝔥𝔢 𝔰𝔶𝔰𝔱𝔢𝔪</h2>
+<h2 align="center">Check The System</h2>
 
 - `dotnet --info` - checks the .NET SDK
 - `docker info` - basic Docker info
@@ -15,7 +15,7 @@
     
 ***
 
-<h2 align="center">𝔅𝔲𝔦𝔩𝔡 & ℜ𝔲𝔫</h2>
+<h2 align="center">Build & Run</h2>
 
 - (Windows/Linux)
   - `docker-compose up` 
