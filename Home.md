@@ -41,7 +41,7 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/.NET-Minimal-API-&-DB-Seed">
-        [2] .NET Minimal API + DB Seed
+        [2] .NET Minimal API + DB Seed & Migrations
       </a>
       <br>
       <p align="center">***</p>
