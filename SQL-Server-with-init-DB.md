@@ -47,7 +47,7 @@ services:
       bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /geography.sql -C"
 ```
 
-#### Why this will works:
+#### Why this will work? 🧐
 - **db** service: Starts the actual engine.
 - **db-init** service: A helper that stays alive just long enough to run the command.
 - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
