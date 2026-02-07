@@ -15,6 +15,7 @@
 </p>
 
 ## 📘 Highlights
+You'll acknowledge the two quick ways to spin SQL Server container
 ### ⚡ You will create:
 - 📦 SQL Server
 - 📄 Dockerfile
