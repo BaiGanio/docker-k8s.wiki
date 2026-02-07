@@ -3,7 +3,9 @@
 
 <!-- INTRO PARAGRAPH -->
 <h3 align="center">
+***<br>
 Here, among clusters and containers, you shall trace the paths of those who came before You.<br>
+***<br>
 May your containers build, your clusters reconcile, and your YAML remain untainted by traitorous indentation.<br>
 The flame flickers, but it does not fade - not yet!
 </h3>
