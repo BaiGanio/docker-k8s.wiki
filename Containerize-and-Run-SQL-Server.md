@@ -24,17 +24,17 @@
 ---
 
 ## Quick setup
-### 1. Pull the SQL Server image: 
+#### Step 1. Pull the SQL Server image: 
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
-### 2. Run the container:
+#### Step 2. Run the container:
 ```
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
   - `SA_PASSWORD` must meet SQL Server’s complexity requirements
   - Port `1433` maps SQL Server to your host
-### 3. Verify it's running
+#### Step 3. Verify it's running
 ```
 docker ps
 ```
