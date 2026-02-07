@@ -14,11 +14,11 @@ The flame flickers, but it does not fade - not yet!
 <table align="center">
   <tr>
     <th align="center">
-      <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
+      <h1>Warm Up 🔥</h1>
       The Tutorial Area
     </th>
     <th align="center">
-      <h1>𝔈𝔞𝔰𝔶 🟢</h1>
+      <h1>Easy 🟢</h1>
       Enemies still politely wait their turn
     </th>
   </tr>
@@ -53,11 +53,11 @@ The flame flickers, but it does not fade - not yet!
   
   <tr>
     <th align="center">
-      <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
+      <h1>Medium 🟡</h1>
       You will now start loosing souls
     </th>
     <th align="center">
-      <h1>𝔥𝔞𝔯𝔡 🔴</h1>
+      <h1>Hard 🔴</h1>
       Boss music intensifies
     </th>
   </tr>
@@ -77,7 +77,7 @@ The flame flickers, but it does not fade - not yet!
   </tr>
   <tr>
     <th align="center" colspan="2">
-      <h1>𝔓𝔯𝔬𝔣𝔦𝔠𝔦𝔢𝔫𝔱 🟣</h1>
+      <h1>Proficient 🟣</h1>
       𝗧𝗵𝗲 𝗗𝗟𝗖 𝘆𝗼𝘂 𝗳𝗲𝗮𝗿 𝗶𝘀 𝗰𝗼𝗺𝗶𝗻𝗴
     </th>
   </tr>
