@@ -12,5 +12,5 @@
 - `docker info` - basic Docker info
 - `az -- version` - Azure CLI
   - macOS: 
-  - `brew update && brew install azure-cli`
+    - `brew update && brew install azure-cli`
 ***
