@@ -16,17 +16,19 @@
 ### ⚡ You will:
 - 📦 Create SQL Server
 - 📄 Configure Docker Compose
-- ❗Require **sql.Dockerfile** to be available in the working directory from [[Challenge I][1]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+- Have the following project structure
+```text
+📂 WarmUp/
+├── 📂 Console/
+├── 📂 SqlStandalone/
+└── 📂 SqlInitDb/
+    ├── 📄 geography.sql
+    └── 📄 docker-compose.yaml 
+```
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
 
-## The working directory
-```text
-📂 SqlInitDb/
-├── 📄 geography.sql
-└── 📄 docker-compose.yaml 
-```
 Create clean directory for this example
 ```bash
 mkdir SqlInitDb
