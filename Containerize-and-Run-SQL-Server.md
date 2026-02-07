@@ -18,17 +18,17 @@
 ### ⚡ You will create:
 - 📦 SQL Server
 - 📄 Dockerfile
-- 📄 Docker Compose with SQL Server service
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
 
 ## Quick setup
-#### Step 1. Pull the SQL Server image: 
+You can use your favorite terminal ;/
+#### Step 1. Pull the SQL Server image 
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
-#### Step 2. Run the container:
+#### Step 2. Run the container
 ```
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 ```
@@ -44,8 +44,6 @@ docker ps
 <h4 align="left" style="font-size: 90%; opacity: 0.7;" id>
   Step 4. <a href="#-clean-up">🧹 Clean Up</a>
 </h4>
-
-You can use your favorite terminal ;/
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
@@ -84,6 +82,10 @@ docker ps
 ```
   - Use VS Code, DBeaver, or sqlcmd
   - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
+
+<h4 align="left" style="font-size: 90%; opacity: 0.7;" id>
+  Step 4. <a href="#-clean-up">🧹 Clean Up</a>
+</h4>
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
