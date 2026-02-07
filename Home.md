@@ -50,6 +50,10 @@ The flame flickers, but it does not fade - not yet!<br>
         [1] 𝗖𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝗶𝘇𝗲 𝗮 .𝗡𝗘𝗧 𝗖𝗼𝗿𝗲 𝗔𝗣𝗜 (𝗠𝗶𝗻𝗶𝗺𝗮𝗹 𝗔𝗣𝗜 + 𝗚𝗲𝗼𝗴𝗿𝗮𝗽𝗵𝘆 𝗗𝗕)
       </a>
       <br>
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
+        [2] Containerize a .NET Core API (Minimal API + DB Seed)
+      </a>
+      <br>
       <p align="center">***</p>
     </td>
   </tr>
