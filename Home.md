@@ -13,7 +13,7 @@ The flame flickers, but it does not fade - not yet!<br>
 
 <!-- SECTION TITLE -->
 <h2 align="center">Choose Your Path, Tarnished</h1>
-
+<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a></p>
 <table align="center">
   <tr>
     <th align="center">
@@ -29,19 +29,15 @@ The flame flickers, but it does not fade - not yet!<br>
   <tr>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] System Setup (Windows/Linux/macOS)
-      </a>
-      <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [1] .NET console app
+        [0] .NET console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [2] SQL Server (only)
+        [1] SQL Server (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [3] SQL Server with init DB (Geography)
+        [2] SQL Server with init DB (Geography)
       </a>
       <p align="center">***</p>
     </td>
