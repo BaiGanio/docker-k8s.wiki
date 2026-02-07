@@ -8,9 +8,9 @@
 <p align="center">
   [ <a href="#introduction">INTRODUCTION</a> ]
   · · ·
-  [ <a href="#projects">PROJECTS</a> ]  
+  [ <a href="#check-the-system">CHECK THE SYSTEM</a> ]  
   · · ·
-  [ <a href="#books">BOOKS</a> ]
+  [ <a href="#create-the-app">CREATE THE APP</a> ]
   <!--
    · · ·
   [ <a href="#about-me">ABOUT ME</a> ]
