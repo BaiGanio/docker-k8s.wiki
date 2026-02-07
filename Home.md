@@ -1,23 +1,12 @@
----
-<h2 align="center">
-  <strong>Welcome, <em>Unkindled One</em>, to the <code>docker-k8s</code> wiki.</strong><br>
-  May your containers build, your clusters reconcile, and your YAML never betray you.
-</h2>
+Welcome, **Unkindled One**, to the `docker-k8s` wiki. 
 
+May your containers build, your clusters reconcile, and your YAML never betray you. 
 
-<p align="center">
-  <h4>Choose your path, Tarnished:</h4>
-
-  <ul style="list-style: none; padding: 0;">
-    <li>Or wander aimlessly through every article like a hollowed dev seeking meaning</li>
-    <li>Relic of the ancients: <a href="https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql">geography.sql</a></li>
-  </ul>
-</p>
-
-
+#### Choose your path, Tarnished: 
+- Or wander aimlessly through every article like a hollowed dev seeking meaning 
+- Relic of the ancients: [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql) 
 
 ---
-
 
 #### 🔥 Warm Up (The Tutorial Area)
 - [Containerize a .NET console app](https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app)
