@@ -15,8 +15,8 @@
 ## 📘 Highlights
 ### ⚡ You will:
 - 📦 Create SQL Server
-- 📄 Configure Dockerfile
-- :scroll: Acknowledge the two quick ways to spin SQL Server container
+- 📄 Configure Docker Compose
+- ❗Require ***** to be completed first
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
@@ -47,10 +47,15 @@ services:
       bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /geography.sql -C"
 ```
 
-#### Why this works:
+#### Why this will works:
 - **db** service: Starts the actual engine.
 - **db-init** service: A helper that stays alive just long enough to run the command.
 - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
 - **-S db**: Points to your database service. 
 - **-i /geography.sql**: Tells it to execute your file. 
 - **-C**: Trusts the server certificate (required for SQL 2022).
+
+#### Run
+```bash
+docker compose up -d
+```
