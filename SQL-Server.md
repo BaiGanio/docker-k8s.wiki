@@ -13,17 +13,16 @@
 </p>
 
 ## 📘 Highlights
-### ⚡ You will:
-- 📦 Create SQL Server
-- 📄 Configure Dockerfile
-- :scroll: Acknowledge the two quick ways to spin SQL Server container
-- Have project structure like this
 ```text
 📂 WarmUp/
 ├── 📂 Console/
 └── 📂 SqlStandalone/
     └── 🐳 sql.Dockerfile
 ```
+### ⚡ You will:
+- 📦 Create SQL Server
+- 📄 Configure Dockerfile
+- :scroll: Acknowledge the two quick ways to spin SQL Server container
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
