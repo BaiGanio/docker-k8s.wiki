@@ -21,7 +21,7 @@ The flame flickers, but it does not fade - not yet!<br>
       Challenge I: The Tutorial Area
     </th>
     <th align="center">
-      <h1>Easy 🟢</h1>
+      <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn
     </th>
   </tr>
