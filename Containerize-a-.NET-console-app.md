@@ -35,24 +35,24 @@ dotnet --info
 
 Choose or create a working directory for this walkthrough.
 
-### 1. Create a new console project
+#### 1. Create a new console project
 
 ```powershell
 dotnet new console -n DotNet.Docker -o App
 ```
-### 2. Run the app
+#### 2. Run the app
 
 ```powershell
 cd App
 dotnet run
 ```
 
-### 3. Open the project
+#### 3. Open the project
 
 - `code .` for **VS Code**
 - or use **Notepad++**
 
-### 4. Replace `Program.cs` with:
+#### 4. Replace `Program.cs` with:
 
 ```csharp
 var counter = 0;
@@ -73,7 +73,7 @@ static void TextColorizer(string text)
 }
 ```
 
-### 5. Run with a parameter
+#### 5. Run with a parameter
 
 ```powershell
 dotnet run -- 7
@@ -99,11 +99,11 @@ WORKDIR /App
 COPY --from=build-env /App/out .
 ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
 ```
-### Build the image
+#### Build the image
 ```
 docker build -t colorized-counter-image -f Dockerfile .
 ```
-### Run it once with parameters
+#### Run it once with parameters
 ```
 docker run -it --rm colorized-counter-image 7
 ```
