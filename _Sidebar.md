@@ -46,13 +46,6 @@
 
 ***
 
-<h2 align="center">SQL Scripts</h2>
-
-- [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
-- [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/refs/heads/master/src/files/geography.sql)
-
-***
-
 <h2 align="center">SQL Server</h2>
 
 - Image
