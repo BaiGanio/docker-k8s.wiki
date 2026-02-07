@@ -3,23 +3,23 @@
 
 <!-- INTRO PARAGRAPH -->
 <h3 align="center">
-Here, among clusters and containers, you shall trace the paths of those who came before you.<br>
+Here, among clusters and containers, you shall trace the paths of those who came before You.<br>
 May your containers build, your clusters reconcile, and your YAML remain untainted by traitorous indentation.<br>
 The flame flickers, but it does not fade - not yet!
 </h3>
 
 <!-- SECTION TITLE -->
-<h1 align="center">𝔠𝔥𝔬𝔬𝔰𝔢 𝔜𝔬𝔲𝔯 𝔓𝔞𝔱𝔥, 𝔗𝔞𝔯𝔫𝔦𝔰𝔥𝔢𝔡</h1>
+<h2 align="center">Choose Your Path, Tarnished</h1>
 
 <table align="center">
   <tr>
     <th align="center">
       <h1>Warm Up 🔥</h1>
-      The Tutorial Area
+      Challenge I: The Tutorial Area
     </th>
     <th align="center">
       <h1>Easy 🟢</h1>
-      Enemies still politely wait their turn
+      Challenge II: Enemies still politely wait their turn
     </th>
   </tr>
 
@@ -54,11 +54,11 @@ The flame flickers, but it does not fade - not yet!
   <tr>
     <th align="center">
       <h1>Medium 🟡</h1>
-      You will now start loosing souls
+      Challenge III: You will now start loosing souls
     </th>
     <th align="center">
       <h1>Hard 🔴</h1>
-      Boss music intensifies
+      Challenge IV: Boss music intensifies
     </th>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ The flame flickers, but it does not fade - not yet!
   <tr>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
-      𝗧𝗵𝗲 𝗗𝗟𝗖 𝘆𝗼𝘂 𝗳𝗲𝗮𝗿 𝗶𝘀 𝗰𝗼𝗺𝗶𝗻𝗴
+      Challenge V: The DLC you fear is coming
     </th>
   </tr>
 <tr><td align="center" colspan="2">
