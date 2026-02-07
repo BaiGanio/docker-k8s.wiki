@@ -1,11 +1,11 @@
 <!-- MAIN TITLE -->
-<h1 align="center">𝔚𝔢𝔩𝔠𝔬𝔪𝔢, 𝔘𝔫𝔨𝔦𝔫𝔡𝔩𝔢𝔡 𝔒𝔫𝔢</h1>
+<h1 align="center">Welcome, Unkindled one!</h1>
 
 <!-- INTRO PARAGRAPH -->
 <h3 align="center">
-  𝗛𝗲𝗿𝗲, 𝗮𝗺𝗼𝗻𝗴 𝗰𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝘀 𝗮𝗻𝗱 𝗰𝗹𝘂𝘀𝘁𝗲𝗿𝘀, 𝘆𝗼𝘂 𝘀𝗵𝗮𝗹𝗹 𝘁𝗿𝗮𝗰𝗲 𝘁𝗵𝗲 𝗽𝗮𝘁𝗵𝘀 𝗼𝗳 𝘁𝗵𝗼𝘀𝗲 𝘄𝗵𝗼 𝗰𝗮𝗺𝗲 𝗯𝗲𝗳𝗼𝗿𝗲.<br>
-  𝗠𝗮𝘆 𝘆𝗼𝘂𝗿 𝗰𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝘀 𝗯𝘂𝗶𝗹𝗱, 𝘆𝗼𝘂𝗿 𝗰𝗹𝘂𝘀𝘁𝗲𝗿𝘀 𝗿𝗲𝗰𝗼𝗻𝗰𝗶𝗹𝗲, 𝗮𝗻𝗱 𝘆𝗼𝘂𝗿 𝗬𝗔𝗠𝗟 𝗿𝗲𝗺𝗮𝗶𝗻 𝘂𝗻𝘁𝗮𝗶𝗻𝘁𝗲𝗱 𝗯𝘆 𝘁𝗿𝗮𝗶𝘁𝗼𝗿𝗼𝘂𝘀 𝗶𝗻𝗱𝗲𝗻𝘁𝗮𝘁𝗶𝗼𝗻.<br>
-  𝗧𝗵𝗲 𝗳𝗹𝗮𝗺𝗲 𝗳𝗹𝗶𝗰𝗸𝗲𝗿𝘀, 𝗯𝘂𝘁 𝗶𝘁 𝗱𝗼𝗲𝘀 𝗻𝗼𝘁 𝗳𝗮𝗱𝗲 — 𝗻𝗼𝘁 𝘆𝗲𝘁.
+Here, among clusters and containers, you shall trace the paths of those who came before you.<br>
+May your containers build, your clusters reconcile, and your YAML remain untainted by traitorous indentation.<br>
+The flame flickers, but it does not fade - not yet!
 </h3>
 
 <!-- SECTION TITLE -->
