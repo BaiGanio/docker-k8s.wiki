@@ -10,7 +10,7 @@
   · · ·
   [ <a href="#%EF%B8%8F-check-the-system">CHECK THE SYSTEM</a> ]  
   · · ·
-  [ <a href="#create-the-app">CREATE THE APP</a> ]
+  [ <a href="#%EF%B8%8F-create-the-app">CREATE THE APP</a> ]
   <!--
    · · ·
   [ <a href="#about-me">ABOUT ME</a> ]
