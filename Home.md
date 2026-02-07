@@ -37,7 +37,7 @@ The flame flickers, but it does not fade - not yet!<br>
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [2] SQL Server with DB (Geography)
+        [2] SQL Server with init DB (Geography)
       </a>
       <p align="center">***</p>
     </td>
