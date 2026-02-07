@@ -112,6 +112,11 @@ Counter: 1 -> DarkYellow
 Counter: 2 -> Green
 Counter: 3 -> Cyan
 ```
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ## 🐳 Dockerfile Explained
@@ -159,6 +164,11 @@ Counter: 3 -> Magenta
 > **💡 Tip**  
 > `-it` allows stopping the running process with **Ctrl+C**.  
 > `--rm` removes the container automatically afterward.
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ## 📦 Working With the Container
@@ -179,6 +189,10 @@ docker logs core-counter
 docker ps
 ```
 
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ## Passing Environment Variables (Optional)
@@ -193,6 +207,10 @@ Modify your app to read:
 var max = Environment.GetEnvironmentVariable("MAX");
 ```
 
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ## 🧹 Clean Up Resources
@@ -206,5 +224,9 @@ docker rm core-counter
 ```
 docker rmi colorized-counter-image
 ```
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
 
 ---
