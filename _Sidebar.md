@@ -11,5 +11,5 @@
 - `dotnet --info` - checks the .NET SDK
 - `docker info` - basic Docker info
 - `az -- version` - Azure CLI
-  -  macOS: `brew update && brew install azure-cli`
+- macOS: `brew update && brew install azure-cli`
 ***
