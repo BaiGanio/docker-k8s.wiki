@@ -1,13 +1,13 @@
 [[Home|Home]]
 
-# 🚀 Containerizing a .NET Console App
+<h1 align="center"> 🚀 Containerizing a .NET Console App</h1>
 
-A quick walkthrough showing how to build and containerize a .NET console application using a classic `Dockerfile`.
+<p align="center">A quick walkthrough showing how to build and containerize a .NET console application using a classic <b>Dockerfile</b>.</p>
 
 ---
 
 ## 📘 Introduction
-This demo highlights:
+### Highlights
 
 - ⚡ Rapid development workflow  
 - 📄 Original article: https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows  
@@ -16,9 +16,24 @@ This demo highlights:
 
 > **ℹ️ Note**  
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
-> That’s why we use a traditional `Dockerfile`.
+> That’s why we use a traditional **Dockerfile**.
 
+### Before You Begin
 
+#### Make Sure You Have:
+- Docker Desktop
+- .NET SDK 8.0-preview
+- A terminal (PowerShell, Bash, etc.)
+- Optional: VS Code
+
+### What You Will Build
+
+#### You will create:
+
+- A .NET console app
+- A multi-stage Docker image
+- A runnable container that prints a colorful counter
+- A clean workflow for building, running, and cleaning up
 ---
 
 ## 🖥️ Check the System
@@ -35,24 +50,24 @@ dotnet --info
 
 Choose or create a working directory for this walkthrough.
 
-#### 1. Create a new console project
+### 1. Create a new console project
 
 ```powershell
 dotnet new console -n DotNet.Docker -o App
 ```
-#### 2. Run the app
+### 2. Run the app
 
 ```powershell
 cd App
 dotnet run
 ```
 
-#### 3. Open the project
+### 3. Open the project
 
 - `code .` for **VS Code**
 - or use **Notepad++**
 
-#### 4. Replace `Program.cs` with:
+### 4. Replace `Program.cs` with:
 
 ```csharp
 var counter = 0;
@@ -73,10 +88,18 @@ static void TextColorizer(string text)
 }
 ```
 
-#### 5. Run with a parameter
+### 5. Run with a parameter
 
 ```powershell
 dotnet run -- 7
+```
+
+### 6. Expected output
+
+```
+Counter: 1 -> DarkYellow
+Counter: 2 -> Green
+Counter: 3 -> Cyan
 ```
 ---
 
@@ -99,6 +122,13 @@ WORKDIR /App
 COPY --from=build-env /App/out .
 ENTRYPOINT ["dotnet", "DotNet.Docker.dll"]
 ```
+#### Why multi-stage builds?
+
+- Smaller final image
+- Faster rebuilds
+- Cleaner separation of build vs runtime
+
+### Build & Run
 #### Build the image
 ```
 docker build -t colorized-counter-image -f Dockerfile .
@@ -107,6 +137,13 @@ docker build -t colorized-counter-image -f Dockerfile .
 ```
 docker run -it --rm colorized-counter-image 7
 ```
+#### Expected output inside Docker
+
+```
+Counter: 1 -> Blue
+Counter: 2 -> Red
+Counter: 3 -> Magenta
+```
 
 > **💡 Tip**  
 > `-it` allows stopping the running process with **Ctrl+C**.  
@@ -114,17 +151,35 @@ docker run -it --rm colorized-counter-image 7
 ---
 
 ## 📦 Working With the Container
-Create a container named `core-counter`:
+### Create a container named `core-counter`:
 
 ```
 docker create --name core-counter colorized-counter-image
 docker start core-counter
 ```
+### View logs
 
-List running containers:
+```powershell
+docker logs core-counter
+```
+### List running containers
 
 ```
 docker ps
+```
+
+---
+
+## Passing Environment Variables (Optional)
+
+```powershell
+docker run -e MAX=10 colorized-counter-image:1.0
+```
+
+Modify your app to read:
+
+```csharp
+var max = Environment.GetEnvironmentVariable("MAX");
 ```
 
 ---
