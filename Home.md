@@ -17,7 +17,7 @@
 
   <tr>
     <td>
-      <h4>.NET ↔ 🛢️ Database ↔ :whale: Docker </h4>
+      <h4>.NET ↔ 🗄️ Database ↔ :whale: Docker </h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
         [0] .NET Core console app
       </a>
