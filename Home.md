@@ -26,7 +26,7 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
-        [2] SQL Server with init DB (Geography)
+        [2] SQL Server & init DB (Geography)
       </a>
 <br>
       <p align="center">***</p>
