@@ -33,7 +33,7 @@
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [0] .NET Core Minimal API & SQL Server with init DB (Geography)
+        [0] .NET Core Minimal API & init DB (Geography)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
@@ -59,7 +59,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
-        [0] .NET Core API (GraphQL) & SQL Server with init DB (Company)
+        [0] .NET Core API (GraphQL) & init DB (Company)
       </a>
       <p align="center">***</p>
     </td>
