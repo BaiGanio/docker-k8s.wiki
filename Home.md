@@ -59,14 +59,15 @@
     </th>
   </tr>
   <tr>
-    <td align="center">
+    <td>
     <h4>:whale: Docker</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
         [0] .NET Core API (GraphQL) & init DB (Company)
       </a>
       <p align="center">***</p>
     </td>
-    <td align="center">
+    <td>
+      <h4>:whale: Docker & ☸️ k8s</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS">
         [0] Hosting over HTTPS
       </a>
