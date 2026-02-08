@@ -37,11 +37,11 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [1] .NET Minimal API + DB (Geography)
+        [1] .NET Minimal API + DB First
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/.NET-Minimal-API-&-DB-Seed">
-        [2] .NET Minimal API + DB Seed & Migrations
+        [2] .NET Minimal API + Code First (Seed & Migrations)
       </a>
       <br>
       <p align="center">***</p>
