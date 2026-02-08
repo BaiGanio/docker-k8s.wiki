@@ -26,22 +26,18 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
-        [2] Containerize SQL Server with init DB (Geography)
+        [2] SQL Server with init DB (Geography)
       </a>
 <br>
       <p align="center">***</p>
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [0] .NET Minimal API (only)
+        [0] .NET Minimal API & SQL Server with init DB (Geography)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [1] .NET Minimal API + DB First
-      </a>
-      <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/.NET-Minimal-API-&-DB-Seed">
-        [2] .NET Minimal API + Code First (Seed & Migrations)
+        [1] .NET Minimal API & SQL Server with Seed & Migrations
       </a>
       <br>
       <p align="center">***</p>
