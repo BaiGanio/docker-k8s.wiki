@@ -33,7 +33,7 @@
       <p align="center">***</p>
     </td>
     <td>   
-    <h4>.NET ↔ 🛢️ Database ↔ :whale: Docker </h4>
+    <h4>.NET ↔ DB ↔ :whale: Docker </h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
         [0] .NET Core Minimal API & init DB (Geography)
       </a>
@@ -60,14 +60,14 @@
   </tr>
   <tr>
     <td>
-    <h4>.NET ↔ 🛢️ Database ↔ :whale: Docker </h4>
+    <h4>.NET ↔ DB ↔ :whale: Docker </h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
         [0] .NET Core API (GraphQL) & init DB (Company)
       </a>
       <p align="center">***</p>
     </td>
     <td>
-      <h4>.NET ↔ 🛢️ Database ↔ :whale: Docker ↔ ☸️ k8s</h4>
+      <h4>.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS">
         [0] Hosting over HTTPS
       </a>
