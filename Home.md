@@ -1,17 +1,17 @@
 <!-- SECTION TITLE -->
 <h1 align="center">Choose Your Path, Tarnished!</h1>
-<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Skills: 1</p>
+<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Power: (1)</p>
 <table align="center">
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area<br>
-      Rank: Knight · · · Power: 3
+      Rank: Knight · · · Power: (3)
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Rank: Bishop · · · Power: 3
+      Rank: Bishop · · · Power: (3)
     </th>
   </tr>
 
@@ -48,12 +48,12 @@
     <th align="center">
       <h1>Medium 🟡</h1>
       Challenge III: You will now start loosing souls<br>
-      Rank: Rook · · · Skills: 5
+      Rank: Rook · · · Power: (5)
     </th>
     <th align="center">
       <h1>Hard 🔴</h1>
       Challenge IV: Boss music intensifies<br>
-      Rank: Queen · · · Skills: 9
+      Rank: Queen · · · Power: (9)
     </th>
   </tr>
   <tr>
@@ -74,7 +74,7 @@
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
       Challenge V: The DLC you fear is coming<br>
-      Rank: King · · · Skills: 4
+      Rank: King · · · Power: (4)
     </th>
   </tr>
 <tr><td align="center" colspan="2">
