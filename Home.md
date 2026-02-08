@@ -49,7 +49,7 @@
   <tr>
     <th align="center">
       <h1>Medium 🟡</h1>
-      Challenge III: You will now start loosing souls<br>
+      Challenge III: You will now start loosing courage<br>
       Soul: Rook · · · Power: (5)
     </th>
     <th align="center">
