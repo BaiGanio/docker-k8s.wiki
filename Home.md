@@ -37,7 +37,7 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [1] .NET Core Minimal API & SQL Server with Seed & Migrations
+        [1] .NET Core Minimal API & DB (Planets) with Seed & Migrations
       </a>
       <br>
       <p align="center">***</p>
