@@ -17,12 +17,13 @@
 
   <tr>
     <td>
+      <h4>:whale: Docker</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] Containerize .NET Core console app
+        [0] .NET Core console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
-        [1] Containerize SQL Server (only)
+        [1] SQL Server (only)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
@@ -31,7 +32,8 @@
 <br>
       <p align="center">***</p>
     </td>
-    <td>
+    <td>   
+    <h4>:whale: Docker</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
         [0] .NET Core Minimal API & init DB (Geography)
       </a>
@@ -58,6 +60,7 @@
   </tr>
   <tr>
     <td align="center">
+    <h4>:whale: Docker</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
         [0] .NET Core API (GraphQL) & init DB (Company)
       </a>
