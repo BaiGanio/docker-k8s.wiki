@@ -18,7 +18,7 @@
   <tr>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] Containerize .NET console app
+        [0] Containerize .NET Core console app
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
@@ -33,11 +33,11 @@
     </td>
     <td>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [0] .NET Minimal API & SQL Server with init DB (Geography)
+        [0] .NET Core Minimal API & SQL Server with init DB (Geography)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [1] .NET Minimal API & SQL Server with Seed & Migrations
+        [1] .NET Core Minimal API & SQL Server with Seed & Migrations
       </a>
       <br>
       <p align="center">***</p>
