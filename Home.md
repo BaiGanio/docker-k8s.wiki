@@ -59,7 +59,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
-        [0] .NET Core API (GraphQL) + Company DB
+        [0] .NET Core API (GraphQL) & SQL Server with init DB (Company)
       </a>
       <p align="center">***</p>
     </td>
