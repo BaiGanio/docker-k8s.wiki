@@ -7,9 +7,9 @@
 <p align="center">
   [ <a href="#-quick-setup">Quick Setup</a> ]
    · · ·
-  [ <a href="#-dockerfile">Dockerfile</a> ]
+  [ <a href="#-dockerfile">Build Image & Run Container</a> ]
    · · ·
-  [ <a href="#-clean">Clean the Mess</a> ] 
+  [ <a href="#-clean">Clean</a> ] 
 </p>
 
 ## 📘 Highlights
