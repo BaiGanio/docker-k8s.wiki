@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 <h2 align="center" id="The-Gospel">📖 The Gospel</h2>
 <h3 align="center">The Chronicle of the Unkindled Engineer</h3>
 <h4 align="center">Long ago, before the flame of computation waned, there existed a realm built not of stone and steel, but of images, containers, and the ancient craft of .NET.<br>
