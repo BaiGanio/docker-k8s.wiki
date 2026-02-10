@@ -216,7 +216,7 @@ docker rmi colorized-counter-image
 ## 🌷 Choices Of Destiny
 - Congrats! If You travel so far You just forged your Pawn soul into Knight one.
 ## 🏠 You approach a workstation. 
-- An ancient scroll lies before you. Take a rest and read what Faith diced for you.
+- Parts of an ancient scroll lies before you. Take a rest and read what Faith diced for you.
 ### 📜 Scroll I - The First Docker Challenges
 
 #### If you choose to build your first SQL Server image with Dockerfile
