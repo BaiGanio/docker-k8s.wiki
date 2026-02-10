@@ -31,7 +31,7 @@
     
 ***
 
-<h2 align="center">🛠️ Build & Run</h2>
+<h3 align="center">🛠️ Build & Run</h3>
 
 - (Windows/Linux)
   - `docker-compose up` 
