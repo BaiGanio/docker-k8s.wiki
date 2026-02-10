@@ -13,6 +13,8 @@
   [ <a href="#-working-with-the-container">Working With The Container</a> ] 
    · · ·
   [ <a href="#-clean-up-resources">Clean Up</a> ] 
+   · · ·
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
 
 ---
@@ -204,6 +206,25 @@ docker rm core-counter
 ```
 docker rmi colorized-counter-image
 ```
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
+
+## Choices Of Destiny
+## 🏠 You approach a workstation. A Dockerfile lies before you.
+### 📜 Scroll I - The First Docker Challenges
+
+#### If you choose to build your first SQL Server image
+  - [→ Turn to Challenge I[1]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+
+#### If you choose to learn about multi-stage builds with init Db script
+  - [→ Turn to Challenge I[2]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
+
+#### If you choose to push your image to a registry
+  - [→ Turn to Challenge I[3]] - not ready yet
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
