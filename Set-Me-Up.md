@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-<h1 align="center">Page 12 — The Forge of Installation</h1>
+<h1 align="center">The Forge of Installation</h1>
 The bonfire crackles weakly as you approach, its embers swirling like dying stars.
 
 A stone altar rises before you, carved with sigils of forgotten systems — **Linux, Windows, macOS**.
@@ -84,4 +84,4 @@ For once you step forward, the path will shape you — and the Codex will rememb
 
 ---
 
-<p align="center"><b>[12]</b></p>
+<p align="center"><b>[4]</b></p>
