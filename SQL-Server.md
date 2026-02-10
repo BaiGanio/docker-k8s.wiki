@@ -17,9 +17,11 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 WarmUp/
-└── 📂 SqlStandalone/
-    └── 🐳 sql.Dockerfile
+📂 unkindled/
+└── 📂 dotnet/
+    └── 📂 warm-up
+        └── 📂 SqlStandalone/
+            ├── 🐳 sql.Dockerfile
 ```
 ### ⚡ You will:
 - 📦 Create SQL Server
