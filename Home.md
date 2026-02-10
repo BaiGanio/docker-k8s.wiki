@@ -71,12 +71,12 @@
   
   <tr>
     <th align="center">
-      <h1>Medium 🟡</h1>
+      <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
       Challenge III: You will now start loosing courage<br>
       Soul: Rook · · · Power: (5)
     </th>
     <th align="center">
-      <h1>Hard 🔴</h1>
+      <h1>ℌ𝔞𝔯𝔡 🔴</h1>
       Challenge IV: Boss music intensifies<br>
       Soul: Queen · · · Power: (9)
     </th>
