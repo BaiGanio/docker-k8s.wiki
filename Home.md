@@ -9,7 +9,7 @@
    · · ·
   [ <a href="#-Hall-Of-The-FireKeepers">Hall Of The FireKeepers</a> ] 
   · · ·
-  [ <a href="#-The-Gospel">The Gospel</a> ] 
+  [ <a href="https://github.com/BaiGanio/unkindled/wiki/The-Gospel">The Gospel</a> ] 
 </p>
 
 <!-- SECTION TITLE -->
