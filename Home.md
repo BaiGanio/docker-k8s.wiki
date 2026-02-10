@@ -137,18 +137,6 @@
 
 --- 
 
-⭐ Bonus: Auto‑Updating Contributors Section (advanced)
-If you want the contributors list to update itself automatically, you can use:
-
-contrib.rocks (already shown above)
-
-or a GitHub Action like all-contributors
-
-If you want, I can set up the GitHub Action for you and generate the config.
-
-🎮 Want a Gamebook Version?
-If you want the contributors page to feel like a choose‑your‑own‑adventure chapter, I can turn it into something like:
-
 ## 🔥 The Hall Of The FireKeepers  
 
 <h3 align="center">Here stand the warriors who have strengthened the Codex…</h3>
