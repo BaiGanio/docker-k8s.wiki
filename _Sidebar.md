@@ -8,19 +8,19 @@
 
 ---
 
-<h2 align="center">❗Make Sure Your Arsenal Is Complete</h2>
+<h2 align="center"> ⚔️ Check Your Arsenal</h2>
 
-- A terminal (PowerShell, Bash, etc.)
+- Terminal (PowerShell, Bash, etc.)
 - Docker Desktop or else daemon
-- .NET SDK 8.0-preview
+- .NET SDK 10.0 & above
 - kubectl
 - local k8s cluster
-- Optional: VS Code
+- VS Code or else text editor
 - a computer ;/
 
 ***
 
-<h2 align="center">🖥️ Check The System</h2>
+<h2 align="center">📜 Scroll fragments</h2>
 
 - `dotnet --info` - checks the .NET SDK
 - `docker info` - basic Docker info
