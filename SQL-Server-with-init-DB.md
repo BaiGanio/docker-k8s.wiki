@@ -29,6 +29,7 @@
 
 ---
 
+## Quick Setup
 Create clean directory for this example
 ```bash
 mkdir SqlInitDb
