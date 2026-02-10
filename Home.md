@@ -137,7 +137,7 @@
 
 --- 
 
-## ⭐  Hall of Stargazers  
+## ⭐ Hall of Stargazers  
 
 <h3 align="center">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h3>
 
