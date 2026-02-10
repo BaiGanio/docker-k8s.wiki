@@ -100,12 +100,11 @@ docker compose up -d
 ### 📜 Scroll I - The First Docker Challenges (3/3)
 #### If you choose to use console app to fetch from DB
   - [→ Turn to Page [14]]()
-### 📜 Scroll II - Easy or Not?
+### 📜 Scroll II - Easy Or Not?
 #### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
-  - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
-### 📜 Scroll II - Easy or Not? 
-#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
-  - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+  - [→ Turn to Page [21]]() (2/4)
+#### If you choose to containerize .NET Minimal API, seed the DB & enable migrations
+  - [→ Turn to Page [22]](3/4)
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
