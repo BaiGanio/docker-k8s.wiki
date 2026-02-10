@@ -5,9 +5,9 @@
    · · ·
   [ <a href="#-the-codex">The Codex</a> ]
    · · ·
-  [ <a href="#-working-with-the-container">Other</a> ] 
-   · · ·
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
+   · · ·
+  [ <a href="#-hall-of-stargazers">Hall of Stargazers</a> ] 
    · · ·
   [ <a href="#-The-Hall-Of-The-FireKeepers">The Hall Of The FireKeepers</a> ] 
 </p>
@@ -136,6 +136,13 @@
 ### special section where // TBA
 
 --- 
+
+## 📜 Hall of Stargazers  
+#### Here lies the appreciation of those who have offered their stars to strengthen the flame after tracing the path.
+
+[![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
+
+---
 
 ## 🔥 The Hall Of The FireKeepers  
 
