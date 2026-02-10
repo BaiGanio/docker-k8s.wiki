@@ -27,7 +27,7 @@ Branches twist like dead trees & the README flickers faintly - a dying bonfire c
 To pass the The Orchestrator’s Gate<br> seek the relics — each humming with dormant power."</em></h4>
 <p align="center">***</p>
 
-<p align="center"><b>The Relic of Images</b></p>
+<h3 align="center">The Relic of Images</h3>
 <p align="center">A cracked stone tablet etched with arcane runes.<br> Dockerfile fragments swirl around it like ash caught in a storm.</p>
 <p align="center">You touch the relic — and visions flood your mind:<br>
 Base images rising from the void<br>
@@ -38,9 +38,35 @@ Immutable vessels drifting across registries like ghost ships
 <p align="center"><b>"Bind your creation. Seal it in an image.<br>Only then may it survive the darkness."</b></p>
 <p align="center">The journey begins with the forging of the vessel.</p>
 <p align="center">***</p>
-<p align="center"><b>The Relic of Containers</b></p>
+<h3 align="center">The Relic of Containers</h3>
+<p align="center">A marvel gem which pulses with a deep, resonant hum.<br>It is a container — dormant, yet alive.</p>
+<p align="center">You sense its hunger for purpose.<br>With a single command, you breathe life into it:</p>
+<p align="center"><b>docker run ...</b></p>
+<p align="center">The container awakens, trembling like a newborn beast.<br>
+It obeys your will, yet you feel the weight of responsibility.</p>
+<p align="center">The relic warns:</p>
+<p align="center"><b>"A container is but a spark.<br>To command legions, you must seek the Orchestrator."</b></p>
+<p align="center">Summon what you have forged. Your path leads onward.</p>
 <p align="center">***</p>
-
+<h3 align="center">The Relic of .NET</h3>
+<p align="center">This relic glows with a familiar warmth.<br>A blade forged of code — elegant, sharp, and unyielding.</p>
+<p align="center">You grasp it, and the power of .NET surges through you:<br>
+APIs forged in fire<br>
+Services shaped with precision<br>
+Logic tempered through countless trials
+</p>
+<p align="center">The blade whispers:</p>
+<p align="center"><b>"Wield me well, Unkindled.<br>For the trials ahead will test more than your code."</b></p>
+<p align="center">Your weapon, reforged.</p>
+<p align="center">***</p>
+<h3 align="center">The Orchestrator’s Gate</h3>
+<p align="center">Beyond the relics lies a colossal gate marked with a sigil: ☸️<br>The symbol of Kubernetes.</p>
+<p align="center">The gate groans open, revealing a vast battlefield of Pods, Deployments, Services, and Ingresses — each a challenge, each a trial.</p>
+<p align="center">A voice echoes from the void:</p>
+<p align="center"><b>"Only through orchestration shall your flame endure."</b></p>
+<p align="center">You step forward.</p>
+<p align="center">Your journey has only begun.</p>
+<p align="center">***</p>
 
 ---
 
