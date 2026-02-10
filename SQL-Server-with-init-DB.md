@@ -10,6 +10,8 @@
   [ <a href="#-yaml">YAML</a> ]
    · · ·
   [ <a href="#-clean">Clean</a> ] 
+   · · ·
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ]
 </p>
 
 ## 📘 Highlights
@@ -74,3 +76,22 @@ services:
 ```bash
 docker compose up -d
 ```
+
+## Clean
+
+## 🌷 Choices Of Destiny
+ - Congrats! If You travel so far, You still haven't achieved a dime, besides this was too easy. ;/
+### 🏠 You approach a workstation.
+ - Parts of two ancient scrolls are in front of you. Take a rest & read & think.
+### 📜 Scroll I - The First Docker Challenges (missing part)
+#### If you choose to use console app to fetch from DB
+  - [→ Turn to Challenge I [4]] - not ready yet
+### 📜 Scroll II - Easy or Not?
+#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
+  - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
