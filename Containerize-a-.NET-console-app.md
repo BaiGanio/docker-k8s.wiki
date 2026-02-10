@@ -213,7 +213,7 @@ docker rmi colorized-counter-image
 
 ---
 
-## 😄 Choices Of Destiny
+## 🌷 Choices Of Destiny
 ## 🏠 You approach a workstation. A Dockerfile lies before you.
 ### 📜 Scroll I - The First Docker Challenges
 
