@@ -25,7 +25,8 @@
 - Create .NET console app
 - 📄 Configure multi-stage Docker image
 - Have a runnable container that prints a colorful counter
-- 🧪 Have a clean workflow for building, running, and cleaning up 
+- 🧪 Have a smooth workflow for building & running stuffs
+- 🧹 Know how to clean your mess
 - ⏱️ Estimated time for completion: **3 minutes**
 > **❗NOTE**  
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
