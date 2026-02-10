@@ -7,9 +7,9 @@
 <p align="center">
   [ <a href="#-quick-setup">Quick Setup</a> ]
    · · ·
-  [ <a href="#-dockerfile">Dockerfile</a> ]
+  [ <a href="#-yaml">YAML</a> ]
    · · ·
-  [ <a href="#-clean">Clean the Mess</a> ] 
+  [ <a href="#-clean">Clean</a> ] 
 </p>
 
 ## 📘 Highlights
@@ -33,11 +33,10 @@ mkdir SqlInitDb
 cd SqlInitDb
 ```
 
-## The SQL File
-To speed things up - check and download this ready-to-use [geography.sql]() script which will create a database called **Geography** ;/ he-he
+#### To speed things up - check and download this ready-to-use [geography.sql]() script which will create a database called **Geography** ;/ he-he
 
 
-## Docker Compose
+## Yaml
 Orchestration with Yaml file
 #### SqlInitDb/docker-compose.yaml
 ```bash
