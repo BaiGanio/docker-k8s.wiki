@@ -214,10 +214,12 @@ docker rmi colorized-counter-image
 ---
 
 ## 🌷 Choices Of Destiny
-## 🏠 You approach a workstation. A Dockerfile lies before you.
+## 🏠 You approach a workstation. 
+### An ancient scroll lies before you. Take a rest and read what Faith diced for you.
+### Congrats! You just forged your Pawn soul into Knight one.
 ### 📜 Scroll I - The First Docker Challenges
 
-#### If you choose to build your first SQL Server image
+#### If you choose to build your first SQL Server image with Dockerfile
   - [→ Turn to Challenge I [1] SQL Server (only)](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
 
 #### If you choose to learn about multi-stage builds with init Db script
