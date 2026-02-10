@@ -43,24 +43,24 @@
 ---
 
 ## 🧾 Create the App
-### 1. Create a new console project
+#### 1. Create a new console project
 
 ```powershell
 dotnet new console -n Console.Docker -o Console
 ```
-### 2. Run the app
+#### 2. Run the app
 
 ```powershell
 cd Console
 dotnet run
 ```
 
-### 3. Open the project
+#### 3. Open the project
 
 - `code .` for **VS Code**
 - or use **Notepad++**
 
-### 4. Replace `Program.cs` with:
+#### 4. Replace `Program.cs` with:
 
 ```csharp
 var counter = 0;
@@ -81,13 +81,13 @@ static void TextColorizer(string text)
 }
 ```
 
-### 5. Run with a parameter
+#### 5. Run with a parameter
 
 ```powershell
 dotnet run -- 7
 ```
 
-### 6. Expected output
+#### 6. Expected output
 
 ```
 Counter: 1 -> DarkYellow
@@ -154,18 +154,18 @@ Counter: 3 -> Magenta
 ---
 
 ## 📦 Working With the Container
-### Create a container named `core-counter`:
+#### Create a container named `core-counter`:
 
 ```
 docker create --name core-counter colorized-counter-image
 docker start core-counter
 ```
-### View logs
+#### View logs
 
 ```powershell
 docker logs core-counter
 ```
-### List running containers
+#### List running containers
 
 ```
 docker ps
