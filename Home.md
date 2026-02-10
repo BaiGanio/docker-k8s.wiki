@@ -45,6 +45,10 @@
         [2] SQL Server & init DB (Geography)
       </a>
       <br>
+      <a href="">
+        [3] Consume DB via .NET console app 
+      </a>
+      <br>
       <p align="center">***</p>
     </td>
     <td>   
