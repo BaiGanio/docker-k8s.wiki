@@ -21,12 +21,12 @@
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       Challenge I: The Tutorial Area<br>
-      Soul: Knight · · · Power: (3)
+      Rank: Knight · · · Power: (3)
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       Challenge II: Enemies still politely wait their turn<br>
-      Soul: Bishop · · · Power: (3)
+      Rank: Bishop · · · Power: (3)
     </th>
   </tr>
 
@@ -73,12 +73,12 @@
     <th align="center">
       <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
       Challenge III: You will now start loosing courage<br>
-      Soul: Rook · · · Power: (5)
+      Rank: Rook · · · Power: (5)
     </th>
     <th align="center">
       <h1>ℌ𝔞𝔯𝔡 🔴</h1>
       Challenge IV: Boss music intensifies<br>
-      Soul: Queen · · · Power: (9)
+      Rank: Queen · · · Power: (9)
     </th>
   </tr>
   <tr>
@@ -101,7 +101,7 @@
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
       Challenge V: The DLC you fear is coming<br>
-      Soul: King · · · Power: (4)
+      Rank: King · · · Power: (4)
     </th>
   </tr>
 <tr><td align="center" colspan="2">
