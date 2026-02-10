@@ -42,7 +42,7 @@
 
 ---
 
-## 🛠️ Create the App
+## 🧾 Create the App
 ### 1. Create a new console project
 
 ```powershell
