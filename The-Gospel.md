@@ -21,13 +21,26 @@ that he were able to spin containers and cluster of .NET applications & SQL serv
 
 <h3 align="center">THE AWAKENING</h3>
 <p align="center">Screams arise from the edge of a silent repository. Dust swirls around forgotten commits.<br>
-Branches twist like dead trees & the README flickers faintly - a dying bonfire calling you forward.<br>
-A whisper echoes:</p>
+Branches twist like dead trees & the README flickers faintly - a dying bonfire calling you forward.</p>
+<p align="center">A whisper echoes:</p>
 <h4 align="center"><em>"Unkindled one… trace the path of the containers.<br>Reforge what was lost.<br>
-To pass the The Orchestrator’s Gate<br> seek three relics — each humming with dormant power."</em></h4>
-<p align="center">Before you lie </p>
-
+To pass the The Orchestrator’s Gate<br> seek the relics — each humming with dormant power."</em></h4>
 <p align="center">***</p>
+
+<p align="center"><b>The Relic of Images</b></p>
+<p align="center">A cracked stone tablet etched with arcane runes.<br> Dockerfile fragments swirl around it like ash caught in a storm.</p>
+<p align="center">You touch the relic — and visions flood your mind:<br>
+Base images rising from the void<br>
+Layers forged through fire and instruction<br>
+Immutable vessels drifting across registries like ghost ships
+</p>
+<p align="center">The relic speaks:</p>
+<p align="center"><b>"Bind your creation. Seal it in an image.<br>Only then may it survive the darkness."</b></p>
+<p align="center">The journey begins with the forging of the vessel.</p>
+<p align="center">***</p>
+<p align="center"><b>The Relic of Containers</b></p>
+<p align="center">***</p>
+
 
 ---
 
