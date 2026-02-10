@@ -126,12 +126,12 @@
 <p align="center">A tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.<br>
 Every section of the repo — every folder, every Wiki page — is a page in the Codex.
 </p>
-<h3 align="center">You are the protagonist.</h3>
-<h3 align="center">Your choices shape your journey.</h3>
+<h4 align="center">You are the protagonist.<br>
+Your choices shape your journey.</h4>
 <p align="center">Choose an action.<br>Follow the link to the next "page".<br>
 Complete the challenge & collect the ancient scrolls.<br>
 Return stronger.</p>
-<h4 align="center">The repo becomes a world. The Wiki becomes the map.</h4>
+<h4 align="center">The repo becomes a world.<br>The Wiki becomes the map.</h4>
 <p align="center">You become the Unkindled Engineer wandering through it.</p>
 <p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
