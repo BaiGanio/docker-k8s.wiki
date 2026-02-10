@@ -3,7 +3,7 @@
 <p align="center">
   [ <a href="#-how-it-works">How It Works?</a> ]
    · · ·
-  [ <a href="#-the-codex">Dockerfile</a> ]
+  [ <a href="#-the-codex">The Codex</a> ]
    · · ·
   [ <a href="#-working-with-the-container">Other</a> ] 
    · · ·
@@ -108,7 +108,7 @@
 
 ---
 
-## 🗺️ How It Works
+## 🎇 How It Works
 #### Every section of the repo — every folder, every Wiki page — is a page in the Codex.
 - Choose an action
 - Follow the link to the next “page”
@@ -121,7 +121,7 @@
 
 ---
 
-## 📘 The Codex
+## 📜 The Codex
 #### A Choosy‑Your‑Own‑Adventure DevOps Journey
 - This repository is not merely a collection of files.
 - It is a game book.
