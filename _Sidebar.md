@@ -1,4 +1,4 @@
-<h1 align="center" style="font-size:32px;">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h1>
+<h1 align="center">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h1>
 
 - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/geography.sql)
 - [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/src/files/planets.json)
