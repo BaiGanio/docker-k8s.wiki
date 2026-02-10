@@ -101,10 +101,10 @@ docker compose up -d
 #### If you choose to use console app to fetch from DB
   - [→ Turn to Page [14]]()
 ### 📜 Scroll II - Easy Or Not?
-#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
-  - [→ Turn to Page [21]]() (2/4)
 #### If you choose to containerize .NET Minimal API, seed the DB & enable migrations
-  - [→ Turn to Page [22]](3/4)
+  - [→ Turn to Page [21]]() (2/3)
+#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
+  - [→ Turn to Page [22]]() (3/3)
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
