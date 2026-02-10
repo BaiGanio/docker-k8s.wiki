@@ -28,15 +28,11 @@
 - `docker ps` - check the Docker daemon 
 - `az -- version` - Azure CLI
   - macOS: `brew update && brew install azure-cli`
-    
-***
-
-<h3 align="center">🛠️ Build & Run</h3>
-
-- (Windows/Linux)
-  - `docker-compose up` 
-- MacBook Pro with M1 Pro chip:
-  - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
+- 🛠️ Build & Run
+  - (Windows/Linux)
+    - `docker-compose up` 
+  - MacBook Pro with M1 Pro chip:
+    - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
 
 ***
 
