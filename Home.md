@@ -64,8 +64,9 @@
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
         [2] .NET Core Minimal API & DB (Planets) with Seed & Migrations
       </a>
-<a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
-        [0] .NET Core API (GraphQL) & init DB (Company)
+      <br>
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
+        [3] .NET Core API (GraphQL) & init DB (Company)
       </a>
       <br>
       <p align="center">***</p>
