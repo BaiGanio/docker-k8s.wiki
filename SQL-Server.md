@@ -25,6 +25,7 @@
 - 📦 Create SQL Server
 - 📄 Configure Dockerfile
 - :scroll: Acknowledge the two quick ways to spin SQL Server container
+- 🧹 Know how to clean your mess
 - ⏱️ Estimated time for completion: **4 minutes**
 ---
 ## 🎇 Quick setup
