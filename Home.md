@@ -153,10 +153,6 @@ If you want the contributors page to feel like a choose‑your‑own‑adventure
 
 <h3 align="center">Here stand the warriors who have strengthened the Codex…</h3>
 
-
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
 
-Here stand the warriors who have strengthened the Codex…
-Choose a name to learn their deeds.
-
-Just say the word and I’ll craft it.
+---
