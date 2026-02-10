@@ -57,12 +57,12 @@
         [0] Containerize .NET Core Web app
       </a>
       <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
-        [1] .NET Core Minimal API & init DB (Geography)
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
+        [1] .NET Core Minimal API & DB (Planets) with Seed & Migrations
       </a>
       <br>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        [2] .NET Core Minimal API & DB (Planets) with Seed & Migrations
+      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
+        [2] .NET Core Minimal API & init DB (Geography)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
