@@ -6,7 +6,7 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#-create-the-app">App</a> ]
+  [ <a href="#-quick-setup">Quick Setup</a> ]
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile</a> ]
    · · ·
@@ -20,8 +20,15 @@
 ---
 
 ## 📘 Highlights
+### 🏗️ Project structure
+```text
+📂 WarmUp/
+└── 📂 Console/
+    ├── 🐳 Dockerfile
+    ├── 📄 Console.Docker.csproj
+    └── 📄 Program.cs 
+```
 ### ⚡ You will:
-
 - Create .NET console app
 - 📄 Configure multi-stage Docker image
 - Have a runnable container that prints a colorful counter
@@ -32,18 +39,9 @@
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
 > That’s why we use a traditional **Dockerfile**.
 
-### 🏗️ Project structure
-```text
-📂 WarmUp/
-└── 📂 Console/
-    ├── 🐳 Dockerfile
-    ├── 📄 Console.Docker.csproj
-    └── 📄 Program.cs 
-```
-
 ---
 
-## 🧾 Create the App
+## 🎇 Quick Setup
 #### 1. Create a new console project
 
 ```powershell
