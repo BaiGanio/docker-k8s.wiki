@@ -120,34 +120,20 @@
 
 ---
 
-## 🎇 How It Works
-#### Every section of the repo — every folder, every Wiki page — is a page in the Codex.
-- Choose an action
-- Follow the link to the next “page”
-- Complete the challenge
-- Return stronger
-
-#### The repo becomes a world.
-#### The Wiki becomes the map.
-#### You become the Unkindled Engineer wandering through it.
-
-<p align="right" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
+<h2 align="center" id="the-codex">📜 The Codex</h2>
+<p align="center">This repository is not merely a collection of files.</p>
+<p align="center">It is a "WIKI GAME BOOK".</p>
+<p align="center">A tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.<br>
+Every section of the repo — every folder, every Wiki page — is a page in the Codex.
 </p>
-
----
-
-<h4 align="center" id="the-codex">📜 The Codex</h4>
-### 📜 The Codex
-#### Choose‑My‑Own‑Adventure Journey
-- This repository is not merely a collection of files.
-- It is a game book.
-- A tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.
-
-#### You are the protagonist.
-#### Your choices shape your journey.
-
-<p align="right" style="font-size: 90%; opacity: 0.7;">
+<h3 align="center">You are the protagonist.</h3>
+<h3 align="center">Your choices shape your journey.</h3>
+<p align="center">Choose an action.<br>Follow the link to the next "page".<br>
+Complete the challenge & collect the ancient scrolls.<br>
+Return stronger.</p>
+<h4 align="center">The repo becomes a world. The Wiki becomes the map.</h4>
+<p align="center">You become the Unkindled Engineer wandering through it.</p>
+<p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
 
