@@ -29,7 +29,7 @@
 
 ---
 
-##  Quick Setup
+## 🎇 Quick Setup
 Create clean directory for this example
 ```bash
 mkdir SqlInitDb
@@ -39,7 +39,7 @@ cd SqlInitDb
 #### To speed things up - check and download this ready-to-use [geography.sql]() script which will create a database called **Geography** ;/ he-he
 
 
-## Yaml
+## 🥱 Yaml
 Orchestration with Yaml file
 #### SqlInitDb/docker-compose.yaml
 ```bash
