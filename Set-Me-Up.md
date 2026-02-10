@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 <h1 align="center">Page 12 — The Forge of Installation</h1>
 The bonfire crackles weakly as you approach, its embers swirling like dying stars.
 
