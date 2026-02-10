@@ -8,8 +8,7 @@
 
 ---
 
-<h2 align="center"> ⚔️ ℭ𝔥𝔢𝔠𝔨 𝔜𝔬𝔲𝔯 𝔄𝔯𝔰𝔢𝔫𝔞𝔩
-</h2>
+<h2 align="center"> ⚔️ Check Your Arsenal</h2>
 
 - Terminal (PowerShell, Bash, etc.)
 - Docker Desktop or else daemon
@@ -21,8 +20,7 @@
 
 ***
 
-<h2 align="center">📜 𝔖𝔠𝔯𝔬𝔩𝔩 𝔉𝔯𝔞𝔤𝔪𝔢𝔫𝔱𝔰
-</h2>
+<h2 align="center">📜 Scrolls Fragments</h2>
 
 - 🖥️ Confirm the setup
   - `dotnet --info` - checks the .NET SDK
@@ -33,13 +31,13 @@
     - macOS: `brew update && brew install azure-cli`
 - 🛠️ Build & Run
   - (Windows/Linux)
-    - `docker-compose up` 
+  - `docker-compose up` 
   - MacBook Pro with M1 Pro chip:
-    - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
+  - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
 - Quick SQL Server
   - Image
-    - `docker pull mcr.microsoft.com/azure-sql-edge`
+  - `docker pull mcr.microsoft.com/azure-sql-edge`
   - Container
-    - `docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge`
+  - `docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge`
 
 ***
