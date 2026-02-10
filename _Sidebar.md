@@ -7,11 +7,13 @@
 
 ---
 
-<h2 align="center">❗Make Sure You Have</h2>
+<h2 align="center">❗Make Sure Your Arsenal Is Complete</h2>
 
--  Docker Desktop
-- .NET SDK 8.0-preview
 - A terminal (PowerShell, Bash, etc.)
+- Docker Desktop or else daemon
+- .NET SDK 8.0-preview
+- kubectl
+- local k8s cluster
 - Optional: VS Code
 - a computer ;/
 
