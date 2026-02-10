@@ -27,7 +27,7 @@
 - :scroll: Acknowledge the two quick ways to spin SQL Server container
 - ⏱️ Estimated time for completion: **4 minutes**
 ---
-## 🛠️ Quick setup
+## 🎇 Quick setup
 You can use your favorite terminal ;/
 #### Step 1. Pull the SQL Server image 
 ```powershell 
