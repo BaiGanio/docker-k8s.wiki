@@ -137,8 +137,9 @@
 
 ---
 
-## 📜 The Codex
-#### A Choosy‑Your‑Own‑Adventure DevOps Journey
+<h4 align="center" id="#-the-codex">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h4>
+### 📜 The Codex
+#### Choose‑My‑Own‑Adventure Journey
 - This repository is not merely a collection of files.
 - It is a game book.
 - A tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.
