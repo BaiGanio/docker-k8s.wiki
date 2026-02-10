@@ -8,6 +8,8 @@
   [ <a href="#-hall-of-stargazers">Hall of Stargazers</a> ] 
    · · ·
   [ <a href="#-Hall-Of-The-FireKeepers">Hall Of The FireKeepers</a> ] 
+  · · ·
+  [ <a href="#-Hall-Of-The-FireKeepers">The Gospel</a> ] 
 </p>
 
 <!-- SECTION TITLE -->
@@ -158,7 +160,6 @@ Return stronger.</p>
 
 ---
 
-## 
 <h2 align="center" id="Hall-Of-The-FireKeepers">🔥 Hall Of The FireKeepers</h2>
 <h4 align="center">Here stand the warriors who have strengthened the Codex…</h4>
 
