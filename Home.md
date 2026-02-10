@@ -1,49 +1,20 @@
-📖 Page 1 — The Awakening
-You awaken at the Bonfire of the Repository.
-
-Before you lie several paths:
-
-If you wish to learn the lore of the realm,
-→ Turn to Page 5 (What Is This Repository?)
-
-If you wish to inspect your surroundings,
-→ Turn to Page 7 (Repository Structure)
-
-If you wish to begin your training,
-→ Turn to Page 10 (First Docker Challenge)
-
-If you wish to contribute to the Codex,
-→ Turn to Page 40 (Contributing)
-
----
-
-)
-
-📖 Page 5 — What Is This Repository?
-This is a 1‑on‑1 training ground, forged for those who seek mastery over:
-
-Docker
-
-Kubernetes
-
-.NET
-
-Each challenge is a trial.
-Each trial strengthens your flame.
-
-If you accept your fate,
-→ Turn to Page 7
-
-If you hesitate,
-→ Return to Page 1
-
-
-
-
-
+<a id="top"></a>
+<!-- HEADER --> 
+<p align="center">
+  [ <a href="#-how-it-works">How It Works?</a> ]
+   · · ·
+  [ <a href="#-the-codex">Dockerfile</a> ]
+   · · ·
+  [ <a href="#-working-with-the-container">Other</a> ] 
+   · · ·
+  [ <a href="#-clean-up-resources">Other</a> ] 
+   · · ·
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
+</p>
 
 <!-- SECTION TITLE -->
 <h1 align="center">Choose Your Path, Tarnished!</h1>
+<h3 align="center">Each challenge is a trial. Each trial strengthens your flame.</h3>
 <p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Power: (1)</p>
 <table align="center">
   <tr>
@@ -137,27 +108,29 @@ If you hesitate,
 
 ---
 
-## 🗺️ How the Gamebook Works
-Every section of the repo — every folder, every Wiki page — is a page in the Codex.
+## 🗺️ How It Works
+#### Every section of the repo — every folder, every Wiki page — is a page in the Codex.
+- Choose an action
+- Follow the link to the next “page”
+- Complete the challenge
+- Return stronger
 
-Choose an action
-
-Follow the link to the next “page”
-
-Complete the challenge
-
-Return stronger
-
-The repo becomes a world.
-The Wiki becomes the map.
-You become the Unkindled Engineer wandering through it.
+#### The repo becomes a world.
+#### The Wiki becomes the map.
+#### You become the Unkindled Engineer wandering through it.
 
 ---
 
-## 📘 The Unkindled Codex of Containers
-A Choose‑Your‑Own‑Adventure DevOps Journey
-This repository is not merely a collection of files.
-It is a gamebook, a tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.
+## 📘 The Codex
+#### A Choosy‑Your‑Own‑Adventure DevOps Journey
+- This repository is not merely a collection of files.
+- It is a game book.
+- A tome of branching paths, where each decision leads you deeper into the mysteries of Docker, Kubernetes, and .NET.
 
-You are the protagonist.
-Your choices shape your journey.
+#### You are the protagonist.
+#### Your choices shape your journey.
+
+---
+
+## 🌷 Choices Of Destiny
+### special section where // TBA
