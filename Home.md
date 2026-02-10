@@ -137,8 +137,9 @@
 
 --- 
 
-## 📜 Hall of Stargazers  
-#### Here lies the appreciation of those who have offered their stars to strengthen the flame after tracing the path.
+## ⭐  Hall of Stargazers  
+
+<h3 align="center">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h3>
 
 [![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
 
