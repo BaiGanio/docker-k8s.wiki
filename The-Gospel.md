@@ -23,8 +23,9 @@ that he were able to spin containers and cluster of .NET applications & SQL serv
 <p align="center">Screams arise from the edge of a silent repository. Dust swirls around forgotten commits.<br>
 Branches twist like dead trees & the README flickers faintly - a dying bonfire calling you forward.<br>
 A whisper echoes:</p>
-<h4 align="center"><em>"Unkindled one… trace the path of the containers.<br>Reforge what was lost."</em></h4>
-<p align="center">Before you lie three relics — each humming with dormant power.</p>
+<h4 align="center"><em>"Unkindled one… trace the path of the containers.<br>Reforge what was lost.<br>
+To pass the The Orchestrator’s Gate<br> seek three relics — each humming with dormant power."</em></h4>
+<p align="center">Before you lie </p>
 
 <p align="center">***</p>
 
