@@ -137,7 +137,7 @@
 
 ---
 
-<h4 align="center" id="#-the-codex">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h4>
+<h4 align="center" id="the-codex">📜 The Codex</h4>
 ### 📜 The Codex
 #### Choose‑My‑Own‑Adventure Journey
 - This repository is not merely a collection of files.
