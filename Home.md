@@ -15,7 +15,7 @@
 <!-- SECTION TITLE -->
 <h1 align="center">Choose Your Path, Tarnished!</h1>
 <p align="center">Each challenge is a trial. Each trial strengthens your flame.</p>
-<p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Power: (1)</p>
+<p align="center"><a href="https://github.com/BaiGanio/unkindled/wiki/Set-Me-Up">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Power: (1)</p>
 <table align="center">
   <tr>
     <th align="center">
