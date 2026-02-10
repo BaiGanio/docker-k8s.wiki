@@ -151,8 +151,8 @@ If you want the contributors page to feel like a choose‑your‑own‑adventure
 
 ## 🔥 The Hall Of The FireKeepers  
 
+<h3 align="center">Here stand the warriors who have strengthened the Codex…</h3>
 
-#####  Contributors
 
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
 
