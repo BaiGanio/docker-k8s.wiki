@@ -115,13 +115,8 @@ docker volume rm sqlvolume
 ### 🏠 You approach a workstation.
  - Parts of two ancient scrolls are in front of you. Take a rest, read & don't think too much. Ain't started yet!
 ### 📜 Scroll I - The First Docker Challenges (2/4)
-#### If you choose to use console app to consume the DB
-  - [→ Turn to Page [23]] - not ready yet
-### 📜 Scroll II - Easy or Not? 
 #### If you choose to benefit from ready-to-use DB when you spin SQL Server container
-  - [→ Turn to Challenge I [2]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
-#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
-  - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+  - [→ Turn to Page [12]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
