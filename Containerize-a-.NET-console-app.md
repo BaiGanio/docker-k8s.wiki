@@ -219,10 +219,10 @@ docker rmi colorized-counter-image
 - Congrats! If You travel so far, You just forged your Pawn soul into Knight one.
 ## 🏠 You approach a workstation. 
 - Parts of a two ancient scrolls lies before you. Take a rest and read what Faith diced for you.
-### 📜 Scroll I - The First Docker Challenges
+### 📜 Scroll I - The First Docker Challenges (1/4)
 #### If you choose to build your first SQL Server image with Dockerfile
   - [→ Turn to Page [11]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
-### 📜 Scroll II - Easy Or Not?
+### 📜 Scroll II - Easy Or Not? (1/4)
 #### If you choose to learn how to containerize .NET Core Web App
   - [→ Turn to Page [20]]()
 
