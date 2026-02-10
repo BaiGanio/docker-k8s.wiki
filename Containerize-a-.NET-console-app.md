@@ -218,10 +218,10 @@ docker rmi colorized-counter-image
 ### 📜 Scroll I - The First Docker Challenges
 
 #### If you choose to build your first SQL Server image
-  - [→ Turn to Challenge I [1]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+  - [→ Turn to Challenge I [1] SQL Server (only)](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
 
 #### If you choose to learn about multi-stage builds with init Db script
-  - [→ Turn to Challenge I [2]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
+  - [→ Turn to Challenge I [2] SQL Server & init DB (Geography)](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
 
 #### If you choose to push your image to a registry
   - [→ Turn to Challenge I [3]] - not ready yet
