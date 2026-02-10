@@ -107,14 +107,18 @@ docker volume rm sqlvolume
 
 ---
 
-## Choices Of Destiny
-## 🏠 You approach a workstation. A Dockerfile lies before you.
-### 📜 Scroll I - The First Docker Challenges
+## 🌷 Choices Of Destiny
+ - Congrats! If You travel so far, You have achieved still nothing, besides a quick walk in the park. ;/
+### 🏠 You approach a workstation.
+ - Parts of an ancient scroll lies before you. Take a rest, read & don't think too much. Ain't started yet!
+### 📜 Scroll II - Easy or Not?
 
 #### If you choose to benefit from ready-to-use DB when you spin SQL Server container
   - [→ Turn to Challenge I [2]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
 #### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
   - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+
+### 📜 Scroll I - The First Docker Challenges (missing part)
 #### If you choose to use console app to fetch from DB
   - [→ Turn to Challenge I [4]] - not ready yet
 
