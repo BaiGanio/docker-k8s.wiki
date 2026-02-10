@@ -21,13 +21,13 @@
 ***
 
 <h2 align="center">📜 Scroll fragments</h2>
-
-- `dotnet --info` - checks the .NET SDK
-- `docker info` - basic Docker info
-- `docker version` - for version details
-- `docker ps` - check the Docker daemon 
-- `az -- version` - Azure CLI
-  - macOS: `brew update && brew install azure-cli`
+- 🖥️ Confirm the setup
+  - `dotnet --info` - checks the .NET SDK
+  - `docker info` - basic Docker info
+  - `docker version` - for version details
+  - `docker ps` - check the Docker daemon 
+  - `az -- version` - Azure CLI
+    - macOS: `brew update && brew install azure-cli`
 - 🛠️ Build & Run
   - (Windows/Linux)
     - `docker-compose up` 
