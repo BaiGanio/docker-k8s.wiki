@@ -8,7 +8,8 @@
 
 ---
 
-<h2 align="center"> ⚔️ Check Your Arsenal</h2>
+<h2 align="center"> ⚔️ ℭ𝔥𝔢𝔠𝔨 𝔜𝔬𝔲𝔯 𝔄𝔯𝔰𝔢𝔫𝔞𝔩
+</h2>
 
 - Terminal (PowerShell, Bash, etc.)
 - Docker Desktop or else daemon
