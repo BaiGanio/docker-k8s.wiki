@@ -25,6 +25,7 @@
 ### ⚡ You will:
 - 📦 Create SQL Server
 - 📄 Configure Docker Compose
+- 🧹 Know how to clean your mess
 - ⏱️ Estimated time for completion: **4 minutes**
 
 ---
