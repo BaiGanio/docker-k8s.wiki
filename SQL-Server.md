@@ -10,6 +10,8 @@
   [ <a href="#-dockerfile">Build Image & Run Container</a> ]
    · · ·
   [ <a href="#-clean">Clean</a> ] 
+   · · ·
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
 
 ## 📘 Highlights
@@ -98,6 +100,23 @@ docker rmi test-sqlserver
 docker volume ls        # list volumes
 docker volume rm sqlvolume
 ```
+
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
+
+## Choices Of Destiny
+## 🏠 You approach a workstation. A Dockerfile lies before you.
+### 📜 Scroll I - The First Docker Challenges
+
+#### If you choose to benefit from ready-to-use DB when you spin SQL Server container
+  - [→ Turn to Challenge I [2]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB)
+#### If you choose to learn about multi-stage builds of .NET Minimal API + DB  
+  - [→ Turn to Challenge II [0]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
+#### If you choose to use console app to fetch from DB
+  - [→ Turn to Challenge I [4]] - not ready yet
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
