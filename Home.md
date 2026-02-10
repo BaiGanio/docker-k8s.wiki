@@ -141,7 +141,7 @@ Return stronger.</p>
 
 ### special section where // TBA
 
-<p align="right" style="font-size: 90%; opacity: 0.7;">
+<p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
 
@@ -152,7 +152,7 @@ Return stronger.</p>
 
 [![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
 
-<p align="right" style="font-size: 90%; opacity: 0.7;">
+<p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
 
@@ -164,7 +164,7 @@ Return stronger.</p>
 
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
 
-<p align="right" style="font-size: 90%; opacity: 0.7;">
+<p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
 
