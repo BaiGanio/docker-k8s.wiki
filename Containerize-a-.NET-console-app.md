@@ -18,15 +18,6 @@
 ---
 
 ## 📘 Highlights
-### 🏗️ Project structure
-```text
-📂 WarmUp/
-└── 📂 Console/
-    ├── 🐳 Dockerfile
-    ├── 📄 Console.Docker.csproj
-    └── 📄 Program.cs 
-```
-
 ### ⚡ You will:
 
 - Create .NET console app
@@ -37,6 +28,15 @@
 > **❗NOTE**  
 > Console apps currently **do not** benefit from built‑in Docker support in .NET.  
 > That’s why we use a traditional **Dockerfile**.
+
+### 🏗️ Project structure
+```text
+📂 WarmUp/
+└── 📂 Console/
+    ├── 🐳 Dockerfile
+    ├── 📄 Console.Docker.csproj
+    └── 📄 Program.cs 
+```
 
 ---
 
