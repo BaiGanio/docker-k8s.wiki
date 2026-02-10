@@ -6,13 +6,13 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#%EF%B8%8F-create-the-app">Create The App</a> ]
+  [ <a href="#%EF%B8%8F-create-the-app">App</a> ]
    · · ·
-  [ <a href="#-dockerfile-explained">Dockerfile Explained</a> ]
+  [ <a href="#-dockerfile-explained">Dockerfile</a> ]
    · · ·
-  [ <a href="#-working-with-the-container">Working With The Container</a> ] 
+  [ <a href="#-working-with-the-container">Container</a> ] 
    · · ·
-  [ <a href="#-clean-up-resources">Clean Up</a> ] 
+  [ <a href="#-clean-up-resources">Clean</a> ] 
    · · ·
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
