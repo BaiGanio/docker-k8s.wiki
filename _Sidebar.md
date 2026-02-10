@@ -21,6 +21,7 @@
 ***
 
 <h2 align="center">📜 Scroll fragments</h2>
+
 - 🖥️ Confirm the setup
   - `dotnet --info` - checks the .NET SDK
   - `docker info` - basic Docker info
