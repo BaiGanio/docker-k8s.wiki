@@ -22,11 +22,14 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 WarmUp/
-└── 📂 Console/
-    ├── 🐳 Dockerfile
-    ├── 📄 Console.Docker.csproj
-    └── 📄 Program.cs 
+
+📂 unkindled/
+└── 📂 dotnet/
+    └── 📂 warm-up
+        └── 📂 Console/
+            ├── 🐳 Dockerfile
+            ├── 📄 Console.Docker.csproj
+            └── 📄 Program.cs 
 ```
 ### ⚡ You will:
 - Create .NET console app
