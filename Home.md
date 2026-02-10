@@ -1,15 +1,13 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#-how-it-works">How It Works?</a> ]
-   · · ·
   [ <a href="#-the-codex">The Codex</a> ]
    · · ·
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
    · · ·
   [ <a href="#-hall-of-stargazers">Hall of Stargazers</a> ] 
    · · ·
-  [ <a href="#-The-Hall-Of-The-FireKeepers">The Hall Of The FireKeepers</a> ] 
+  [ <a href="#-Hall-Of-The-FireKeepers">Hall Of The FireKeepers</a> ] 
 </p>
 
 <!-- SECTION TITLE -->
@@ -139,7 +137,8 @@ Return stronger.</p>
 
 ---
 
-## 🌷 Choices Of Destiny
+<h2 align="center" id="choices-of-destiny">🌷 Choices Of Destiny</h2>
+
 ### special section where // TBA
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
@@ -148,8 +147,7 @@ Return stronger.</p>
 
 --- 
 
-## ⭐ Hall of Stargazers  
-
+<h2 align="center" id="hall-of-stargazers">⭐ Hall of Stargazers  </h2>
 <h4 align="center">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h4>
 
 [![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
@@ -160,8 +158,8 @@ Return stronger.</p>
 
 ---
 
-## 🔥 The Hall Of The FireKeepers  
-
+## 
+<h2 align="center" id="hall-of-the-firekeepers">🔥 Hall Of The FireKeepers  </h2>
 <h4 align="center">Here stand the warriors who have strengthened the Codex…</h4>
 
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
