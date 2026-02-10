@@ -14,7 +14,7 @@
    · · ·
   [ <a href="#-clean-up-resources">Clean</a> ] 
    · · ·
-  [ <a href="#choices-of-destiny">Choices Of Destiny</a> ] 
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
 
 ---
