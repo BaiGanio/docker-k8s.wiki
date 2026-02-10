@@ -79,3 +79,9 @@ Command the legions of containers. Wield the .NET blade with mastery.
 <p align="center">***</p>
 
 ---
+
+<p align="center" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
