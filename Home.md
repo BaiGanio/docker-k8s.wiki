@@ -14,7 +14,7 @@
 
 <!-- SECTION TITLE -->
 <h1 align="center">Choose Your Path, Tarnished!</h1>
-<h3 align="center">Each challenge is a trial. Each trial strengthens your flame.</h3>
+<p align="center">Each challenge is a trial. Each trial strengthens your flame.</p>
 <p align="center"><a href="">Set Me Up (Windows/Linux/macOS)</a> · · · Rank: Pawn · · · Power: (1)</p>
 <table align="center">
   <tr>
