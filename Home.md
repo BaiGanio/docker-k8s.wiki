@@ -159,9 +159,17 @@ Return stronger.</p>
 ---
 
 <h2 align="center" id="The-Great-Library">🎇 The Great Library</h2>
+<h3 align="center">Beyond this threshold lies the Wiki, a labyrinth of trials forged in YAML, CLI incantations<br>& the quiet hum of container daemons.</h3>
 
-### special section where // TBA
-
+<h4 align="center">
+There, you will:<br><br>
+Build and tag Docker images<br>
+Push and pull from registries <br>
+Deploy .NET services into Kubernetes <br>
+Face ConfigMaps, Secrets, and Ingresses <br>
+Wrestle with scaling, health checks, and rolling updates  
+</h4>
+<p align="center">The Wiki is your safepoint bonfire!<br>Begin your pilgrimage from there.<br>Return to it whenever the cluster grows dark and inscrutable.</p>
 <p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
