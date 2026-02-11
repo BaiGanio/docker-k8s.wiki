@@ -17,7 +17,7 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 WarmUp/
+📂 warm-up/
 └── 📂 SqlInitDb/
     ├── 📄 planets.sql
     └── 📄 docker-compose.yaml 
