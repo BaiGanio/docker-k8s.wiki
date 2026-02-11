@@ -19,7 +19,7 @@
 ```text
 📂 WarmUp/
 └── 📂 SqlInitDb/
-    ├── 📄 geography.sql
+    ├── 📄 planets.sql
     └── 📄 docker-compose.yaml 
 ```
 ### ⚡ You will:
@@ -50,7 +50,7 @@ Orchestration with Yaml file
 #### SqlInitDb/docker-compose.yaml
 ```bash
 services:
-  db:
+  sql-server:
     image: mcr.microsoft.com/mssql/server:2022-latest
     container_name: test-sqlserver
     environment:
@@ -61,19 +61,19 @@ services:
 
   db-init:
     image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: db-init
+    container_name: planets-db-init
     depends_on:
-      - db
+      - sql-server
     volumes:
-      - ./geography.sql:/geography.sql
+      - ./planets.sql:/planets.sql
     # This command waits 15s for the DB to wake up, then runs the script
     command: >
-      bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /geography.sql -C"
+      bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /planets.sql -C"
 ```
 
 #### Why this will work? 🧐
-- **db** service: Starts the actual engine.
-- **db-init** service: A helper that stays alive just long enough to run the command.
+- **sql-server** service: Starts the actual engine.
+- **planets-db-init** service: A helper that stays alive just long enough to run the command.
 - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
 - **-S db**: Points to your database service. 
 - **-i /geography.sql**: Tells it to execute your file. 
