@@ -20,12 +20,12 @@
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
-      Challenge I: The Tutorial Area<br>
+      <a href="">Challenge I: The Tutorial Area</a><br>
       Rank: Knight · · · Power: (3)
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
-      Challenge II: Enemies still politely wait their turn<br>
+      <a href="">Challenge II: Enemies still politely wait their turn</a><br>
       Rank: Bishop · · · Power: (3)
     </th>
   </tr>
