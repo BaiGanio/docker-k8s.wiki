@@ -19,7 +19,7 @@
 ```text
 📂 warm-up/
 └── 📂 SqlStandalone/
-    ├── 🐳 sql.Dockerfile
+    ├── 🐳 Dockerfile
 ```
 ### ⚡ You will:
 - 📦 Create SQL Server
@@ -53,7 +53,7 @@ docker ps
 
 ## 🐳 Dockerfile
 Create a working directory and from in it name your own Dockerfile
-#### SqlStandalone/sql.Dockerfile
+#### SqlStandalone/Dockerfile
 ```
 # Use official SQL Server image
 FROM mcr.microsoft.com/mssql/server:2022-latest
@@ -70,7 +70,7 @@ CMD ["/opt/mssql/bin/sqlservr"]
 ```
 #### Step 1. Build the image & run the container
 ```
-docker build -f sql.Dockerfile -t test-sqlserver .
+docker build -f Dockerfile -t test-sqlserver .
 docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
 ```
 #### Step 2. Verify & Connect to SQL Server
