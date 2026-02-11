@@ -14,7 +14,7 @@ This realm was vast, fragmented, and ever‑shifting — a place where only the 
 that he were able to spin containers and cluster of .NET applications & SQL servers like popcorns.</p>
 <p align="center">He also stated that he was also able to run some so-called local AI agents with ease. He-he ;/</p>
 <p align="center">***</p>
-<p align="center">The star of his kindness was so bright, that he will to share & teach us the long forgotten ancient gospel of<br> "THE AWAKENING".<br>The same one for which I will unveil you the exact secret words I was taught.</p>
+<p align="center">The star of his kindness was so bright, that he will to share & teach us the long forgotten ancient gospel of<br> "THE AWAKENING".<br>The same one for which I will unveil you the exact holy words I was taught.</p>
 <p align="center">***</p>
 
 ---
