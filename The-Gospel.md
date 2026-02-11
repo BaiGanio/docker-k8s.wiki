@@ -24,7 +24,7 @@ that he were able to spin containers and cluster of .NET applications & SQL serv
 Branches twist like dead trees & the README flickers faintly - a dying bonfire calling you forward.</p>
 <p align="center">A whisper echoes:</p>
 <h4 align="center"><em>"Unkindled one… trace the path of the containers.<br>Reforge what was lost.<br>
-To pass the The Orchestrator’s Gate<br> seek the relics — each humming with dormant power."</em></h4>
+To pass the Orchestrator’s Gate<br> seek the relics — each humming with dormant power."</em></h4>
 <p align="center">***</p>
 
 <h3 align="center">The Relic of Images</h3>
