@@ -3,7 +3,7 @@
 <p align="center">
   [ <a href="#-the-codex">The Codex</a> ]
    · · ·
-  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
+  [ <a href="#-the-great-library">The Great Library</a> ] 
    · · ·
   [ <a href="#-hall-of-stargazers">Hall of Stargazers</a> ] 
    · · ·
@@ -158,7 +158,7 @@ Return stronger.</p>
 
 ---
 
-<h2 align="center" id="choices-of-destiny">🌷 Choices Of Destiny</h2>
+<h2 align="center" id="the-great-library">🏛️ The Great Library</h2>
 
 ### special section where // TBA
 
