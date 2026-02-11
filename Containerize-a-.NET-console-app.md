@@ -44,24 +44,15 @@
 ---
 
 ## 🎇 Quick Setup
-#### 1. Create a new console project
+#### 1. Create a new console project & run it
 
 ```powershell
 dotnet new console -n Console.Docker -o Console
-```
-#### 2. Run the app
-
-```powershell
 cd Console
 dotnet run
 ```
-
-#### 3. Open the project
-
-- `code .` for **VS Code**
-- or use **Notepad++**
-
-#### 4. Replace `Program.cs` with:
+#### 2. Open the project
+- replace `Program.cs` with:
 
 ```csharp
 var counter = 0;
@@ -82,7 +73,7 @@ static void TextColorizer(string text)
 }
 ```
 
-- Replace in `.csproj` with:
+- replace in `.csproj` with:
 ```text
 <Project Sdk="Microsoft.NET.Sdk">
 
@@ -96,15 +87,15 @@ static void TextColorizer(string text)
 </Project>
 ```
 
-#### 5. Run with a parameter
+#### 3. Run with a parameter
 
 ```powershell
 dotnet run -- 7
 ```
 
-#### 6. Expected output
+- expected output
 
-```
+``` text
 Counter: 1 -> DarkYellow
 Counter: 2 -> Green
 Counter: 3 -> Cyan
@@ -117,7 +108,7 @@ Counter: 3 -> Cyan
 ---
 
 ## 🐳 Dockerfile Explained
-Create a file named `Dockerfile` inside the `App` directory:
+Create a file named `Dockerfile` inside the `Console` directory:
 ```docker
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -131,7 +122,7 @@ RUN dotnet publish -c Release -o out
 
 # Build runtime image
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
-WORKDIR /App
+WORKDIR /Console
 COPY --from=build-env /Console/out .
 ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
