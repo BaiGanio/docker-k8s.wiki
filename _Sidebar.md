@@ -20,7 +20,7 @@
 
 ***
 
-<h2 align="center">📜 Scrolls Fragments</h2>
+<h2 align="center">📜 Knowledge Fragments</h2>
 
 - 🖥️ Confirm the setup
   - `dotnet --info` - checks the .NET SDK
