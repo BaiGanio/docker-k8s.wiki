@@ -108,7 +108,7 @@ Counter: 3 -> Cyan
 ---
 
 ## 🐳 Dockerfile Explained
-Create a file named `Dockerfile` inside the `Console` directory:
+- Create a file named `Dockerfile` inside the `Console` directory:
 ```docker
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -126,22 +126,18 @@ WORKDIR /Console
 COPY --from=build-env /Console/out .
 ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
-#### Why multi-stage builds?
+- Why multi-stage builds?
+  - Smaller final image
+  - Faster rebuilds
+  - Cleaner separation of build vs runtime
 
-- Smaller final image
-- Faster rebuilds
-- Cleaner separation of build vs runtime
-
-### Build & Run
-#### Build the image
+- Build (image) & Run (container)
 ```
 docker build -t colorized-counter-image -f Dockerfile .
-```
-#### Run it once with parameters
-```
 docker run -it --rm colorized-counter-image 7
 ```
-#### Expected output inside Docker
+
+- expected output
 
 ```
 Counter: 1 -> Blue
