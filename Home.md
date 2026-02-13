@@ -26,15 +26,15 @@
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
-      <p>State: [Forging]</p>
-      <a href="">Challenge II - Enemies still politely wait their turn</a><br>
+      <p>State: [Forging...]</p>
+      <a href="">Challenge II - The Employee</a><br>
       Rank: Bishop · · · Power: (3)
     </th>
   </tr>
 
   <tr>
     <td>
-      <h4>.NET ↔ DB ↔ :whale: Docker </h4>
+      <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
         [0] .NET Core console app
       </a>
@@ -52,11 +52,11 @@
       </a>
       <br>
       <p align="center">***</p>
-      <p align="center"><a href="">[BOSS FIGHT]</a></p>      
+      <p align="center">BOSS FIGHT<br><a href="">[OMEN OF THE LOST WORLD]</a></p>      
       <p align="center">***</p>
     </td>
     <td>   
-    <h4>.NET ↔ DB ↔ :whale: Docker </h4>
+    <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
       <a href="">
         [0] Containerize .NET Core Web app
       </a>
@@ -74,7 +74,7 @@
       </a>
       <br>
       <p align="center">***</p>
-      <p align="center"><a href="">[BOSS FIGHT]</a></p>      
+      <p align="center">BOSS FIGHT<br><a href="">[n/a]</a></p>    
       <p align="center">***</p>
     </td>
   </tr>
