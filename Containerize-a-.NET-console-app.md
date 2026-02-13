@@ -11,7 +11,7 @@
    · · ·
   [ <a href="#-working-with-the-container">Container</a> ] 
    · · ·
-  [ <a href="#-Cleansing-the-Ash">Cleansing the Ash</a> ] 
+  [ <a href="#-Clean">Cleansing the Ash</a> ] 
    · · ·
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
@@ -178,7 +178,7 @@ docker ps
 
 ---
 
-## 🧹 Cleansing the Ash
+## 🧹 Clean
 
 - When your journey ends::
 ```
