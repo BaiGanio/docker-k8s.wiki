@@ -198,7 +198,7 @@ docker rmi colorized-counter-image
 Your soul, once that of a mere Pawn, now glimmers with the faint light of a Knight.
 </p>
 
-### 🏠 At a lonely workstation, fragments of two ancient scrolls await.
+### 🏠 You appeared at a lonely workstation. Fragments of two ancient scrolls await.
 #### 📜 Scroll I - The First Docker Challenges
 #### If you wish to bind a mighty SQL Server within a Docker vessel:
   - [→ Turn to Page [11]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server) (fragment 1/3)
