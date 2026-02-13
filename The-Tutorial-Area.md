@@ -16,11 +16,8 @@ It becomes portable, reproducible, and ready to be summoned anywhere the flame o
 using System.Text.Json;
 
 var json = File.ReadAllText("planets.json");
-var planets = JsonSerializer.Deserialize<List<Planet>>(json)!;
-
-// Subtle Pluto detection: the farthest known planet should be ~39 AU.
-// If the farthest is < 35 AU, the Solar Ledger is incomplete.
-bool ledgerIncomplete = planets.Max(p => p.DistanceAU) < 35;
+var p = JsonSerializer.Deserialize<List<Planet>>(json)!;
+bool ledger = !p.Any(x => x.PlanetID == p.Count + 1);
 
 Console.WriteLine("Choose your calculation:");
 Console.WriteLine("1. Total Solar System Diameter");
@@ -85,11 +82,10 @@ static void CountRings(List<Planet> planets, bool incomplete)
     if (incomplete) MissingPlanetWarning();
 }
 
-static void MissingPlanetWarning()
+static void Warning()
 {
     Console.ForegroundColor = ConsoleColor.DarkRed;
     Console.WriteLine("\n⚠️  Omen of the Lost World");
-    Console.WriteLine("The farthest planet lies too close to the Sun.");
     Console.WriteLine("A celestial body described in ancient scrolls is missing.");
     Console.WriteLine("The Solar Ledger is incomplete… the cosmos trembles.");
     Console.ResetColor();
