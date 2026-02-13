@@ -10,8 +10,8 @@
 
 <h2 align="center"> ⚔️ Warrior Arsenal</h2>
 <p align="center">
-* Terminal (PowerShell, Bash, etc.)<br>
-* Docker Desktop or else daemon<br>
+→ Terminal (PowerShell, Bash, etc.)<br>
+→ Docker Desktop or else daemon<br>
 * .NET SDK 10.0 & above<br>
 * kubectl<br>
 * local k8s cluster<br>
