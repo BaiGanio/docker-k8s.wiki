@@ -14,7 +14,7 @@ A chronicle describing how one may imprison a mortal console application inside 
    · · ·
   [ <a href="#-working-with-the-container">Container</a> ] 
    · · ·
-  [ <a href="#-clean-up-resources">Clean</a> ] 
+  [ <a href="#-Cleansing-the-Ash">Cleansing the Ash</a> ] 
    · · ·
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
@@ -133,13 +133,13 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Faster rebuilds
   - Cleaner separation of build vs runtime
 
-- Build (image) & Run (container)
+- Summon the image & awaken the container
 ```
 docker build -t colorized-counter-image -f Dockerfile .
 docker run -it --rm colorized-counter-image 7
 ```
 
-- expected output
+- vision appears
 
 ```
 Counter: 1 -> Blue
@@ -158,18 +158,18 @@ Counter: 3 -> Magenta
 ---
 
 ## 📦 Working With the Container
-#### Create a container named `core-counter`:
+#### Forge a named container `core-counter`:
 
 ```
 docker create --name core-counter colorized-counter-image
 docker start core-counter
 ```
-#### View logs
+#### Read the echoes of its soul
 
 ```powershell
 docker logs core-counter
 ```
-#### List running containers
+#### See which vessels still wander
 
 ```
 docker ps
@@ -199,15 +199,12 @@ var max = Environment.GetEnvironmentVariable("MAX");
 
 ---
 
-## 🧹 Clean Up Resources
+## 🧹 Cleansing the Ash
 
-- Stop and remove the container:
+- When your journey ends::
 ```
 docker stop core-counter
 docker rm core-counter
-```
-- Remove the image:
-```
 docker rmi colorized-counter-image
 ```
 
@@ -218,15 +215,17 @@ docker rmi colorized-counter-image
 ---
 
 ## 🌷 Choices Of Destiny
-- Congrats! If You travel so far, You just forged your Pawn soul into Knight one.
-## 🏠 You approach a workstation. 
-- Parts of a two ancient scrolls lies before you. Take a rest and read what Faith diced for you.
-### 📜 Scroll I - The First Docker Challenges (1/3)
-#### If you choose to build your first SQL Server image with Dockerfile
-  - [→ Turn to Page [11]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server)
-### 📜 Scroll II - Easy Or Not? (1/3)
-#### If you choose to learn how to containerize .NET Core Web App
-  - [→ Turn to Page [20]]()
+<p align=left>You have endured the trial.<br>
+Your soul, once that of a mere Pawn, now glimmers with the faint light of a Knight.
+</p>
+
+### 🏠 At a lonely workstation, fragments of two ancient scrolls await.
+#### 📜 Scroll I - The First Docker Challenges
+#### If you wish to bind a mighty SQL Server within a Docker vessel:
+  - [→ Turn to Page [11]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server) (fragment 1/3)
+#### 📜 Scroll II - Easy Or Not?
+#### If you seek to containerize a .NET Core Web App:
+  - [→ Turn to Page [20]]()  (fragment 1/3)
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
