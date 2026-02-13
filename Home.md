@@ -25,12 +25,10 @@
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
-      <p>State: [Forging...]</p>
-      <a href="">Challenge II - The Employee</a><br>
-      Rank: Bishop · · · Power: (3)
+      <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">CHALLENGE II - THE EMPLOYEE</a><br>
+      <br>State: [Forging] · · · Rank: [Bishop] · · · Power: [3]
     </th>
   </tr>
-
   <tr>
     <td>
       <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
@@ -49,6 +47,7 @@
       <a href="">
         [3] Consume DB via .NET console app 
       </a>
+      <br>
       <br>
       <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="">[OMEN OF THE LOST WORLD]</a></p>      
@@ -71,6 +70,7 @@
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
         [3] .NET Core API (GraphQL) & init DB (Company)
       </a>
+      <br>
       <br>
       <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="">[n/a]</a></p>    
