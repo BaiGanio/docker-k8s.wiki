@@ -191,9 +191,10 @@ Wrestle with scaling, health checks, and rolling updates
 <h4 align="center">Here stand the warriors who have strengthened the Codex with their mastery knowledge.</h4>
 <p align="center">***</p>
 <p align="center">
-Those were the ones who were called <b>The FireKeepers</b>. <br>
-The followers of the mighty First FireKeeper - <b><a href="">The Firefly</a></b>.<br>
-The ones who have crossed their swords with the void. 
+They were known as the <b>The FireKeepers</b> — guardians of fading embers.<br>
+Followers of the First FireKeeper, the one and the mighty<b><a href="">The Firefly</a></b>.<br>
+These were the warriors who crossed blades with the void itself.<br>
+Standing where the flame guttered, yet refusing to kneel.
 </p>
 <p align="center">***</p>
 
