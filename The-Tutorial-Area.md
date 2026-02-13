@@ -19,7 +19,7 @@ var json = File.ReadAllText("planets.json");
 var p = JsonSerializer.Deserialize<List<Planet>>(json)!;
 bool ledger = !p.Any(x => x.PlanetID == p.Count + 1);
 
-Console.WriteLine("Choose your calculation:");
+Console.WriteLine("Choose your battle Unkindled:");
 Console.WriteLine("1. Total Solar System Diameter");
 Console.WriteLine("2. Total Atmosphere Components");
 Console.WriteLine("3. Average Planet Mass");
@@ -51,11 +51,12 @@ switch (choice)
 
 static void CalculateDiameter(List<Planet> planets, bool incomplete)
 {
-    var farthest = planets.Max(p => p.DistanceAU);
-    var diameter = farthest * 2;
+    var diameter = 0;
+    // Your fight starts below
+    // var farthest = planets.Max(p => p.DistanceAU);
+    // var diameter = farthest * 2;
 
     Console.WriteLine($"Solar System Diameter (AU): {diameter}");
-    if (incomplete) MissingPlanetWarning();
 }
 
 static void CalculateAtmosphere(List<Planet> planets, bool incomplete)
