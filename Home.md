@@ -20,12 +20,12 @@
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
-      <a href="https://github.com/BaiGanio/unkindled/wiki/Challenge-I-The-Tutorial-Area">Challenge I: The Tutorial Area</a><br>
+      <a href="https://github.com/BaiGanio/unkindled/wiki/Challenge-I-The-Tutorial-Area">Challenge I - The Tutorial Area</a><br>
       Rank: Knight · · · Power: (3)
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
-      <a href="">Challenge II: Enemies still politely wait their turn</a><br>
+      <a href="">Challenge II - Enemies still politely wait their turn</a><br>
       Rank: Bishop · · · Power: (3)
     </th>
   </tr>
