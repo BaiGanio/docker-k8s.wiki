@@ -16,7 +16,7 @@
 → kubectl<br>
 → local k8s cluster<br>
 → VS Code or else text editor<br>
-→ a computer · He-he ;/
+→ a computer? · He-he ;/
 </p>
 ***
 
