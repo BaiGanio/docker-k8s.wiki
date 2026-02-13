@@ -16,12 +16,8 @@
   [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
 </p>
 
----
-
 <h1 align="center"> 🚀 Challenge I [0] - Containerizing a .NET Console App</h1>
-
 <p align="center">A chronicle describing how one may imprison a mortal console application inside a Docker container.<br>A ritual as old as the <b>First Flame 🔥</b>.</p>
-<p align="center">***</p>
 
 ---
 
