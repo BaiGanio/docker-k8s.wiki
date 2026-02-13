@@ -176,17 +176,6 @@ Wrestle with scaling, health checks, and rolling updates
 
 --- 
 
-<h2 align="center" id="hall-of-stargazers">⭐ Hall of Stargazers</h2>
-<h4 align="center">Here lies the appreciation of those who have offered their stars to strengthen the flame!</h4>
-
-[![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
-
-<p align="center" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
-</p>
-
----
-
 <h2 align="center" id="Hall-Of-The-FireKeepers">🔥 Hall Of The FireKeepers</h2>
 <p align="center">***</p>
 <h4 align="center">Here stand the warriors who have strengthened the Codex with their mastery knowledge.</h4>
@@ -200,6 +189,18 @@ Standing where the flame guttered...<br> Yet, refusing to kneel.
 <p align="center">***</p>
 
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
+
+<p align="center" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
+
+<h2 align="center" id="hall-of-stargazers">⭐ Hall of Stargazers</h2>
+<p align="center">***</p>
+<h4 align="center">Here lie the brightening stars of the worriers, who followed the trails of the unknown!</h4>
+
+[![Stargazers](https://reporoster.com/stars/dark/baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/stargazers)
 
 <p align="center" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
