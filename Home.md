@@ -182,7 +182,7 @@ Wrestle with scaling, health checks, and rolling updates
 <h4 align="center">They were known as the <b>The FireKeepers</b>.<br>
 Guardians of fading embers.</h4>
 <p align="center">
-Followers of the First FireKeeper, the one and the mighty <b><a href="">The Firefly</a></b>.<br>
+Followers of the First FireKeeper, the one and the mighty <b><a href="https://github.com/BaiGanio/unkindled/wiki/The-Firefly">The Firefly</a></b>.<br>
 Those are the warriors who crossed blades with the void itself.<br>
 Standing where the flame guttered...<br> Yet, refusing to kneel.
 </p>
