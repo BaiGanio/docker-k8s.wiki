@@ -81,20 +81,18 @@
   <tr>
     <th align="center">
       <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
-      <p>State: [Fate Knows]</p>
-      Challenge III: You will now start loosing courage<br>
-      Rank: Rook · · · Power: (5)
+      <a href="">CHALLENGE III - N/A</a><br>
+      <br>State: [Only Fate Knows] · · · Rank: [Rook] · · · Power: [5]
     </th>
     <th align="center">
       <h1>ℌ𝔞𝔯𝔡 🔴</h1>
-      <p>State: [Fate Knows]</p>
-      Challenge IV: Boss music intensifies<br>
-      Rank: Queen · · · Power: (9)
+      <a href="">CHALLENGE III - N/A</a><br>
+      <br>State: [Only Fate Knows] · · · Rank: [Queen] · · · Power: [9]
     </th>
   </tr>
   <tr>
     <td>
-    <h4>.NET ↔ DB ↔ :whale: Docker </h4>
+    <h4 align="center">.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
       <a href="">
         [0] .??
       </a><br>
@@ -116,7 +114,7 @@
       <p align="center">***</p>
     </td>
     <td>
-      <h4>.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
+      <h4 align="center">.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS">
         [0] Hosting over HTTPS
       </a>
@@ -126,9 +124,8 @@
   <tr>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
-      <p>State: [Move By Move ;/]</p>
-      Challenge V: The DLC you fear is coming<br>
-      Rank: King · · · Power: (4)
+      <a href="">CHALLENGE V - The DLC you fear is coming</a><br>
+      <br>State: [Move By Move ;/] · · · Rank: [King] · · · Power: [4]
     </th>
   </tr>
 <tr><td align="center" colspan="2">
