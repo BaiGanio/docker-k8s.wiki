@@ -11,4 +11,4 @@ It becomes portable, reproducible, and ready to be summoned anywhere the flame o
 </h4>
 <p align="center">***</p>
 
-<p align="center">Page [4]</p>
+<p align="center"><b>Page [4]</b></p>
