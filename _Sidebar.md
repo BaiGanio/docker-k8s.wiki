@@ -12,11 +12,11 @@
 <p align="center">
 → Terminal (PowerShell, Bash, etc.)<br>
 → Docker Desktop or else daemon<br>
-* .NET SDK 10.0 & above<br>
-* kubectl<br>
-* local k8s cluster<br>
-* VS Code or else text editor<br>
-* a computer [He-he ;/]
+→ .NET SDK 10.0 & above<br>
+→ kubectl<br>
+→ local k8s cluster<br>
+→ VS Code or else text editor<br>
+→ a computer · He-he ;/
 </p>
 ***
 
