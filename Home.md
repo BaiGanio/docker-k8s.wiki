@@ -20,9 +20,8 @@
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
-      <p>State: [Battle]</p>
-      <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">Challenge I - The Celestial Bodies</a><br>
-      Rank: Knight · · · Power: (3)
+      <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">CHALLENGE I - THE CELESTIAL BODIES</a><br>
+      <br>State: [Battle] · · · Rank: [Knight] · · · Power: [3]
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
