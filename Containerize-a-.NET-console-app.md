@@ -8,7 +8,7 @@ A chronicle describing how one may imprison a mortal console application inside 
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#-quick-setup">Quick Setup</a> ]
+  [ <a href="#-The-First-Ember">The First Ember</a> ]
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile</a> ]
    · · ·
@@ -30,30 +30,30 @@ A chronicle describing how one may imprison a mortal console application inside 
     ├── 📄 Console.Docker.csproj
     └── 📄 Program.cs 
 ```
-### ⚡ You will:
-- Create .NET console app
-- 📄 Configure multi-stage Docker image
-- Have a runnable container that prints a colorful counter
-- 🧪 Have a smooth workflow for building & running stuffs
-- 🧹 Know how to clean your mess
-- ⏱️ Estimated time for completion: **3 minutes**
-> **❗NOTE**  
-> Console apps currently **do not** benefit from built‑in Docker support in .NET.  
-> That’s why we use a traditional **Dockerfile**.  
-> Microsoft hasn't released or pushed images for version 10.0 to their registry.  
-> Check .csproj to point as <TargetFramework>net8.0</TargetFramework>.  
+### ⚡ You shall learn to:
+- Conjure a .NET console app
+- Forge multi-stage Docker image
+- Summon container that prints a colorful counter
+- Walk the path of build, run, and despair
+- Cleanse the remnants of your failures
+- ⏱️ Estimated suffering: **5 minutes**
+> **❗A Warning to the Unkindled**  
+> Console apps are currently **forsaken** by built‑in Docker support in .NET.  
+> Thus, you must rely on the ancient rite of the **Dockerfile**.  
+> The registry of Microsoft has not yet offered images for version 10.0.
+> Ensure your `.csproj` binds itself to `<TargetFramework>net8.0</TargetFramework>`.
 
 ---
 
-## 🎇 Quick Setup
-#### 1. Create a new console project & run it
+## 🎇 The First Ember
+#### 1. Conjure a new console artifact & run it
 
 ```powershell
 dotnet new console -n Console.Docker -o Console
 cd Console
 dotnet run
 ```
-#### 2. Open the project
+#### 2. Inscribe the runes of power
 - replace `Program.cs` with:
 
 ```csharp
@@ -89,13 +89,13 @@ static void TextColorizer(string text)
 </Project>
 ```
 
-#### 3. Run with a parameter
+#### 3. Invoke the spell with a parameter
 
 ```powershell
 dotnet run -- 7
 ```
 
-- expected output
+- expected omen
 
 ``` text
 Counter: 1 -> DarkYellow
