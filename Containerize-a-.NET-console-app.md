@@ -21,7 +21,7 @@ A chronicle describing how one may imprison a mortal console application inside 
 
 ---
 
-## 📘 Highlights
+## 📘 Highlights of the Pilgrimage
 ### 🏗️ Project structure
 ```text
 📂 warm-up/
