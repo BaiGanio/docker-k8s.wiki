@@ -7,6 +7,6 @@ To bind such an app within a Docker container is to grant it form and stability.
 It becomes portable, reproducible, and ready to be summoned anywhere the flame of Docker still burns.
 </h3>
 <h4 align="center">
-<b>And in this binding, the Unkindled Developer finds peace — for what is containerization, if not a shield against the entropy of the digital abyss?<b>
+<b>And in this binding, the Unkindled Developer finds peace.<br> For what is containerization, if not a shield against the entropy of the digital abyss?<b>
 </h4>
 <p align="center">***</p>
