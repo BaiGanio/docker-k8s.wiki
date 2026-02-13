@@ -20,11 +20,13 @@
   <tr>
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
+      <p>State: [Battle]</p>
       <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">Challenge I - The Celestial Bodies</a><br>
       Rank: Knight · · · Power: (3)
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
+      <p>State: [Forging]</p>
       <a href="">Challenge II - Enemies still politely wait their turn</a><br>
       Rank: Bishop · · · Power: (3)
     </th>
@@ -50,6 +52,8 @@
       </a>
       <br>
       <p align="center">***</p>
+      <p align="center"><a href="">[BOSS FIGHT]</a></p>      
+      <p align="center">***</p>
     </td>
     <td>   
     <h4>.NET ↔ DB ↔ :whale: Docker </h4>
@@ -70,17 +74,21 @@
       </a>
       <br>
       <p align="center">***</p>
+      <p align="center"><a href="">[BOSS FIGHT]</a></p>      
+      <p align="center">***</p>
     </td>
   </tr>
   
   <tr>
     <th align="center">
       <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
+      <p>State: [Fate Knows]</p>
       Challenge III: You will now start loosing courage<br>
       Rank: Rook · · · Power: (5)
     </th>
     <th align="center">
       <h1>ℌ𝔞𝔯𝔡 🔴</h1>
+      <p>State: [Fate Knows]</p>
       Challenge IV: Boss music intensifies<br>
       Rank: Queen · · · Power: (9)
     </th>
@@ -119,6 +127,7 @@
   <tr>
     <th align="center" colspan="2">
       <h1>Proficient 🟣</h1>
+      <p>State: [Move By Move ;/]</p>
       Challenge V: The DLC you fear is coming<br>
       Rank: King · · · Power: (4)
     </th>
