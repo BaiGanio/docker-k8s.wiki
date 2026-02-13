@@ -188,7 +188,14 @@ Wrestle with scaling, health checks, and rolling updates
 ---
 
 <h2 align="center" id="Hall-Of-The-FireKeepers">🔥 Hall Of The FireKeepers</h2>
-<h4 align="center">Here stand the warriors who have strengthened the Codex…</h4>
+<h4 align="center">Here stand the warriors who have strengthened the Codex with their mastery knowledge.</h4>
+<p align="center">***</p>
+<p align="center">
+Those were the ones who were called <b>The FireKeepers</b>. <br>
+The followers of the mighty First FireKeeper - <b><a href="">The Firefly</a></b>.<br>
+The ones who have crossed their swords with the void. 
+</p>
+<p align="center">***</p>
 
 [![Contributors](https://contrib.rocks/image?repo=baiganio/docker-k8s)](https://github.com/baiganio/docker-k8s/graphs/contributors)
 
