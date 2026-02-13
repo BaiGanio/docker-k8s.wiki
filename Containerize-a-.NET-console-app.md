@@ -164,12 +164,12 @@ Counter: 3 -> Magenta
 docker create --name core-counter colorized-counter-image
 docker start core-counter
 ```
-#### Read the echoes of its soul
+- read the echoes of its soul
 
 ```powershell
 docker logs core-counter
 ```
-#### See which vessels still wander
+- see which vessels still wander
 
 ```
 docker ps
