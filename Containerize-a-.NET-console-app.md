@@ -3,8 +3,6 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#-Highlights">Highlights</a> ]
-   · · ·
   [ <a href="#-The-First-Ember">The First Ember</a> ]
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile</a> ]
