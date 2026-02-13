@@ -8,7 +8,7 @@
 
 ---
 
-<h2 align="center"> ⚔️ Arsenal Of The Warrior</h2>
+<h2 align="center"> ⚔️ Warrior Arsenal</h2>
 
 - Terminal (PowerShell, Bash, etc.)
 - Docker Desktop or else daemon
