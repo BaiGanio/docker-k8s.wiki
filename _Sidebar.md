@@ -20,7 +20,7 @@
 
 ***
 
-<h2 align="center"> ⚔️ Battle Fragments</h2>
+<h2 align="center"> 💀 Battle Fragments</h2>
 
 - 🖥️ Confirm the setup
   - `dotnet --info` - checks the .NET SDK
