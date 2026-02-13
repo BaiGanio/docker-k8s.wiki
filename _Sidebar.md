@@ -1,4 +1,4 @@
-<h1 align="center">ℜ𝔢𝔩𝔦𝔠𝔰 𝔒𝔣 𝔗𝔥𝔢 𝔄𝔫𝔠𝔦𝔢𝔫𝔱𝔰</h1>
+<h1 align="center">Artifacts Of The Ancients</h1>
 
 - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/docs/geography.sql)
 - [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/docs/planets.json)
@@ -20,7 +20,7 @@
 
 ***
 
-<h2 align="center">📜 Knowledge Fragments</h2>
+<h2 align="center"> ⚔️ Battle Fragments</h2>
 
 - 🖥️ Confirm the setup
   - `dotnet --info` - checks the .NET SDK
