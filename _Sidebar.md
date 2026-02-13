@@ -17,8 +17,9 @@
 → local k8s cluster<br>
 → VS Code or else text editor<br>
 → a computer? · He-he ;/
+<br>***
 </p>
-***
+
 
 <h2 align="center"> 💀 Battle Fragments</h2>
 
