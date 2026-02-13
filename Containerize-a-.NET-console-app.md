@@ -29,7 +29,7 @@ It becomes portable, reproducible, and ready to be summoned anywhere the flame o
 <b>And in this binding, the Unkindled Developer finds peace — for what is containerization, if not a shield against the entropy of the digital abyss?<b>
 </p>
 <p align="center">***</p>
-<p align="center">A chronicle describing how one may imprison a mortal console application inside a Docker container.<br>A ritual as old as the <b>First Flame</b>.</p>
+<p align="center">A chronicle describing how one may imprison a mortal console application inside a Docker container.<br>A ritual as old as the <b>First Flame 🔥</b>.</p>
 <p align="center">***</p>
 
 ---
