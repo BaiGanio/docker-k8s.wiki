@@ -1,9 +1,7 @@
 [[Home|Home]]
 <p align="center"> A tale of a lone Unkindled who seeks to bind a humble .NET Console App within a vessel of iron and flame.</p>
 <h1 align="center"> 🚀 Challenge I [0] - Containerizing a .NET Console App</h1>
-<p align="center"><s>A quick walkthrough showing how to build and containerize a .NET console application using a classic <b>Dockerfile</b></s>.
-<br>
-A chronicle describing how one may imprison a mortal console application inside a Docker container — a ritual as old as the First Flame.</p>
+<p align="center">A chronicle describing how one may imprison a mortal console application inside a Docker container — a ritual as old as the <b>First Flame</b>.</p>
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
