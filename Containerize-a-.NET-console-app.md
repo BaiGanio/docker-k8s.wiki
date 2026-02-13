@@ -210,7 +210,7 @@ docker rmi colorized-counter-image
 ---
 
 ## 🌷 Choices Of Destiny
-<p align=left>You have endured the trial.<br>
+<p align=left>Congrats! You have endured the trial.<br>
 Your soul, once that of a mere Pawn, now glimmers with the faint light of a Knight.
 </p>
 
