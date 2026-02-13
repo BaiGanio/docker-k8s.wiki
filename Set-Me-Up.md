@@ -84,4 +84,4 @@ For once you step forward, the path will shape you — and the Codex will rememb
 
 ---
 
-<p align="center"><b>[3]</b></p>
+<p align="center"><b>Page [3]</b></p>
