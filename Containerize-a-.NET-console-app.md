@@ -214,13 +214,13 @@ docker rmi colorized-counter-image
 Your soul, once that of a mere Pawn, now glimmers with the faint light of a Knight.
 </p>
 
-### 🏠 You appeared at a lonely workstation. Fragments of two ancient scrolls await.
+### 🏠 Your journey walks you to a lonely workstation. Fragments of two ancient scrolls await in front of you.
 #### 📜 Scroll I - The First Docker Challenges
 #### If you wish to bind a mighty SQL Server within a Docker vessel:
-  - [→ Turn to Page [11]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server) (fragment 1/3)
+  - [→ Turn to Challenge I [1]](https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server) (fragment 1/3)
 #### 📜 Scroll II - Easy Or Not?
 #### If you seek to containerize a .NET Core Web App:
-  - [→ Turn to Page [20]]()  (fragment 1/3)
+  - [→ Turn to Challenge I [2]]()  (fragment 1/3)
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
