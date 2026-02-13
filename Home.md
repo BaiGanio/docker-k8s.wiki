@@ -188,13 +188,14 @@ Wrestle with scaling, health checks, and rolling updates
 ---
 
 <h2 align="center" id="Hall-Of-The-FireKeepers">🔥 Hall Of The FireKeepers</h2>
-<h4 align="center">Here stand the warriors who have strengthened the Codex with their mastery knowledge.</h4>
 <p align="center">***</p>
+<h4 align="center">Here stand the warriors who have strengthened the Codex with their mastery knowledge.</h4>
+<h4 align="center">They were known as the <b>The FireKeepers</b>.<br>
+Guardians of fading embers.</h4>
 <p align="center">
-They were known as the <b>The FireKeepers</b> — guardians of fading embers.<br>
-Followers of the First FireKeeper, the one and the mighty<b><a href="">The Firefly</a></b>.<br>
-These were the warriors who crossed blades with the void itself.<br>
-Standing where the flame guttered, yet refusing to kneel.
+Followers of the First FireKeeper, the one and the mighty <b><a href="">The Firefly</a></b>.<br>
+Those are the warriors who crossed blades with the void itself.<br>
+Standing where the flame guttered...<br> Yet, refusing to kneel.
 </p>
 <p align="center">***</p>
 
