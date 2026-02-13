@@ -181,24 +181,6 @@ docker ps
 
 ---
 
-## Passing Environment Variables (Optional)
-
-```powershell
-docker run -e MAX=10 colorized-counter-image:1.0
-```
-
-Modify your app to read:
-
-```csharp
-var max = Environment.GetEnvironmentVariable("MAX");
-```
-
-<p align="right" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
-</p>
-
----
-
 ## 🧹 Cleansing the Ash
 
 - When your journey ends::
