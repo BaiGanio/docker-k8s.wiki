@@ -9,15 +9,15 @@
 ---
 
 <h2 align="center"> ⚔️ Warrior Arsenal</h2>
-
-- Terminal (PowerShell, Bash, etc.)
-- Docker Desktop or else daemon
-- .NET SDK 10.0 & above
-- kubectl
-- local k8s cluster
-- VS Code or else text editor
-- a computer ;/
-
+<p align="center">
+* Terminal (PowerShell, Bash, etc.)<br>
+* Docker Desktop or else daemon<br>
+* .NET SDK 10.0 & above<br>
+* kubectl<br>
+* local k8s cluster<br>
+* VS Code or else text editor<br>
+* a computer ;/
+</p>
 ***
 
 <h2 align="center"> 💀 Battle Fragments</h2>
