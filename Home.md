@@ -50,7 +50,7 @@
       <br>
       <br>
       <p align="center">***</p>
-      <p align="center">BOSS FIGHT<br><a href="">[OMEN OF THE LOST WORLD]</a></p>      
+      <p align="center">BOSS FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/OMEN-OF-THE-LOST-WORLD">[OMEN OF THE LOST WORLD]</a></p>      
       <p align="center">***</p>
     </td>
     <td>   
