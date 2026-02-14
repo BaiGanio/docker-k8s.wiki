@@ -41,7 +41,7 @@
 > Console apps are currently **forsaken** by built‑in Docker support in .NET.  
 > Thus, you must rely on the ancient rite of the **Dockerfile**.  
 > The registry of Microsoft has not yet offered images for version 10.0.    
-> Ensure your `.csproj` binds itself to `<TargetFramework>net8.0</TargetFramework>`.
+> Ensure your `.csproj` binds itself to `net8.0`.
 
 ---
 
