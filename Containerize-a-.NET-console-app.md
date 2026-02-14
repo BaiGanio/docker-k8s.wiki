@@ -1,5 +1,4 @@
 [[Home|Home]]
-
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
@@ -141,11 +140,23 @@ dotnet run
 ```
 
 - expected omen
-<p align="center">
-  <a href="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
-  <img width="380" src="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
-  </a>
-</p>
+```txt
+Choose your battle Unkindled:
+0. Demo
+
+Enter choice: 0
+
+ID   Name       Mass(E)   Distance(AU)
+---------------------------------------
+1    Mercury    0.055    0.39
+2    Venus      0.815    0.72
+3    Earth      1        1
+4    Mars       0.107    1.52
+5    Jupiter    317.8    5.2
+6    Saturn     95.16    9.58
+7    Uranus     14.54    19.22
+8    Neptune    17.15    30.05
+```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
@@ -153,8 +164,8 @@ dotnet run
 ---
 
 ## 🐳 Dockerfile Explained
-- Create a file named `Dockerfile` inside the `Console` directory:
-```csharp
+I. Create a file named `Dockerfile` inside the `Console` directory:
+```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
 
@@ -176,15 +187,35 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Faster rebuilds
   - Cleaner separation of build vs runtime
 
-- Summon the image & awaken the container
+II. Summon the image & awaken the container
 ```
-docker build -t colorized-counter-image -f Dockerfile .
-docker run -it --rm colorized-counter-image 7
+docker build -t planetarium-image -f Dockerfile .
+docker run -it --rm planetarium-image
 ```
-
 > **💡 Tip**  
 > `-it` allows stopping the running process with **Ctrl+C**.  
-> `--rm` removes the container automatically afterward.
+> `--rm` removes the container automatically afterward.   
+> hence, no chance to name the vessel
+
+- vision appears:
+
+```Dockerfile
+Choose your battle Unkindled:
+0. Demo
+
+Enter choice: 0
+
+ID   Name       Mass(E)   Distance(AU)
+---------------------------------------
+1    Mercury    0.055    0.39
+2    Venus      0.815    0.72
+3    Earth      1        1
+4    Mars       0.107    1.52
+5    Jupiter    317.8    5.2
+6    Saturn     95.16    9.58
+7    Uranus     14.54    19.22
+8    Neptune    17.15    30.05
+```
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
@@ -193,18 +224,18 @@ docker run -it --rm colorized-counter-image 7
 ---
 
 ## 📦 Awakening The Vessel
-#### Forge a named container `core-counter`:
+I. Forge a named container `planetarium`:
 
 ```
-docker create --name core-counter colorized-counter-image
-docker start core-counter
+docker create --name planetarium planetarium-image
+docker start planetarium
 ```
-- read the echoes of its soul
+II. Read the echoes of its soul
 
 ```powershell
 docker logs core-counter
 ```
-- see which vessels still wander
+III. See which vessels still wander
 
 ```
 docker ps
@@ -217,14 +248,12 @@ docker ps
 ---
 
 ## 🧹 Clean
-
-- When your journey ends::
+#### When your journey ends::
 ```
-docker stop core-counter
-docker rm core-counter
-docker rmi colorized-counter-image
+docker stop planetarium
+docker rm planetarium
+docker rmi planetarium-image
 ```
-
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
