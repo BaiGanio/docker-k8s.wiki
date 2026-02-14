@@ -160,7 +160,7 @@ ID   Name       Mass(E)   Distance(AU)
 ---
 
 ## 🐳 Dockerfile Explained
-1. Create a file named `Dockerfile` inside the `Console` directory
+#### I. Create a file named `Dockerfile` inside the `Console` directory
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -183,7 +183,7 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Faster rebuilds
   - Cleaner separation of build vs runtime
 
-2. Summon the image & awaken the container
+#### II. Summon the image & awaken the container
 ```
 docker build -t planetarium-image -f Dockerfile .
 docker run -it --rm planetarium-image
@@ -193,7 +193,7 @@ docker run -it --rm planetarium-image
 > `--rm` removes the container automatically afterward.   
 > hence, no chance to name the vessel
 
-3. Vision appears
+#### III. Vision appears
 
 ```Dockerfile
 Choose your battle Unkindled:
