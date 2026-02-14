@@ -82,12 +82,12 @@
     <th align="center">
       <h1>𝔐𝔢𝔡𝔦𝔲𝔪 🟡</h1>
       <a href="">CHALLENGE III - N/A</a><br>
-      <br>State: [Only Fate Knows] · · · Rank: [Rook] · · · Power: [5]
+      <br>State: [Fate Knows] · · · Rank: [Rook] · · · Power: [5]
     </th>
     <th align="center">
       <h1>ℌ𝔞𝔯𝔡 🔴</h1>
       <a href="">CHALLENGE III - N/A</a><br>
-      <br>State: [Only Fate Knows] · · · Rank: [Queen] · · · Power: [9]
+      <br>State: [Fate Knows] · · · Rank: [Queen] · · · Power: [9]
     </th>
   </tr>
   <tr>
