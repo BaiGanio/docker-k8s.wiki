@@ -132,7 +132,7 @@ static void Print(List<Planet> planets)
 </Project>
 ```
 
-5. Invoke the spell & see the omen
+#### III. Invoke the spell & see the omen
 ```powershell
 dotnet run
 ```
