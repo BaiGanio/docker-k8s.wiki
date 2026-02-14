@@ -47,11 +47,13 @@
 ## 🎇 The First Ember
 #### I. Conjure a new console artifact & place yourself in it
 ```powershell
+mkdir warm-up
+cd warm-up
 dotnet new console -n Console.Docker -o Console
 cd Console
 ```
 #### II. Inscribe the runes of power
-1. Make sure the Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json) is in your pocket
+1. Make sure the Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/tools/json/planets.json) is in your pocket
 2. Create the model to bind the ancient artifact
  
 ```csharp
@@ -66,47 +68,57 @@ public class Planet
     public string Atmosphere { get; set; }
     public string? DiscoveredBy { get; set; }
     public int? DiscoveryYear { get; set; }
+    public string? ImgUrl { get; set; }
 }
 ```
 
-3. Replace `Program.cs` with:
-
+3. Create the helper
 ```csharp
 using System.Text.Json;
 
-string json = File.ReadAllText("planets.json");
-List<Planet>? planets = JsonSerializer.Deserialize<List<Planet>>(json);
-
-Entry(planets);
-
-static void Entry(List<Planet>? planets)
-{	
-    Console.WriteLine("Choose your battle Unkindled:");
-    Console.WriteLine("0. Print planets");
-
-    Console.Write("\nEnter choice: ");
-    var choice = Console.ReadLine();
-
-    Console.WriteLine();
-
-    switch (choice)
+public static class HelpMe
+{
+    static readonly List<Planet> planets = [];
+    static List<Planet> GetPlanets()
     {
-        case "0":
-            Print(planets); // <= Your fight Unkindled
-            break;
-        default:
-            Console.WriteLine("Battle unavailable.");
-            break;
+        string json = File.ReadAllText("planets.json");
+        List<Planet>? planets = JsonSerializer.Deserialize<List<Planet>>(json);
+    }
+
+    static void Print(List<Planet> planets)
+    {
+        if(planets.Count == 0) return;
+        
+        Console.WriteLine("ID   Name       Mass(E)   Distance(AU)");
+        Console.WriteLine("---------------------------------------");
+
+        foreach (var p in planets)
+            Console.WriteLine($"{p.PlanetID}    {p.Name,-10} {p.MassEarths,-8} {p.DistanceAU}");
+
+        Console.WriteLine();
     }
 }
+```
 
-static void Print(List<Planet> planets)
+4. Replace `Program.cs` with:
+
+```csharp
+while (true)
 {
-    Console.WriteLine("ID   Name       Mass(E)   Distance(AU)");
-    Console.WriteLine("---------------------------------------");
+    Console.WriteLine("Choose your battle Unkindled... or vanish, like crying child for candies");
+    Console.WriteLine("[0] - Print planets");
+    Console.Write("[Y] - Vanish childo");
+    Console.Write("[N] - He-he ;/");
+    var input = Console.ReadLine()?.Trim().ToLower();
 
-    foreach (var p in planets)
-        Console.WriteLine($"{p.PlanetID}    {p.Name,-10} {p.MassEarths,-8} {p.DistanceAU}");
+    if (input == "0") Helper.Print(Helper.GetPlanets());
+    else if (input == "n") Console.WriteLine("He-he ;/. Okay, not printing.\n");
+    else if (input == "y")
+    {
+        Console.WriteLine("Goodbye, Unkindled scary little child.");
+        break;
+    }
+    else Console.WriteLine("Invalid choice.\n");
 }
 ```
 
