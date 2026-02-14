@@ -21,7 +21,7 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 warm-up/.       <= You are here 👽 
+📂 warm-up/  <---=  You are here 
 └── 📂 Console/
     ├── 📄 Console.Docker.csproj
     ├── 🐳 Dockerfile
