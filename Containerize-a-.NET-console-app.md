@@ -33,10 +33,10 @@
 ### ⚡ You shall learn to:
 - Create a .NET console app via CLI
 - Forge multi-stage Docker image
-- Summon container that prints a colorful counter
+- Summon container that prints the archaic knowledge of the celestial bodies
 - Walk the path of build, run, and despair
 - Cleanse the remnants of your failures
-- ⏱️ Estimated suffering: **5 minutes**
+- ⏱️ Estimated suffering: **6.1 minutes** He-he ;/
 > **❗A Warning to the Unkindled**  
 > Console apps are currently **forsaken** by built‑in Docker support in .NET.  
 > Thus, you must rely on the ancient rite of the **Dockerfile**.  
@@ -46,16 +46,31 @@
 ---
 
 ## 🎇 The First Ember
-#### I. Conjure a new console artifact & run it
+#### I. Conjure a new console artifact
 
 ```powershell
 dotnet new console -n Console.Docker -o Console
 cd Console
-dotnet run
 ```
 #### II. Inscribe the runes of power
 
-- make sure you use in the working
+- make sure you use in the working directory an Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json)
+- create the model to bind the ancient artifact
+
+```csharp
+public class Planet
+{
+    public int PlanetID { get; set; }
+    public string Name { get; set; }
+    public double MassEarths { get; set; }
+    public double RadiusKm { get; set; }
+    public double DistanceAU { get; set; }
+    public bool HasRings { get; set; }
+    public string Atmosphere { get; set; }
+    public string? DiscoveredBy { get; set; }
+    public int? DiscoveryYear { get; set; }
+}
+```
 
 - replace `Program.cs` with:
 
