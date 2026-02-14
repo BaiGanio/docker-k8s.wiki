@@ -105,20 +105,20 @@ public static class HelpMe
 ```csharp
 while (true)
 {
-    Console.WriteLine("Choose your battle Unkindled... or vanish, like crying child for candies");
+    Console.WriteLine("Choose your battle Unkindled");
     Console.WriteLine("[0] - Print planets");
-    Console.Write("[Y] - Vanish childo");
-    Console.Write("[N] - He-he ;/");
-    var input = Console.ReadLine()?.Trim().ToLower();
-
-    if (input == "0") Helper.Print(Helper.GetPlanets());
-    else if (input == "n") Console.WriteLine("He-he ;/. Okay, not printing.\n");
-    else if (input == "y")
-    {
-        Console.WriteLine("Goodbye, Unkindled scary little child.");
+    Console.Write("[EXIT] - EXIT");
+    switch(Console.ReadLine()?.Trim().ToLower()){
+        case "0":
+            HelpMe.Print(HelpMe.GetPlanets());
         break;
+        case "exit":
+            Console.WriteLine("Goodbye, Unkindled.");
+        break;
+        default:
+            Console.WriteLine("Invalid choice. He-he ;/\n");
+
     }
-    else Console.WriteLine("Invalid choice.\n");
 }
 ```
 
