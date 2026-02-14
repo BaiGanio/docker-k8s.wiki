@@ -53,9 +53,9 @@ cd Console
 ```
 #### II. Inscribe the runes of power
 
-- make sure you use in the working directory an Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json)
-- create the model to bind the ancient artifact
-
+1. Make sure you use in the working directory an Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json)
+2. Create the model to bind the ancient artifact
+ 
 ```csharp
 public class Planet
 {
@@ -71,7 +71,7 @@ public class Planet
 }
 ```
 
-- replace `Program.cs` with:
+3. Replace `Program.cs` with:
 
 ```csharp
 using System.Text.Json;
@@ -112,7 +112,7 @@ static void Print(List<Planet> planets)
 }
 ```
 
-- match in `.csproj` with:
+4. Match in `.csproj` with:
 
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
@@ -134,12 +134,10 @@ static void Print(List<Planet> planets)
 </Project>
 ```
 
-#### III. Invoke the spell
+#### III. Invoke the spell & see the omen
 ```powershell
 dotnet run
 ```
-
-- expected omen
 ```txt
 Choose your battle Unkindled:
 0. Demo
