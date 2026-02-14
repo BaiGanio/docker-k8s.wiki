@@ -31,12 +31,16 @@
 ---
 
 ## 🎇 Quick Setup
-Create clean directory for this example
+1. Create clean directory & place yourself in it
 ```bash
 mkdir SqlInitDb
 cd SqlInitDb
 ```
-Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.sql) is in your pocket ;/ he-he
+2. Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.sql) is in your pocket. 
+
+That was quick! 
+
+;/ He-he
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
@@ -44,7 +48,7 @@ Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubus
 
 ---
 
-## 🥱 Yaml
+## 🉑 Yaml 
 Orchestration with Yaml file
 #### SqlInitDb/docker-compose.yaml
 ```bash
