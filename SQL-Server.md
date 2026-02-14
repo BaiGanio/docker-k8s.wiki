@@ -36,7 +36,7 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 #### Step 2. Run the container
 ```
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name test-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name mssql-server -d mcr.microsoft.com/mssql/server:2022-latest
 ```
 #### Step 3. 🎉 Verify & Connect to SQL Server
 ```
@@ -70,8 +70,8 @@ CMD ["/opt/mssql/bin/sqlservr"]
 ```
 #### Step 1. Build the image & run the container
 ```
-docker build -f Dockerfile -t test-sqlserver .
-docker run -p 1433:1433 --name test-sqlserver -d test-sqlserver
+docker build -f Dockerfile -t mssql-server-image .
+docker run -p 1433:1433 --name mssql-server -d mssql-server-image
 ```
 #### Step 2. Verify & Connect to SQL Server
 ```
@@ -87,16 +87,16 @@ docker ps
 ---
 
 ## 🧹 Clean
-#### Step 1. Stop and Remove the Container
+#### I. Stop and Remove the Container
 ```
-docker stop test-sqlserver
-docker rm test-sqlserver
+docker stop mssql-server
+docker rm mssql-server
 ```
-#### Step 2. Remove the Image (if custom-built)
+#### II. Remove the Image (if custom-built)
 ```
-docker rmi test-sqlserver
+docker rmi mssql-server-image
 ```
-#### Step 3. Remove Volumes (if used)
+#### III. Remove Volumes (if used)
 ```
 docker volume ls        # list volumes
 docker volume rm sqlvolume
