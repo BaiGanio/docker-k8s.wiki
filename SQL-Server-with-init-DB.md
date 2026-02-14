@@ -24,9 +24,9 @@
 ```
 ### ⚡ You will:
 - 📦 Create SQL Server
-- 📄 Configure Docker Compose
-- 🧹 Know how to clean your mess
-- ⏱️ Estimated time for completion: **4 minutes**
+- 📄 Configure services with Docker Compose
+- 🧹 Know how to clean your ashes
+- ⏱️ Estimated time of suffering: **4 minutes**
 
 ---
 
@@ -50,12 +50,12 @@ That was quick!
 
 ## 🉑 Yaml 
 Orchestration with Yaml file
-#### SqlInitDb/docker-compose.yaml
+#### I. Create a file named `docker-compose.yaml`
 ```bash
 services:
-  sql-server:
+  mssql-server:
     image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: test-sqlserver
+    container_name: mssql-server
     environment:
       - ACCEPT_EULA=Y
       - MSSQL_SA_PASSWORD=P@ssw0rd
@@ -64,28 +64,30 @@ services:
 
   db-init:
     image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: planets-db-init
+    container_name: db-init
     depends_on:
-      - sql-server
+      - mssql-server
     volumes:
       - ./planets.sql:/planets.sql
     # This command waits 15s for the DB to wake up, then runs the script
     command: >
-      bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S db -U sa -P 'P@ssw0rd' -d master -i /planets.sql -C"
+      bash -c "sleep 15s && /opt/mssql-tools18/bin/sqlcmd -S mssql-server -U sa -P 'P@ssw0rd' -d master -i /planets.sql -C"
 ```
 
 #### Why this will work? 🧐
-- **sql-server** service: Starts the actual engine.
-- **planets-db-init** service: A helper that stays alive just long enough to run the command.
+- **mssql-server** service: Starts the actual engine.
+- **db-init** service: A helper that stays alive just long enough to run the command.
 - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
 - **-S db**: Points to your database service. 
 - **-i /geography.sql**: Tells it to execute your file. 
 - **-C**: Trusts the server certificate (required for SQL 2022).
 
-#### Run
+#### II. Run
 ```bash
 docker compose up -d
 ```
+#### III. Verify with your favorite SQL Management Studio
+
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
