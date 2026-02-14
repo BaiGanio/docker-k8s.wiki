@@ -142,13 +142,11 @@ dotnet run -- 7
 ```
 
 - expected omen
-
-``` text
-Counter: 1 -> DarkYellow
-Counter: 2 -> Green
-Counter: 3 -> Cyan
-```
-
+<p align="center">
+  <a href="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
+  <img width="320" src="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
+  </a>
+</p>
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
