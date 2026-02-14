@@ -51,7 +51,7 @@ dotnet new console -n Console.Docker -o Console
 cd Console
 ```
 #### II. Inscribe the runes of power
-1. Make sure you use in the working directory an Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json)
+1. Make sure the Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json) is in your pocket
 2. Create the model to bind the ancient artifact
  
 ```csharp
