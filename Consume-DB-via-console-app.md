@@ -1,0 +1,1 @@
+## 🚀 Challenge I [0] - Containerizing a .NET Console App
