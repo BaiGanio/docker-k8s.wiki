@@ -44,7 +44,7 @@
         [2] SQL Server & init DB (Planets)
       </a>
       <br>
-      <a href="">
+      <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
         [3] Consume DB via .NET console app 
       </a>
       <br>
