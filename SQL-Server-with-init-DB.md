@@ -17,7 +17,7 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 warm-up/
+📂 warm-up/  <---=  You are here
 └── 📂 SqlInitDb/
     ├── 📄 planets.sql
     └── 📄 docker-compose.yaml 
@@ -36,8 +36,7 @@ Create clean directory for this example
 mkdir SqlInitDb
 cd SqlInitDb
 ```
-
-#### To speed things up - check and download this ready-to-use [geography.sql]() script which will create a database called **Geography** ;/ he-he
+Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.sql) is in your pocket ;/ he-he
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
