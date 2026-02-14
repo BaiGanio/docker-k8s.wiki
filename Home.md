@@ -93,31 +93,10 @@
   <tr>
     <td>
     <h4 align="center">.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
-      <a href="">
-        [0] .??
-      </a><br>
-      <a href="">
-        [1] .??
-      </a><br>
-      <a href="">
-        [2] .??
-      </a><br>
-      <a href="">
-        [3] .??
-      </a><br>
-      <a href="">
-        [4] .??
-      </a><br>
-      <a href="">
-        [5] .??
-      </a>
-      <p align="center">***</p>
+    <p align="center">***</p>
     </td>
     <td>
       <h4 align="center">.NET ↔ DB ↔ :whale: Docker ↔ ☸️ k8s</h4>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Hosting-over-HTTPS">
-        [0] Hosting over HTTPS
-      </a>
       <p align="center">***</p>
     </td>
   </tr>
