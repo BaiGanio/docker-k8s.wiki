@@ -31,7 +31,7 @@
     └── 📄 Program.cs 
 ```
 ### ⚡ You shall learn to:
-- Conjure a .NET console app
+- Create a .NET console app via CLI
 - Forge multi-stage Docker image
 - Summon container that prints a colorful counter
 - Walk the path of build, run, and despair
@@ -46,14 +46,17 @@
 ---
 
 ## 🎇 The First Ember
-#### 1. Conjure a new console artifact & run it
+#### I. Conjure a new console artifact & run it
 
 ```powershell
 dotnet new console -n Console.Docker -o Console
 cd Console
 dotnet run
 ```
-#### 2. Inscribe the runes of power
+#### II. Inscribe the runes of power
+
+- make sure you use in the working
+
 - replace `Program.cs` with:
 
 ```csharp
@@ -96,7 +99,8 @@ static void Print(List<Planet> planets)
 ```
 
 - match in `.csproj` with:
-```text
+
+```xml
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
