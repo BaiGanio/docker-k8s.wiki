@@ -70,8 +70,8 @@ services:
     command: >
       bash -c "sleep 15s && /opt/mssql-tools/bin/sqlcmd -S mssql-server -U sa -P 'P@ssw0rd' -i /planets.sql -C"
 ```
-
-- Why this will work? 🧐
+# 🧐
+#### "Why this will work?" - echoes from the void. 
   - **mssql-server** service: Starts the actual engine.
   - **db-init** service: A helper that stays alive just long enough to run the command.
   - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
@@ -79,12 +79,10 @@ services:
   - **-i /geography.sql**: Tells it to execute your file. 
   - **-C**: Trusts the server certificate (required for SQL 2022).
 
-#### II. Run
+#### II. Run & Verify in your favorite SQL Management Tool
 ```bash
 docker compose up -d
 ```
-#### III. Verify with your favorite SQL Management Studio
-
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
