@@ -45,14 +45,12 @@
 ---
 
 ## 🎇 The First Ember
-#### I. Conjure a new console artifact
-
+#### I. Conjure a new console artifact & place yourself in it
 ```powershell
 dotnet new console -n Console.Docker -o Console
 cd Console
 ```
 #### II. Inscribe the runes of power
-
 1. Make sure you use in the working directory an Artifact of The Ancients called [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.json)
 2. Create the model to bind the ancient artifact
  
@@ -134,7 +132,7 @@ static void Print(List<Planet> planets)
 </Project>
 ```
 
-#### III. Invoke the spell & see the omen
+5. Invoke the spell & see the omen
 ```powershell
 dotnet run
 ```
@@ -162,7 +160,7 @@ ID   Name       Mass(E)   Distance(AU)
 ---
 
 ## 🐳 Dockerfile Explained
-I. Create a file named `Dockerfile` inside the `Console` directory:
+1. Create a file named `Dockerfile` inside the `Console` directory
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -185,7 +183,7 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Faster rebuilds
   - Cleaner separation of build vs runtime
 
-II. Summon the image & awaken the container
+2. Summon the image & awaken the container
 ```
 docker build -t planetarium-image -f Dockerfile .
 docker run -it --rm planetarium-image
@@ -195,7 +193,7 @@ docker run -it --rm planetarium-image
 > `--rm` removes the container automatically afterward.   
 > hence, no chance to name the vessel
 
-- vision appears:
+3. Vision appears
 
 ```Dockerfile
 Choose your battle Unkindled:
@@ -214,7 +212,6 @@ ID   Name       Mass(E)   Distance(AU)
 7    Uranus     14.54    19.22
 8    Neptune    17.15    30.05
 ```
-
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
@@ -222,23 +219,16 @@ ID   Name       Mass(E)   Distance(AU)
 ---
 
 ## 📦 Awakening The Vessel
-I. Forge a named container `planetarium`:
-
+1. Forge a named container `planetarium`
 ```
 docker create --name planetarium planetarium-image
 docker start planetarium
 ```
-II. Read the echoes of its soul
-
+2. Read the echoes of its soul or... see which vessels still wander
 ```powershell
 docker logs core-counter
-```
-III. See which vessels still wander
-
-```
 docker ps
 ```
-
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
@@ -246,7 +236,7 @@ docker ps
 ---
 
 ## 🧹 Clean
-#### When your journey ends::
+1. When your journey ends
 ```
 docker stop planetarium
 docker rm planetarium
