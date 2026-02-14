@@ -135,16 +135,15 @@ static void Print(List<Planet> planets)
 </Project>
 ```
 
-#### 3. Invoke the spell with a parameter
-
+#### III. Invoke the spell
 ```powershell
-dotnet run -- 7
+dotnet run
 ```
 
 - expected omen
 <p align="center">
   <a href="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
-  <img width="320" src="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
+  <img width="380" src="https://raw.githubusercontent.com/BaiGanio/unkindled/master/files/images/cI1.png">
   </a>
 </p>
 <p align="right" style="font-size: 90%; opacity: 0.7;">
@@ -181,14 +180,6 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
 docker build -t colorized-counter-image -f Dockerfile .
 docker run -it --rm colorized-counter-image 7
-```
-
-- vision appears
-
-```
-Counter: 1 -> Blue
-Counter: 2 -> Red
-Counter: 3 -> Magenta
 ```
 
 > **💡 Tip**  
