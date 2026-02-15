@@ -79,13 +79,13 @@ using System.Text.Json;
 public static class HelpMe
 {
     static readonly List<Planet> planets = [];
-    static List<Planet> GetPlanets()
+    public static List<Planet> GetPlanets()
     {
         string json = File.ReadAllText("planets.json");
         List<Planet>? planets = JsonSerializer.Deserialize<List<Planet>>(json);
     }
 
-    static void Print(List<Planet> planets)
+    public static void Print(List<Planet> planets)
     {
         if(planets.Count == 0) return;
         
@@ -103,23 +103,28 @@ public static class HelpMe
 4. Replace `Program.cs` with:
 
 ```csharp
-while (true)
+Console.WriteLine("---------------------------------------");
+string choice = "";
+while (choice != "exit")
 {
     Console.WriteLine("Choose your battle Unkindled");
-    Console.WriteLine("[0] - Print planets");
+    Console.WriteLine("[0] - Print planets partial info");
     Console.Write("[EXIT] - EXIT");
-    switch(Console.ReadLine()?.Trim().ToLower()){
+    Console.WriteLine();
+    choice = Console.ReadLine()?.Trim().ToLower();
+    switch(choice){
         case "0":
-            HelpMe.Print(HelpMe.GetPlanets());
-        break;
+            HelpMe.Print(HelpMe.ReadPlanets());
+            break;
         case "exit":
             Console.WriteLine("Goodbye, Unkindled.");
-        break;
+            break;
         default:
             Console.WriteLine("Invalid choice. He-he ;/\n");
-
+            break;
     }
 }
+Console.WriteLine("---------------------------------------");
 ```
 
 4. Match in `.csproj` with:
@@ -149,21 +154,28 @@ while (true)
 dotnet run
 ```
 ```txt
-Choose your battle Unkindled:
-0. Demo
-
-Enter choice: 0
-
+---------------------------------------
+Choose your battle Unkindled
+[0] - Print planets partial info
+[EXIT] - EXIT
+0
 ID   Name       Mass(E)   Distance(AU)
 ---------------------------------------
-1    Mercury    0.055    0.39
-2    Venus      0.815    0.72
+1    Mercury    0,055    0,39
+2    Venus      0,815    0,72
 3    Earth      1        1
-4    Mars       0.107    1.52
-5    Jupiter    317.8    5.2
-6    Saturn     95.16    9.58
-7    Uranus     14.54    19.22
-8    Neptune    17.15    30.05
+4    Mars       0,107    1,52
+5    Jupiter    317,8    5,2
+6    Saturn     95,16    9,58
+7    Uranus     14,54    19,22
+8    Neptune    17,15    30,05
+
+Choose your battle Unkindled
+[0] - Print planets partial info
+[EXIT] - EXIT
+exit
+Goodbye, Unkindled.
+---------------------------------------
 ```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
