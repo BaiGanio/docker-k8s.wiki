@@ -4,6 +4,19 @@
 
 ---
 
+## 📘 Highlights
+### 🏗️ Project structure
+```text
+📂 unkindled/  <---=  You are here 
+└──📂 warm-up/
+   └── 📂 C1Boss/
+       ├── 📄 C1Boss.Docker.csproj
+       ├── 🐳 Dockerfile
+       ├── 📄 HelpMe.cs
+       ├── 🪐 Planet.cs
+       └── 📄 Program.cs 
+```
+
 
 
 
