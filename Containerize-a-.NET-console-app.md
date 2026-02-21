@@ -6,7 +6,7 @@
    · · ·
   [ <a href="#-dockerfile-explained">Dockerfile</a> ]
    · · ·
-  [ <a href="#-awakening-the-vessel">Awakening The Vessel</a> ] 
+  [ <a href="#-awakening">Awakening</a> ] 
    · · ·
   [ <a href="#-Clean">Cleansing the Ash</a> ] 
    · · ·
@@ -161,7 +161,7 @@ ID    Name        Mass(E)   Radius(km)    Dist(AU)  Rings   Atmosphere
 ---
 
 ## 🐳 Dockerfile Explained
-### Create a file named `Dockerfile` inside the `Console` directory
+#### Create a file named `Dockerfile` inside the `Console` directory
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -175,7 +175,7 @@ WORKDIR /Console
 COPY --from=build-env /Console/out .
 ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
-### 1️⃣ Stage 1 — The Build Environment
+#### 1️⃣ Stage 1 — The Build Environment
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
@@ -194,7 +194,7 @@ RUN dotnet publish -c Release -o out
   - You only need it to build the app — not to run it.
   - Keep only the compiled output for clean, optimized images.
 
-### 2️⃣ Stage 2 — The Runtime Environment
+#### 2️⃣ Stage 2 — The Runtime Environment
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /Console
@@ -210,9 +210,8 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Because your final image becomes: smaller, faster to build, more secure, easier to deploy.
   - Multistage builds produce slimmer, cleaner, production‑ready images.
 
-
-
-#### II. Summon the image & awaken the container
+## 😴 Awakening
+#### 1️⃣ Path 1 — Nameless vessel
 ```
 docker build -t planetarium-image -f Dockerfile .
 docker run -it --rm planetarium-image
@@ -221,6 +220,17 @@ docker run -it --rm planetarium-image
 > `-it` allows stopping the running process with **Ctrl+C**.  
 > `--rm` removes the container automatically afterward.   
 > hence, no chance to name the vessel
+
+#### 2️⃣ Path 2 — Forge a named container `planetarium`
+```
+docker create --name planetarium planetarium-image
+docker start planetarium
+```
+- Read the echoes of its soul
+```powershell
+docker logs planetarium
+docker ps
+```
 
 #### III. Vision appears
 
@@ -240,23 +250,6 @@ ID   Name       Mass(E)   Distance(AU)
 6    Saturn     95.16    9.58
 7    Uranus     14.54    19.22
 8    Neptune    17.15    30.05
-```
-<p align="right" style="font-size: 90%; opacity: 0.7;">
-  [<a href="#top">Back to top ↑</a>]
-</p>
-
----
-
-## 📦 Awakening The Vessel
-1. Forge a named container `planetarium`
-```
-docker create --name planetarium planetarium-image
-docker start planetarium
-```
-2. Read the echoes of its soul or... see which vessels still wander
-```powershell
-docker logs core-counter
-docker ps
 ```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
