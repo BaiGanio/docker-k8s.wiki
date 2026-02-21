@@ -21,13 +21,14 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 warm-up/  <---=  You are here 
-└── 📂 Console/
-    ├── 📄 Console.Docker.csproj
-    ├── 🐳 Dockerfile
-    ├── 🪐 Planet.cs
-    ├── 📄 planets.json
-    └── 📄 Program.cs 
+📂 unkindled/  <---=  You are here 
+└── 📂 warm-up/
+    └── 📂 Console/
+        ├── 📄 Console.Docker.csproj
+        ├── 🐳 Dockerfile
+        ├── 🪐 Planet.cs
+        ├── 📄 planets.json
+        └── 📄 Program.cs 
 ```
 ### ⚡ You shall learn to:
 - Create a .NET console app via CLI
