@@ -73,101 +73,45 @@ public class Planet
 }
 ```
 
-3. Create the helper
+3. Replace `Program.cs` with:
+
 ```csharp
 using System.Text.Json;
 
-public static class HelpMe
+string json = File.ReadAllText("planets.json");
+List<Planet>? planets = JsonSerializer.Deserialize<List<Planet>>(json);
+
+Console.WriteLine(new string('-', 90));
+// Column headers
+Console.WriteLine(
+    $"{ "ID",-4}  " +
+    $"{ "Name",-10}  " +
+    $"{ "Mass(E)",-8}  " +
+    $"{ "Radius(km)",-12}  " +
+    $"{ "Dist(AU)",-8}  " +
+    $"{ "Rings",-6}  " +
+    $"{ "Atmosphere",-30}"
+    // $"{ "Discovered By",-20}  " +
+    // $"{ "Year",-6}"
+);
+
+Console.WriteLine(new string('-', 90));
+
+foreach (var p in planets)
 {
-    const int width = 90; 
-
-    public static string Center(string text)
-    {
-        if (text.Length >= width) return text;
-        int left = (width - text.Length) / 2;
-        return new string(' ', left) + text;
-    }
-
-    public static List<Planet> GetPlanets()
-    {
-        string json = File.ReadAllText("planets.json");
-        List<Planet>? planets = JsonSerializer.Deserialize<List<Planet>>(json);
-    }
-
-    public static void Print(List<Planet> planets)
-    {
-        if (planets.Count == 0) return;
-        
-        Console.WriteLine(new string('-', width));
-        Console.WriteLine(Center("📡  PLANETARY SCAN RESULTS  📡"));
-        Console.WriteLine(new string('-', width));
-
-        if (planets.Count == 0) return;
-
-        // Column headers
-        Console.WriteLine(
-            $"{ "ID",-4}  " +
-            $"{ "Name",-10}  " +
-            $"{ "Mass(E)",-8}  " +
-            $"{ "Radius(km)",-12}  " +
-            $"{ "Dist(AU)",-8}  " +
-            $"{ "Rings",-6}  " +
-            $"{ "Atmosphere",-30}"
-            // $"{ "Discovered By",-20}  " +
-            // $"{ "Year",-6}"
-        );
-
-        Console.WriteLine(new string('-', width));
-
-        foreach (var p in planets)
-        {
-            Console.WriteLine(
-                $"{p.PlanetID,-4}  " +
-                $"{p.Name,-10}  " +
-                $"{p.MassEarths,-8:0.###}  " +
-                $"{p.RadiusKm,-12:0.##}  " +
-                $"{p.DistanceAU,-8:0.##}  " +
-                $"{(p.HasRings.Value ? "Yes" : "No"),-6}  " +
-                $"{p.Atmosphere,-30}"
-                // $"{(p.DiscoveredBy ?? "Unknown"),-20}  " +
-                // $"{(p.DiscoveryYear?.ToString() ?? "----"),-6}"
-            );
-        }
-
-        Console.WriteLine();
-        Console.WriteLine(new string('-', width));
-        Console.WriteLine(Center("Scan complete. No anomalies detected."));
-        Console.WriteLine(new string('-', width));
-    }
+    Console.WriteLine(
+        $"{p.PlanetID,-4}  " +
+        $"{p.Name,-10}  " +
+        $"{p.MassEarths,-8:0.###}  " +
+        $"{p.RadiusKm,-12:0.##}  " +
+        $"{p.DistanceAU,-8:0.##}  " +
+        $"{(p.HasRings.Value ? "Yes" : "No"),-6}  " +
+        $"{p.Atmosphere,-30}"
+        // $"{(p.DiscoveredBy ?? "Unknown"),-20}  " +
+        // $"{(p.DiscoveryYear?.ToString() ?? "----"),-6}"
+    );
 }
-```
-
-4. Replace `Program.cs` with:
-
-```csharp
-string choice = "";
-
-while (choice != "exit")
-{
-    choice = Console.ReadLine()?.Trim().ToLower();
-
-    switch (choice)
-    {
-        case "0":
-            HelpMe.Print(HelpMe.ReadPlanets());
-            break;
-
-        case "exit":
-            Console.WriteLine();
-            Console.WriteLine(HelpMe.Center("🔥 You rest at the bonfire. Farewell. 🔥"));
-            break;
-
-        default:
-            Console.WriteLine();
-            Console.WriteLine(HelpMe.Center("✖ The abyss rejects your input... He-he ;/"));
-            break;
-    }
-}
+Console.WriteLine(new string('-', 90));
 ```
 
 4. Match in `.csproj` with:
@@ -197,28 +141,18 @@ while (choice != "exit")
 dotnet run
 ```
 ```txt
----------------------------------------
-Choose your battle Unkindled
-[0] - Print planets partial info
-[EXIT] - EXIT
-0
-ID   Name       Mass(E)   Distance(AU)
----------------------------------------
-1    Mercury    0,055    0,39
-2    Venus      0,815    0,72
-3    Earth      1        1
-4    Mars       0,107    1,52
-5    Jupiter    317,8    5,2
-6    Saturn     95,16    9,58
-7    Uranus     14,54    19,22
-8    Neptune    17,15    30,05
-
-Choose your battle Unkindled
-[0] - Print planets partial info
-[EXIT] - EXIT
-exit
-Goodbye, Unkindled.
----------------------------------------
+------------------------------------------------------------------------------------------
+ID    Name        Mass(E)   Radius(km)    Dist(AU)  Rings   Atmosphere                    
+------------------------------------------------------------------------------------------
+1     Mercury     0,055     2439,7        0,39      No      Oxygen, Sodium, Hydrogen      
+2     Venus       0,815     6051,8        0,72      No      CO2, Nitrogen                 
+3     Earth       1         6371          1         No      Nitrogen, Oxygen              
+4     Mars        0,107     3389,5        1,52      No      CO2, Nitrogen, Argon          
+5     Jupiter     317,8     69911         5,2       Yes     Hydrogen, Helium              
+6     Saturn      95,16     58232         9,58      Yes     Hydrogen, Helium              
+7     Uranus      14,54     25362         19,22     Yes     Hydrogen, Helium, Methane     
+8     Neptune     17,15     24622         30,05     Yes     Hydrogen, Helium, Methane     
+------------------------------------------------------------------------------------------
 ```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
