@@ -1,8 +1,8 @@
 <h1 align="center">Artifacts Of The Ancients</h1>
 
 - [geography.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/geography.sql)
-- [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/planets.json)
-- [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/common/planets.sql)
+- [company.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/company.json)
+- [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/planets.sql)
 - [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/json/planets.json)
 - [Planet.cs](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/csharp/Planet.cs)
 
