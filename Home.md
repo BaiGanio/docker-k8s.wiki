@@ -1,15 +1,17 @@
 <a id="top"></a>
 <!-- HEADER --> 
 <p align="center">
-  [ <a href="#-the-codex">The Codex</a> ]
+  [ <a href="#-the-codex">·The Codex·</a> ]
    · · ·
-  [ <a href="#-The-Great-Library">The Great Library</a> ] 
+  [ <a href="#-The-Great-Library">·The Great Library·</a> ] 
    · · ·
-  [ <a href="#-hall-of-stargazers">Hall of Stargazers</a> ] 
+  [ <a href="#-hall-of-stargazers">·Stargazers·</a> ] 
    · · ·
-  [ <a href="#-Hall-Of-The-FireKeepers">Hall Of The FireKeepers</a> ] 
+  [ <a href="#-Hall-Of-The-FireKeepers">·FireKeepers·</a> ] 
   · · ·
-  [ <a href="https://github.com/BaiGanio/unkindled/wiki/The-Gospel">The Gospel</a> ] 
+  [ <a href="https://github.com/BaiGanio/unkindled/wiki/The-Gospel">·The Gospel·</a> ] 
+  · · ·
+  [ <a href="https://github.com/BaiGanio/unkindled?tab=readme-ov-file">·README·</a> ] 
 </p>
 
 <!-- SECTION TITLE -->
