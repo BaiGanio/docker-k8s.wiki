@@ -79,7 +79,15 @@ using System.Text.Json;
 
 public static class HelpMe
 {
-    static readonly List<Planet> planets = [];
+    const int width = 90; 
+
+    public static string Center(string text)
+    {
+        if (text.Length >= width) return text;
+        int left = (width - text.Length) / 2;
+        return new string(' ', left) + text;
+    }
+
     public static List<Planet> GetPlanets()
     {
         string json = File.ReadAllText("planets.json");
@@ -88,15 +96,48 @@ public static class HelpMe
 
     public static void Print(List<Planet> planets)
     {
-        if(planets.Count == 0) return;
+        if (planets.Count == 0) return;
         
-        Console.WriteLine("ID   Name       Mass(E)   Distance(AU)");
-        Console.WriteLine("---------------------------------------");
+        Console.WriteLine(new string('-', width));
+        Console.WriteLine(Center("📡  PLANETARY SCAN RESULTS  📡"));
+        Console.WriteLine(new string('-', width));
+
+        if (planets.Count == 0) return;
+
+        // Column headers
+        Console.WriteLine(
+            $"{ "ID",-4}  " +
+            $"{ "Name",-10}  " +
+            $"{ "Mass(E)",-8}  " +
+            $"{ "Radius(km)",-12}  " +
+            $"{ "Dist(AU)",-8}  " +
+            $"{ "Rings",-6}  " +
+            $"{ "Atmosphere",-30}"
+            // $"{ "Discovered By",-20}  " +
+            // $"{ "Year",-6}"
+        );
+
+        Console.WriteLine(new string('-', width));
 
         foreach (var p in planets)
-            Console.WriteLine($"{p.PlanetID}    {p.Name,-10} {p.MassEarths,-8} {p.DistanceAU}");
+        {
+            Console.WriteLine(
+                $"{p.PlanetID,-4}  " +
+                $"{p.Name,-10}  " +
+                $"{p.MassEarths,-8:0.###}  " +
+                $"{p.RadiusKm,-12:0.##}  " +
+                $"{p.DistanceAU,-8:0.##}  " +
+                $"{(p.HasRings.Value ? "Yes" : "No"),-6}  " +
+                $"{p.Atmosphere,-30}"
+                // $"{(p.DiscoveredBy ?? "Unknown"),-20}  " +
+                // $"{(p.DiscoveryYear?.ToString() ?? "----"),-6}"
+            );
+        }
 
         Console.WriteLine();
+        Console.WriteLine(new string('-', width));
+        Console.WriteLine(Center("Scan complete. No anomalies detected."));
+        Console.WriteLine(new string('-', width));
     }
 }
 ```
@@ -104,28 +145,29 @@ public static class HelpMe
 4. Replace `Program.cs` with:
 
 ```csharp
-Console.WriteLine("---------------------------------------");
 string choice = "";
+
 while (choice != "exit")
 {
-    Console.WriteLine("Choose your battle Unkindled");
-    Console.WriteLine("[0] - Print planets partial info");
-    Console.Write("[EXIT] - EXIT");
-    Console.WriteLine();
     choice = Console.ReadLine()?.Trim().ToLower();
-    switch(choice){
+
+    switch (choice)
+    {
         case "0":
             HelpMe.Print(HelpMe.ReadPlanets());
             break;
+
         case "exit":
-            Console.WriteLine("Goodbye, Unkindled.");
+            Console.WriteLine();
+            Console.WriteLine(HelpMe.Center("🔥 You rest at the bonfire. Farewell. 🔥"));
             break;
+
         default:
-            Console.WriteLine("Invalid choice. He-he ;/\n");
+            Console.WriteLine();
+            Console.WriteLine(HelpMe.Center("✖ The abyss rejects your input... He-he ;/"));
             break;
     }
 }
-Console.WriteLine("---------------------------------------");
 ```
 
 4. Match in `.csproj` with:
