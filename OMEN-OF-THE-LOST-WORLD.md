@@ -41,6 +41,13 @@ docker create --name c1boss planetarium-image
 docker start c1boss
 ```
 
+#### V
+```powershell
+docker stop c1boss
+docker rm c1boss
+docker rmi planetarium-image
+```
+
 ---
 
 <p align="center"><b>[14]</b></p>
