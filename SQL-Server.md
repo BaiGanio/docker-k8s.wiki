@@ -17,10 +17,9 @@
 ## 📘 Highlights
 ### 🏗️ Project structure
 ```text
-📂 unkindled/  <---=  You are here 
-└── 📂 warm-up/
-    └── 📂 SqlStandalone/
-        └── 🐳 Dockerfile
+📂 warm-up/  <---=  You are here 
+└── 📂 SqlStandalone/
+    └── 🐳 Dockerfile
 ```
 ### ⚡ You will:
 - 📦 Create SQL Server
@@ -37,14 +36,8 @@ docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 #### Step 2. Run the container
 ```
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name mssql-server -d mcr.microsoft.com/mssql/server:2022-latest
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name standalone-mssql-server -d mcr.microsoft.com/mssql/server:2022-latest
 ```
-#### Step 3. 🎉 Verify & Connect to SQL Server
-```
-docker ps
-```
-  - Use VS Code, DBeaver, or sqlcmd
-  - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
@@ -71,15 +64,9 @@ CMD ["/opt/mssql/bin/sqlservr"]
 ```
 #### Step 1. Build the image & run the container
 ```
-docker build -f Dockerfile -t mssql-server-image .
-docker run -p 1433:1433 --name mssql-server -d mssql-server-image
+docker build -f Dockerfile -t standalone-mssql-server-image .
+docker run -p 1433:1433 --name standalone-mssql-server -d standalone-mssql-server-image
 ```
-#### Step 2. Verify & Connect to SQL Server
-```
-docker ps
-```
-  - Use VS Code, DBeaver, or sqlcmd
-  - Host: `localhost`, Port: `1433`, User: `sa`, Password: `P@ssw0rd`
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
@@ -90,12 +77,12 @@ docker ps
 ## 🧹 Clean
 #### I. Stop and Remove the Container
 ```
-docker stop mssql-server
-docker rm mssql-server
+docker stop standalone-mssql-server
+docker rm standalone-mssql-server
 ```
 #### II. Remove the Image (if custom-built)
 ```
-docker rmi mssql-server-image
+docker rmi standalone-mssql-server-image
 ```
 #### III. Remove Volumes (if used)
 ```
