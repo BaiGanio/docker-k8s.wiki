@@ -16,6 +16,9 @@
        ├── 🪐 Planet.cs
        └── 📄 Program.cs 
 ```
+> **❗A Warning to the Unkindled**  
+> Completion of Challenge I [0] is required   
+> Completion of Challenge II [1] is required
 
 ### I
 ```powershell
@@ -31,7 +34,7 @@ dotnet add package Microsoft.Data.SqlClient
 ```
 
 ### III
-1. Make sure you have collected `HelpMe.cs` missing lines
+1. Make sure you have `HelpMe.cs` missing lines
 2. Make sure you have `Planet.cs`
 3. Make sure you have `Dockerfile` adjusted with the project namings
 
