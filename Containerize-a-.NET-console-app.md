@@ -161,28 +161,56 @@ ID    Name        Mass(E)   Radius(km)    Dist(AU)  Rings   Atmosphere
 ---
 
 ## 🐳 Dockerfile Explained
-#### I. Create a file named `Dockerfile` inside the `Console` directory
+### Create a file named `Dockerfile` inside the `Console` directory
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 WORKDIR /Console
 
-# Copy everything
 COPY . ./
-# Restore as distinct layers
 RUN dotnet restore
-# Build and publish a release. This command will compiles the app into the out folder.
 RUN dotnet publish -c Release -o out
 
-# Build runtime image
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /Console
 COPY --from=build-env /Console/out .
 ENTRYPOINT ["dotnet", "Console.Docker.dll"]
 ```
-- Why multi-stage builds?
-  - Smaller final image
-  - Faster rebuilds
-  - Cleaner separation of build vs runtime
+### 1️⃣ Stage 1 — The Build Environment
+```Dockerfile
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
+WORKDIR /Console
+
+COPY . ./
+RUN dotnet restore
+RUN dotnet publish -c Release -o out
+```
+- What’s happening here?
+  - You start from the .NET SDK image — this image contains the compiler, build tools, NuGet, etc.
+  - You copy your source code into the container.
+  - `dotnet restore` downloads all NuGet packages.
+  - `dotnet publish` compiles your app and outputs the final build into `/Console/out`.
+- Why do this in a separate stage?
+  - Because the SDK image is huge.
+  - You only need it to build the app — not to run it.
+  - Keep only the compiled output for clean, optimized images.
+
+### 2️⃣ Stage 2 — The Runtime Environment
+```Dockerfile
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
+WORKDIR /Console
+COPY --from=build-env /Console/out .
+ENTRYPOINT ["dotnet", "Console.Docker.dll"]
+```
+- What’s happening here?
+  - You switch to a lightweight ASP.NET runtime image.
+  - This image does not include the SDK — only what’s needed to run the app.
+  - You copy the compiled output from the first stage.
+  - You set the entry point to run your app.
+- Why is this good?
+  - Because your final image becomes: smaller, faster to build, more secure, easier to deploy.
+  - Multistage builds produce slimmer, cleaner, production‑ready images.
+
+
 
 #### II. Summon the image & awaken the container
 ```
