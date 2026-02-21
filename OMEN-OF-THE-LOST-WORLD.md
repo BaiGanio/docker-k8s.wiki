@@ -17,10 +17,22 @@
        └── 📄 Program.cs 
 ```
 
+#### I
+```powershell
+mkdir warm-up
+cd warm-up
+dotnet new console -n C1Boss.Docker -o C1Boss
+cd C1Boss
+```
 
+#### II
+```powershell
+dotnet add package Microsoft.Data.SqlClient
+```
 
-
-
+#### III
+1. Make sure you have collected `HelpMe.cs` missing lines
+2. Make sure you have `Planet.cs`
 
 ---
 
