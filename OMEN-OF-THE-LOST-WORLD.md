@@ -1,6 +1,6 @@
 [[Home|Home]]
-<h1 align="center"> 🚀 Challenge I [4] - OMEN OF THE LOST WORLD</h1>
-<p align="center">BOSS FIGHT</b></p>
+<h1 align="center"> 🚀 Challenge I [4] - BOSS FIGHT</h1>
+<p align="center">THE SKIES ARE TREMBLING, UNKINDLED...</b></p>
 
 ---
 
