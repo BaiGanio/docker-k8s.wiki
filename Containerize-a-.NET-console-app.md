@@ -210,6 +210,10 @@ ENTRYPOINT ["dotnet", "Console.Docker.dll"]
   - Because your final image becomes: smaller, faster to build, more secure, easier to deploy.
   - Multistage builds produce slimmer, cleaner, production‑ready images.
 
+<p align="right" style="font-size: 90%; opacity: 0.7;">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ## 😴 Awakening
 #### 1️⃣ Path 1 — Nameless vessel
 ```
@@ -226,31 +230,22 @@ docker run -it --rm planetarium-image
 docker create --name planetarium planetarium-image
 docker start planetarium
 ```
-- Read the echoes of its soul
-```powershell
-docker logs planetarium
-docker ps
+#### 🎨 Vision appears
+```txt
+------------------------------------------------------------------------------------------
+ID    Name        Mass(E)   Radius(km)    Dist(AU)  Rings   Atmosphere                    
+------------------------------------------------------------------------------------------
+1     Mercury     0,055     2439,7        0,39      No      Oxygen, Sodium, Hydrogen      
+2     Venus       0,815     6051,8        0,72      No      CO2, Nitrogen                 
+3     Earth       1         6371          1         No      Nitrogen, Oxygen              
+4     Mars        0,107     3389,5        1,52      No      CO2, Nitrogen, Argon          
+5     Jupiter     317,8     69911         5,2       Yes     Hydrogen, Helium              
+6     Saturn      95,16     58232         9,58      Yes     Hydrogen, Helium              
+7     Uranus      14,54     25362         19,22     Yes     Hydrogen, Helium, Methane     
+8     Neptune     17,15     24622         30,05     Yes     Hydrogen, Helium, Methane     
+------------------------------------------------------------------------------------------
 ```
 
-#### III. Vision appears
-
-```Dockerfile
-Choose your battle Unkindled:
-0. Demo
-
-Enter choice: 0
-
-ID   Name       Mass(E)   Distance(AU)
----------------------------------------
-1    Mercury    0.055    0.39
-2    Venus      0.815    0.72
-3    Earth      1        1
-4    Mars       0.107    1.52
-5    Jupiter    317.8    5.2
-6    Saturn     95.16    9.58
-7    Uranus     14.54    19.22
-8    Neptune    17.15    30.05
-```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
