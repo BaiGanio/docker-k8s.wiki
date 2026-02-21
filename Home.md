@@ -86,7 +86,7 @@
     </th>
     <th align="center">
       <h1>ℌ𝔞𝔯𝔡 🔴</h1>
-      <a href="">CHALLENGE III - N/A</a><br>
+      <a href="">CHALLENGE IV - N/A</a><br>
       <br>State: [Fate Knows] · · · Rank: [Queen] · · · Power: [9]
     </th>
   </tr>
