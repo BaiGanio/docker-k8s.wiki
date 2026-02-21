@@ -17,7 +17,7 @@
        └── 📄 Program.cs 
 ```
 
-#### I
+### I
 ```powershell
 mkdir warm-up
 cd warm-up
@@ -25,23 +25,23 @@ dotnet new console -n C1Boss.Docker -o C1Boss
 cd C1Boss
 ```
 
-#### II
+### II
 ```powershell
 dotnet add package Microsoft.Data.SqlClient
 ```
 
-#### III
+### III
 1. Make sure you have collected `HelpMe.cs` missing lines
 2. Make sure you have `Planet.cs`
 3. Make sure you have `Dockerfile` adjusted with the project namings
 
-#### IV
+### IV
 ```
 docker create --name c1boss planetarium-image
 docker start c1boss
 ```
 
-#### V
+### V
 ```powershell
 docker stop c1boss
 docker rm c1boss
