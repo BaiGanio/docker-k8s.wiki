@@ -11,7 +11,7 @@
   · · ·
   [ <a href="https://github.com/BaiGanio/unkindled/wiki/The-Gospel">·The Gospel·</a> ] 
   · · ·
-  [ <a href="https://github.com/BaiGanio/unkindled?tab=readme-ov-file">·README·</a> ] 
+  [ <a href="https://github.com/BaiGanio/unkindled?tab=readme-ov-file">·ROOT·</a> ] 
 </p>
 
 <!-- SECTION TITLE -->
