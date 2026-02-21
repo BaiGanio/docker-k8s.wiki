@@ -7,6 +7,8 @@ using System.Text.Json;
 
 public static class HelpMe
 {
+    # Docker container
+    #  const string connectionString = "Server=mighty-mssql-server,1433;Database=Planets;User Id=sa;Password=P@ssw0rd;TrustServerCertificate=True;";
     const string connectionString = "Server=localhost,1433;Database=Planets;User Id=sa;Password=P@ssw0rd;TrustServerCertificate=True;";
     const int width = 90;
     static readonly List<Planet> planets = [];
