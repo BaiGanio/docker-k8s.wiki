@@ -1,3 +1,5 @@
+[[Home|Home]]
+# HelpMe.cs
 ```csharp
 
 using Microsoft.Data.SqlClient;
