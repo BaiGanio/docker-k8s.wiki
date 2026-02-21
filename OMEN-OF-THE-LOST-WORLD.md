@@ -33,6 +33,13 @@ dotnet add package Microsoft.Data.SqlClient
 #### III
 1. Make sure you have collected `HelpMe.cs` missing lines
 2. Make sure you have `Planet.cs`
+3. Make sure you have `Dockerfile` adjusted with the project namings
+
+#### IV
+```
+docker create --name c1boss planetarium-image
+docker start c1boss
+```
 
 ---
 
