@@ -253,7 +253,7 @@ ID    Name        Mass(E)   Radius(km)    Dist(AU)  Rings   Atmosphere
 ---
 
 ## 🧹 Clean
-1. When your journey ends
+> When your journey ends   
 ```
 docker stop planetarium
 docker rm planetarium
