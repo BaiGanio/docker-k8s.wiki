@@ -17,9 +17,9 @@
        └── 📄 Program.cs 
 ```
 > **❗A Warning to the Unkindled**  
-> Completion of Challenge I [0] covers basic setup
-> Completion of Challenge II [1] covers the omen
-> Running SQL server with Planets data
+> Completion of Challenge I [0] covers basic setup   
+> Completion of Challenge II [1] covers the omen     
+> Running SQL server with Planets data   
 
 ### I
 ```powershell
