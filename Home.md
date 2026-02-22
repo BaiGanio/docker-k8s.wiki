@@ -61,11 +61,11 @@
     </td>
     <td>   
     <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
-      [0] <a href="">
+      0️⃣ <a href="">
         Containerize .NET Core Web app
       </a>
       <br>
-      [1] <a href="">
+      1️⃣ <a href="">
         WTF
       </a>
       <br>
