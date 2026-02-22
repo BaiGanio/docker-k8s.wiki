@@ -34,29 +34,29 @@
   <tr>
     <td>
       <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
-      [0] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
+      0️⃣ <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
         .NET Core console app
       </a>
       <br>
-      [1] <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
+      1️⃣ <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
         SQL Server (standalone)
       </a>
       <br>
-      [2] <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
+      2️⃣ <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
         SQL Server & init DB (Planets)
       </a>
       <br>
-       [3] <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
+       3️⃣ <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
        Consume DB (Planets) via .NET Core console app 
       </a>
        <br>
-       [PF] <a href="https://github.com/BaiGanio/unkindled/wiki/.NET-Minimal-API-&-DB-Seed">
+       ☠️ <a href="https://github.com/BaiGanio/unkindled/wiki/.NET-Minimal-API-&-DB-Seed">
        .NET Core Minimal API + DB Seed (Planets) & Migrations
       </a>
       <br>
       <br>
       <p align="center">***</p>
-      <p align="center">BOSS FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/OMEN-OF-THE-LOST-WORLD">[OMEN OF THE LOST WORLD]</a></p>      
+      <p align="center">💀 BOSS FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/OMEN-OF-THE-LOST-WORLD">[OMEN OF THE LOST WORLD]</a></p>      
       <p align="center">***</p>
     </td>
     <td>   
