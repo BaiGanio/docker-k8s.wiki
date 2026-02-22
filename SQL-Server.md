@@ -35,8 +35,10 @@ You can use your favorite terminal ;/
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 #### Step 2. Run the container
-```
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" -p 1433:1433 --name standalone-mssql-server -d mcr.microsoft.com/mssql/server:2022-latest
+```bash
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" \
+  -p 1434:1433 --name standalone-mssql-server \
+  -d mcr.microsoft.com/mssql/server:2022-latest
 ```
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
