@@ -5,6 +5,7 @@
 - [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/planets.sql)
 - [planets.json](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/json/planets.json)
 - [Planet.cs](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/csharp/Planet.cs)
+- [SeedState.cs](https://github.com/BaiGanio/unkindled/wiki/Seed-State-C-II-1)
 - [HelpMe.cs - Challenge I [0]](https://github.com/BaiGanio/unkindled/wiki/Help-Me-CI-0)
 - [HelpMe.cs - Challenge II [1]](https://github.com/BaiGanio/unkindled/wiki/Help-Me-CII-1)
 ---
