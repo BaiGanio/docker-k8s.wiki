@@ -67,10 +67,15 @@ EXPOSE 1434
 # Default command to run SQL Server
 CMD ["/opt/mssql/bin/sqlservr"]
 ```
-#### Step 1/2. Build the image & run the container
+#### Step 1/2. Build custom image & run the container
 ```
-docker build -f Dockerfile -t standalone-mssql-server-image .
-docker run -p 1434:1433 --name standalone-mssql-server -d standalone-mssql-server-image
+docker build -f sql.Dockerfile -t standalone-mssql-server-image .
+docker run -p 1434:1433 \
+  --name standalone-mssql-server \
+  --network unkindled-shared-network \
+  -v standalone_mssql_server_data:/var/opt/mssql \
+  -d standalone-mssql-server-image
+
 ```
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
@@ -113,7 +118,7 @@ docker rmi standalone-mssql-server-image
 #### III. Remove Volumes (if used)
 ```
 docker volume ls        # list volumes
-docker volume rm sqlvolume
+docker volume rm standalone_mssql_server_data
 ```
 #### IV. remove a network and disconnect all attached containers
 ```bash
