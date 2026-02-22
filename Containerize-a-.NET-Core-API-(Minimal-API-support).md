@@ -1,8 +1,32 @@
-### Introduction
-This demo aims to show you how quickly you can create and containerize .NET 8 Core API with `built in` Docker support. 
- 
-- original article: 
+[[Home|Home]]
 
+<h1 align="center"> 🚀 Challenge II [1] - Containerize and run .NET API, seed the database & apply migrations</h1>
+<p align="center">This demo aims to show you how quickly you can create and containerize .NET 8 Core API with `built in` Docker support. </p>
+<a id="top"></a>
+<!-- HEADER --> 
+<p align="center">
+  [ <a href="#-quick-setup">Quick Setup</a> ]
+   · · ·
+  [ <a href="#-dockerfile">Build Image & Run Container</a> ]
+   · · ·
+  [ <a href="#-clean">Clean</a> ] 
+   · · ·
+  [ <a href="#-choices-of-destiny">Choices Of Destiny</a> ] 
+</p>
+
+## 📘 Highlights
+### 🏗️ Project structure
+```text
+📂 2easy/  <---=  You are here 
+└── 📂 PlanetariumApi/
+    └── 🐳 Dockerfile
+```
+### ⚡ You will:
+- 📦 Create SQL Server
+- 📄 Configure Dockerfile
+- :scroll: Acknowledge the two quick ways to spin SQL Server container
+- 🧹 Know how to clean your mess
+- ⏱️ Estimated time for completion: **4 minutes**
 ---
 
 ### Create **Core Api** project
