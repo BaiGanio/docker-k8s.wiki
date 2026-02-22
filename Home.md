@@ -63,6 +63,10 @@
         Containerize .NET Core Web app
       </a>
       <br>
+      [1] <a href="">
+        WTF
+      </a>
+      <br>
       [2] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
         .NET Core Minimal API & init DB (Geography)
       </a>
@@ -72,6 +76,8 @@
       </a>
       <br>
       <br>
+      <p align="center">***</p>
+      <p align="center">PRE-FIGHT<br><a href="">[n/a]</a></p> 
       <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="">[n/a]</a></p>    
       <p align="center">***</p>
