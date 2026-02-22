@@ -23,12 +23,12 @@
     <th align="center">
       <h1>𝔚𝔞𝔯𝔪 𝔘𝔭 🔥</h1>
       CHALLENGE I - <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">THE CELESTIAL BODIES</a><br>
-      <br>State: [Battle] · · · Rank: [Knight] · · · Power: [3]
+      <br>Rank: [Knight] · · · Power: [3]
     </th>
     <th align="center">
       <h1>𝔈𝔞𝔰𝔶 🟢</h1>
       CHALLENGE II - <a href="https://github.com/BaiGanio/unkindled/wiki/The-Tutorial-Area">THE EMPLOYEE</a><br>
-      <br>State: [Forging] · · · Rank: [Bishop] · · · Power: [3]
+      <br>Rank: [Bishop] · · · Power: [3]
     </th>
   </tr>
   <tr>
