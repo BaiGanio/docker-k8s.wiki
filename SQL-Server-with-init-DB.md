@@ -36,7 +36,7 @@
 mkdir SqlInitDb
 cd SqlInitDb
 ```
-2. Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/dotnet/common/planets.sql) is in your pocket. 
+2. Make sure the Artifact of The Ancients called [planets.sql](https://raw.githubusercontent.com/BaiGanio/docker-k8s/master/files/sql/planets.sql) is in your pocket. 
 
 That was quick! 
 
