@@ -79,8 +79,6 @@
       <br>
       <br>
       <p align="center">***</p>
-      <p align="center">PRE-FIGHT<br><a href="">[n/a]</a></p> 
-      <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="">[n/a]</a></p>    
       <p align="center">***</p>
     </td>
