@@ -39,7 +39,7 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
-        [1] SQL Server (only)
+        [1] SQL Server (standalone)
       </a>
       <br>
       <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server-with-init-DB">
@@ -47,7 +47,7 @@
       </a>
       <br>
       <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
-        [3] Consume DB Planets via .NET console app 
+        [3] Consume DB (Planets) via .NET console app 
       </a>
       <br>
       <br>
