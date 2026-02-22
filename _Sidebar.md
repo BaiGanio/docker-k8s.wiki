@@ -35,9 +35,7 @@
   - MacBook Pro with M1 Pro chip:
   - `docker-compose -f docker-compose.yml -f docker-compose.mac.override.yml up`
 - Quick SQL Server
-  - Image
-  - `docker pull mcr.microsoft.com/azure-sql-edge`
-  - Container
-  - `docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=s3cr3tP@$$' -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge`
+  - `docker pull mcr.microsoft.com/mssql/server:2022-latest`
+  - `docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=s3cr3tP@$$" -p 1434:1433 --name mssql-server -v mssql_server_data:/var/opt/mssql -d mcr.microsoft.com/mssql/server:2022-latest`
 
 ***
