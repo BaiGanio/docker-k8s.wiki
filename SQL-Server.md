@@ -34,7 +34,7 @@ You can use your favorite terminal ;/
 ```powershell 
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
-#### Step 2. Run the container
+#### Step 2. Create and run a named SQL server container
 ```bash
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" \
   -p 1434:1433 --name standalone-mssql-server \
@@ -48,7 +48,7 @@ docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" \
 ---
 
 ## 🐳 Dockerfile
-Create a working directory and from in it name your own Dockerfile
+Create a working directory and `Dockerfile`
 #### SqlStandalone/Dockerfile
 ```
 # Use official SQL Server image
@@ -58,13 +58,13 @@ FROM mcr.microsoft.com/mssql/server:2022-latest
 ENV ACCEPT_EULA=Y
 ENV SA_PASSWORD=P@ssw0rd
 
-# Expose SQL Server port
-EXPOSE 1433
+# Expose SQL Server port different from default 1433
+EXPOSE 1434
 
 # Default command to run SQL Server
 CMD ["/opt/mssql/bin/sqlservr"]
 ```
-#### Step 1. Build the image & run the container
+#### Step 1/2. Build the image & run the container
 ```
 docker build -f Dockerfile -t standalone-mssql-server-image .
 docker run -p 1433:1433 --name standalone-mssql-server -d standalone-mssql-server-image
@@ -112,7 +112,10 @@ docker rmi standalone-mssql-server-image
 docker volume ls        # list volumes
 docker volume rm sqlvolume
 ```
-
+#### IV. remove a network and disconnect all attached containers
+```bash
+docker network rm -f unkindled-shared-network
+```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
 </p>
