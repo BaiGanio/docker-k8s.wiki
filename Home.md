@@ -69,17 +69,21 @@
         WTF
       </a>
       <br>
-      [2] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
+      2️⃣ <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
         .NET Core Minimal API & init DB (Geography)
       </a>
       <br>
-       [3] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
+       3️⃣ <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(GraphQL-support)">
        .NET Core API (GraphQL) & init DB (Company)
+      </a>
+      <br>
+       ☠️ <a href="">
+       [N/A]
       </a>
       <br>
       <br>
       <p align="center">***</p>
-      <p align="center">BOSS FIGHT<br><a href="">[n/a]</a></p>    
+      <p align="center">💀 BOSS FIGHT<br><a href="">[n/a]</a></p>    
       <p align="center">***</p>
     </td>
   </tr>
