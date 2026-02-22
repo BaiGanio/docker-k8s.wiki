@@ -67,7 +67,7 @@ CMD ["/opt/mssql/bin/sqlservr"]
 #### Step 1/2. Build the image & run the container
 ```
 docker build -f Dockerfile -t standalone-mssql-server-image .
-docker run -p 1433:1433 --name standalone-mssql-server -d standalone-mssql-server-image
+docker run -p 1434:1433 --name standalone-mssql-server -d standalone-mssql-server-image
 ```
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
