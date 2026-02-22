@@ -49,10 +49,12 @@
        [3] <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
        Consume DB (Planets) via .NET Core console app 
       </a>
+       <br>
+       [PF] <a href="https://github.com/BaiGanio/unkindled/wiki/.NET-Minimal-API-&-DB-Seed">
+       .NET Core Minimal API + DB Seed (Planets) & Migrations
+      </a>
       <br>
       <br>
-<p align="center">***</p>
-      <p align="center">PRE-FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/.NET-Minimal-API-&-DB-Seed">.NET Core Minimal API + DB Seed (Planets) & Migrations </a></p> 
       <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/OMEN-OF-THE-LOST-WORLD">[OMEN OF THE LOST WORLD]</a></p>      
       <p align="center">***</p>
