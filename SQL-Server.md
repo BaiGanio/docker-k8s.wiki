@@ -114,6 +114,7 @@ docker volume rm sqlvolume
 ```
 #### IV. remove a network and disconnect all attached containers
 ```bash
+docker network ls.      # list networks
 docker network rm -f unkindled-shared-network
 ```
 <p align="right" style="font-size: 90%; opacity: 0.7;">
