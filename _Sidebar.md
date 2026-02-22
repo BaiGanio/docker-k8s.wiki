@@ -37,5 +37,8 @@
 - Quick SQL Server
   - `docker pull mcr.microsoft.com/mssql/server:2022-latest`
   - `docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=s3cr3tP@$$" -p 1434:1433 --name mssql-server -v mssql_server_data:/var/opt/mssql -d mcr.microsoft.com/mssql/server:2022-latest`
+- Shared Network
+  - `docker network create shared-network`
+  - `docker network connect shared-network mssql-server`
 
 ***
