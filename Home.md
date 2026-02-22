@@ -34,8 +34,8 @@
   <tr>
     <td>
       <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
-      <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
-        [0] .NET Core console app
+      [0] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-console-app">
+        .NET Core console app
       </a>
       <br>
       [1] <a href="https://github.com/BaiGanio/docker-k8s/wiki/SQL-Server">
@@ -47,14 +47,12 @@
       </a>
       <br>
        [3] <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
-       Consume DB (Planets) via .NET console app 
-      </a>
-      <br>
-      [📜] <a href="https://github.com/BaiGanio/unkindled/wiki/Consume-DB-via-console-app">
-        The NETWORK 
+       Consume DB (Planets) via .NET Core console app 
       </a>
       <br>
       <br>
+<p align="center">***</p>
+      <p align="center">PRE-FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/.NET-Minimal-API-&-DB-Seed">.NET Core Minimal API + DB Seed (Planets) & Migrations </a></p> 
       <p align="center">***</p>
       <p align="center">BOSS FIGHT<br><a href="https://github.com/BaiGanio/unkindled/wiki/OMEN-OF-THE-LOST-WORLD">[OMEN OF THE LOST WORLD]</a></p>      
       <p align="center">***</p>
@@ -63,10 +61,6 @@
     <h4 align="center">.NET ↔ DB ↔ :whale: Docker </h4>
       [0] <a href="">
         Containerize .NET Core Web app
-      </a>
-      <br>
-      [1] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-a-.NET-Core-API-(Minimal-API-support)">
-        .NET Core Minimal API + DB Seed (Planets) & Migrations
       </a>
       <br>
       [2] <a href="https://github.com/BaiGanio/docker-k8s/wiki/Containerize-and-Run-SQL-Server">
