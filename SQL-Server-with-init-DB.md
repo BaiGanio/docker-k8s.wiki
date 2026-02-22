@@ -52,7 +52,7 @@ That was quick!
 #### I. Create a file named `docker-compose.yaml`
 ```yml
 services:
-  mssql-server:
+  planetarium-mssql-server:
     image: mcr.microsoft.com/mssql/server:2022-latest
     environment:
       - ACCEPT_EULA=Y
@@ -63,16 +63,16 @@ services:
   db-init:
     image: mcr.microsoft.com/mssql-tools:latest
     depends_on:
-      - mssql-server
+      - planetarium-mssql-server
     volumes:
       - ./planets.sql:/planets.sql
     # This command waits 15s for the DB to wake up, then runs the script
     command: >
-      bash -c "sleep 15s && /opt/mssql-tools/bin/sqlcmd -S mssql-server -U sa -P 'P@ssw0rd' -i /planets.sql -C"
+      bash -c "sleep 15s && /opt/mssql-tools/bin/sqlcmd -S planetarium-mssql-server -U sa -P 'P@ssw0rd' -i /planets.sql -C"
 ```
 # 🧐
 #### "Why this will work?" - echoes from the void. 
-  - **mssql-server** service: Starts the actual engine.
+  - **planetarium-mssql-server** service: Starts the actual engine.
   - **db-init** service: A helper that stays alive just long enough to run the command.
   - **sqlcmd**: This is the official tool to "feed" the SQL file into the engine. 
   - **-S db**: Points to your database service. 
