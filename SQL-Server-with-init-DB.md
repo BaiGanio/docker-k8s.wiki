@@ -58,7 +58,7 @@ services:
       - ACCEPT_EULA=Y
       - MSSQL_SA_PASSWORD=P@ssw0rd
     ports:
-      - "1433:1433"
+      - "1437:1433"
 
   db-init:
     image: mcr.microsoft.com/mssql-tools:latest
