@@ -77,16 +77,19 @@ docker run -p 1433:1433 --name standalone-mssql-server -d standalone-mssql-serve
 ---
 
 ## 🔗 The Network
-- To make your standalone-mssql-server visible to other containers, you must place them on the same Docker network. By default, containers can only see each other if they share a network.
+- To make sure your `standalone-mssql-server` is visible for the other containers:
+  - Place them on the same Docker network. 
+  - By default, containers can only see each other if they share a network.
 
 #### Step 1. Create a Shared Network
 ```bash
 docker network create unkindled-shared-network
 ```
 #### Step 2. Connect the SQL Server to the Network
-```bask
+```bash
 docker network connect unkindled-shared-network standalone-mssql-server
-``
+```
+> ! With docker compose there will be no need to do that. The network is configuret automatically.   
 
 <p align="right" style="font-size: 90%; opacity: 0.7;">
   [<a href="#top">Back to top ↑</a>]
