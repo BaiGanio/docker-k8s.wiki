@@ -35,9 +35,12 @@ You can use your favorite terminal ;/
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 ```
 #### Step 2. Create and run a named SQL server container
-```bash
+```Dockerfile
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=P@ssw0rd" \
-  -p 1434:1433 --name standalone-mssql-server \
+  -p 1434:1433 \
+  --name standalone-mssql-server \
+  --network unkindled-shared-network \
+  -v standalone_mssql_server_data:/var/opt/mssql \
   -d mcr.microsoft.com/mssql/server:2022-latest
 ```
 
